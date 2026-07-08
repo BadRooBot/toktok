@@ -1,0 +1,33 @@
+{
+  "name": "tuk-tuk-backend",
+  "version": "1.0.0",
+  "description": "Tuk Tuk ride-hailing backend API",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "db:generate": "drizzle-kit generate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.12.0",
+    "hono": "^4.4.0",
+    "@neondatabase/serverless": "^0.9.3",
+    "drizzle-orm": "^0.31.0",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^6.9.0",
+    "telegraf": "^4.16.0",
+    "zod": "^3.23.0",
+    "ws": "^8.17.0"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/nodemailer": "^6.4.15",
+    "@types/ws": "^8.5.10",
+    "drizzle-kit": "^0.22.0",
+    "tsx": "^4.15.0",
+    "typescript": "^5.5.0"
+  }
+}
