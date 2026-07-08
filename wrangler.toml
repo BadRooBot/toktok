@@ -13,4 +13,4 @@ class_name = "WebSocketHub"
 
 [[migrations]]
 tag = "v1"
-new_classes = ["WebSocketHub"]
+new_sqlite_classes = ["WebSocketHub"]
