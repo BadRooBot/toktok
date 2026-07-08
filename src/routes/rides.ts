@@ -1,10 +1,9 @@
 import { Hono } from "hono";
 import { z } from "zod";
-import { eq, and, desc } from "drizzle-orm";
-import { db } from "../db/index.js";
+import { eq, desc } from "drizzle-orm";
+import { createDb } from "../db/index.js";
 import { rides, captains, users } from "../db/schema.js";
 import { haversine, fareFor } from "../utils/helpers.js";
-import { broadcastToAll } from "../services/websocket.js";
 
 const ridesRouter = new Hono();
 
@@ -20,6 +19,7 @@ const createRideSchema = z.object({
 });
 
 ridesRouter.post("/", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const phone = c.get("phone") as string;
   const body = await c.req.json();
   const parsed = createRideSchema.safeParse(body);
@@ -59,29 +59,6 @@ ridesRouter.post("/", async (c) => {
     })
     .returning();
 
-  const availableCaptains = await db
-    .select()
-    .from(captains)
-    .where(eq(captains.isAvailable, true));
-
-  for (const captain of availableCaptains) {
-    broadcastToAll({
-      type: "ride:new",
-      ride: {
-        id: ride.id,
-        riderName: user[0].name,
-        riderPhone: phone,
-        pickupName,
-        dropName,
-        distanceKm: Math.round(distanceKm * 10) / 10,
-        durationMinutes,
-        baseFare,
-        riderProposedFare,
-        category,
-      },
-    });
-  }
-
   return c.json({
     ride: {
       id: ride.id,
@@ -94,6 +71,7 @@ ridesRouter.post("/", async (c) => {
 });
 
 ridesRouter.get("/available", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const availableRides = await db
     .select()
     .from(rides)
@@ -105,6 +83,7 @@ ridesRouter.get("/available", async (c) => {
 });
 
 ridesRouter.get("/:id", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const rideId = c.req.param("id");
 
   const ride = await db.select().from(rides).where(eq(rides.id, rideId)).limit(1);
@@ -117,6 +96,7 @@ ridesRouter.get("/:id", async (c) => {
 });
 
 ridesRouter.put("/:id/accept", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const rideId = c.req.param("id");
   const phone = c.get("phone") as string;
 
@@ -148,17 +128,11 @@ ridesRouter.put("/:id/accept", async (c) => {
 
   await db.update(captains).set({ isAvailable: false, updatedAt: new Date() }).where(eq(captains.phone, phone));
 
-  broadcastToAll({
-    type: "ride:confirmed",
-    ride: updated,
-    riderPhone: ride[0].riderPhone,
-    captainPhone: phone,
-  });
-
   return c.json({ ride: updated });
 });
 
 ridesRouter.put("/:id/counter", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const rideId = c.req.param("id");
   const phone = c.get("phone") as string;
   const body = await c.req.json();
@@ -191,17 +165,11 @@ ridesRouter.put("/:id/counter", async (c) => {
     .where(eq(rides.id, rideId))
     .returning();
 
-  broadcastToAll({
-    type: "ride:counter",
-    ride: updated,
-    riderPhone: ride[0].riderPhone,
-    captainPhone: phone,
-  });
-
   return c.json({ ride: updated });
 });
 
 ridesRouter.put("/:id/reject", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const rideId = c.req.param("id");
   const phone = c.get("phone") as string;
 
@@ -210,17 +178,11 @@ ridesRouter.put("/:id/reject", async (c) => {
     return c.json({ error: "Ride not found" }, 404);
   }
 
-  broadcastToAll({
-    type: "ride:rejected",
-    rideId,
-    riderPhone: ride[0].riderPhone,
-    captainPhone: phone,
-  });
-
   return c.json({ message: "Ride rejected" });
 });
 
 ridesRouter.put("/:id/confirm", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const rideId = c.req.param("id");
   const phone = c.get("phone") as string;
 
@@ -246,17 +208,11 @@ ridesRouter.put("/:id/confirm", async (c) => {
       .where(eq(captains.phone, ride[0].captainPhone));
   }
 
-  broadcastToAll({
-    type: "ride:confirmed",
-    ride: updated,
-    riderPhone: ride[0].riderPhone,
-    captainPhone: ride[0].captainPhone || "",
-  });
-
   return c.json({ ride: updated });
 });
 
 ridesRouter.put("/:id/complete", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const rideId = c.req.param("id");
 
   const ride = await db.select().from(rides).where(eq(rides.id, rideId)).limit(1);
@@ -277,17 +233,11 @@ ridesRouter.put("/:id/complete", async (c) => {
       .where(eq(captains.phone, ride[0].captainPhone));
   }
 
-  broadcastToAll({
-    type: "ride:completed",
-    rideId,
-    riderPhone: ride[0].riderPhone,
-    captainPhone: ride[0].captainPhone || "",
-  });
-
   return c.json({ ride: updated });
 });
 
 ridesRouter.put("/:id/cancel", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const rideId = c.req.param("id");
   const phone = c.get("phone") as string;
 
@@ -309,19 +259,11 @@ ridesRouter.put("/:id/cancel", async (c) => {
       .where(eq(captains.phone, ride[0].captainPhone));
   }
 
-  const isRider = phone === ride[0].riderPhone;
-  broadcastToAll({
-    type: "ride:cancelled",
-    rideId,
-    by: isRider ? "rider" : "captain",
-    riderPhone: ride[0].riderPhone,
-    captainPhone: ride[0].captainPhone || "",
-  });
-
   return c.json({ ride: updated });
 });
 
 ridesRouter.post("/:id/rate", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const rideId = c.req.param("id");
   const phone = c.get("phone") as string;
   const body = await c.req.json();

@@ -1,7 +1,7 @@
 import { Hono } from "hono";
 import { z } from "zod";
 import { eq, and, gt } from "drizzle-orm";
-import { db } from "../db/index.js";
+import { createDb } from "../db/index.js";
 import { users, otpSessions } from "../db/schema.js";
 import { signToken } from "../middleware/auth.js";
 import { generateOtp, isValidPhone, isValidName } from "../utils/helpers.js";
@@ -29,6 +29,7 @@ const verifyOtpSchema = z.object({
 
 auth.post("/register", async (c) => {
   try {
+    const db = createDb(c.env.DATABASE_URL);
     const body = await c.req.json();
     const parsed = registerSchema.safeParse(body);
 
@@ -62,6 +63,7 @@ auth.post("/register", async (c) => {
 
 auth.post("/send-otp", async (c) => {
   try {
+    const db = createDb(c.env.DATABASE_URL);
     const body = await c.req.json();
     const parsed = sendOtpSchema.safeParse(body);
 
@@ -79,7 +81,7 @@ auth.post("/send-otp", async (c) => {
     }
 
     const otp = generateOtp();
-    const expiryMinutes = parseInt(process.env.OTP_EXPIRY_MINUTES || "5");
+    const expiryMinutes = parseInt(c.env.OTP_EXPIRY_MINUTES || "5");
     const expiresAt = new Date(Date.now() + expiryMinutes * 60 * 1000);
 
     await db
@@ -95,9 +97,9 @@ auth.post("/send-otp", async (c) => {
 
     let sent = false;
     if (method === "email" && email) {
-      sent = await sendEmailOtp(email, otp);
+      sent = await sendEmailOtp(c.env, email, otp);
     } else if (method === "telegram" && telegramChatId) {
-      sent = await sendTelegramOtp(telegramChatId, otp);
+      sent = await sendTelegramOtp(c.env, telegramChatId, otp);
     }
 
     if (!sent) {
@@ -116,6 +118,7 @@ auth.post("/send-otp", async (c) => {
 
 auth.post("/verify-otp", async (c) => {
   try {
+    const db = createDb(c.env.DATABASE_URL);
     const body = await c.req.json();
     const parsed = verifyOtpSchema.safeParse(body);
 
@@ -163,7 +166,7 @@ auth.post("/verify-otp", async (c) => {
       user = [newUser];
     }
 
-    const token = signToken({ userId: user[0].id, phone: user[0].phone });
+    const token = signToken(c.env.JWT_SECRET, { userId: user[0].id, phone: user[0].phone });
 
     return c.json({
       token,
@@ -182,6 +185,7 @@ auth.post("/verify-otp", async (c) => {
 });
 
 auth.get("/session", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const phone = c.get("phone") as string;
 
   const user = await db.select().from(users).where(eq(users.phone, phone)).limit(1);
@@ -202,6 +206,7 @@ auth.get("/session", async (c) => {
 });
 
 auth.put("/role", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const phone = c.get("phone") as string;
   const body = await c.req.json();
   const { role } = body;

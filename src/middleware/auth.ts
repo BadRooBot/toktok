@@ -6,12 +6,12 @@ export interface AuthPayload {
   phone: string;
 }
 
-export function signToken(payload: AuthPayload): string {
-  return jwt.sign(payload, process.env.JWT_SECRET!, { expiresIn: "30d" });
+export function signToken(secret: string, payload: AuthPayload): string {
+  return jwt.sign(payload, secret, { expiresIn: "30d" });
 }
 
-export function verifyToken(token: string): AuthPayload {
-  return jwt.verify(token, process.env.JWT_SECRET!) as AuthPayload;
+export function verifyToken(secret: string, token: string): AuthPayload {
+  return jwt.verify(token, secret) as AuthPayload;
 }
 
 export async function authMiddleware(c: Context, next: Next) {
@@ -22,7 +22,8 @@ export async function authMiddleware(c: Context, next: Next) {
 
   const token = authHeader.replace("Bearer ", "");
   try {
-    const payload = verifyToken(token);
+    const secret = c.env.JWT_SECRET;
+    const payload = verifyToken(secret, token);
     c.set("userId", payload.userId);
     c.set("phone", payload.phone);
     await next();

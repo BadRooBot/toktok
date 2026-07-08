@@ -1,0 +1,16 @@
+name = "tuk-tuk-api"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+APP_NAME = "Tuk Tuk"
+OTP_EXPIRY_MINUTES = "5"
+
+[[durable_objects.bindings]]
+name = "WEBSOCKET_HUB"
+class_name = "WebSocketHub"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["WebSocketHub"]

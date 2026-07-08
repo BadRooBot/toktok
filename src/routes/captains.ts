@@ -1,7 +1,7 @@
 import { Hono } from "hono";
 import { z } from "zod";
 import { eq } from "drizzle-orm";
-import { db } from "../db/index.js";
+import { createDb } from "../db/index.js";
 import { captains } from "../db/schema.js";
 
 const captainsRouter = new Hono();
@@ -14,6 +14,7 @@ const setupSchema = z.object({
 });
 
 captainsRouter.post("/setup", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const phone = c.get("phone") as string;
   const body = await c.req.json();
   const parsed = setupSchema.safeParse(body);
@@ -45,6 +46,7 @@ captainsRouter.post("/setup", async (c) => {
 });
 
 captainsRouter.put("/availability", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const phone = c.get("phone") as string;
   const body = await c.req.json();
   const { isAvailable } = body;
@@ -62,6 +64,7 @@ captainsRouter.put("/availability", async (c) => {
 });
 
 captainsRouter.put("/location", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const phone = c.get("phone") as string;
   const body = await c.req.json();
   const { lat, lng } = body;
@@ -79,6 +82,7 @@ captainsRouter.put("/location", async (c) => {
 });
 
 captainsRouter.get("/profile", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
   const phone = c.get("phone") as string;
 
   const captain = await db.select().from(captains).where(eq(captains.phone, phone)).limit(1);

@@ -5,30 +5,30 @@
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/index.ts",
+    "dev:local": "wrangler dev",
     "build": "tsc",
     "start": "node dist/index.js",
+    "deploy": "wrangler deploy",
     "db:generate": "drizzle-kit generate",
     "db:push": "drizzle-kit push",
-    "db:studio": "drizzle-kit studio"
+    "db:studio": "drizzle-kit studio",
+    "secret": "wrangler secret put",
+    "logs": "wrangler tail"
   },
   "dependencies": {
-    "@hono/node-server": "^1.12.0",
     "@neondatabase/serverless": "^0.9.3",
     "dotenv": "^17.4.2",
     "drizzle-orm": "^0.31.0",
     "hono": "^4.4.0",
     "jsonwebtoken": "^9.0.2",
-    "nodemailer": "^6.9.0",
-    "telegraf": "^4.16.0",
-    "ws": "^8.17.0",
     "zod": "^3.23.0"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240923.0",
     "@types/jsonwebtoken": "^9.0.6",
-    "@types/nodemailer": "^6.4.15",
-    "@types/ws": "^8.5.10",
     "drizzle-kit": "^0.22.0",
     "tsx": "^4.15.0",
-    "typescript": "^5.5.0"
+    "typescript": "^5.5.0",
+    "wrangler": "^4.107.1"
   }
 }
