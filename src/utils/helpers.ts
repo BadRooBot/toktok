@@ -34,7 +34,7 @@ export function isValidPhone(phone: string): boolean {
 }
 
 export function isValidName(name: string): boolean {
-  const arabicRegex = /^[\u0600-\u06FF\s]+$/;
+  const nameRegex = /^[\u0600-\u06FFa-zA-Z\s]+$/;
   const words = name.trim().split(/\s+/);
-  return arabicRegex.test(name) && words.length >= 2;
+  return nameRegex.test(name) && words.length >= 2;
 }

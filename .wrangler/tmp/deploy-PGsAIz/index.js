@@ -71,7 +71,6 @@ function notImplementedClass(name) {
 }
 var init_utils = __esm({
   "node_modules/unenv/dist/runtime/_internal/utils.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -86,7 +85,6 @@ var init_utils = __esm({
 var _timeOrigin, _performanceNow, nodeTiming, PerformanceEntry, PerformanceMark, PerformanceMeasure, PerformanceResourceTiming, PerformanceObserverEntryList, Performance, PerformanceObserver, performance;
 var init_performance = __esm({
   "node_modules/unenv/dist/runtime/node/internal/perf_hooks/performance.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -333,7 +331,6 @@ var init_performance = __esm({
 // node_modules/unenv/dist/runtime/node/perf_hooks.mjs
 var init_perf_hooks = __esm({
   "node_modules/unenv/dist/runtime/node/perf_hooks.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -371,7 +368,6 @@ var init_performance2 = __esm({
 var noop_default;
 var init_noop = __esm({
   "node_modules/unenv/dist/runtime/mock/noop.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -385,7 +381,6 @@ import { Writable } from "node:stream";
 var _console, _ignoreErrors, _stderr, _stdout, log, info, trace, debug, table, error, warn, createTask, clear, count, countReset, dir, dirxml, group, groupEnd, groupCollapsed, profile, profileEnd, time, timeEnd, timeLog, timeStamp, Console, _times, _stdoutErrorHandler, _stderrErrorHandler;
 var init_console = __esm({
   "node_modules/unenv/dist/runtime/node/console.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -428,7 +423,6 @@ var init_console = __esm({
 var workerdConsole, assert, clear2, context, count2, countReset2, createTask2, debug2, dir2, dirxml2, error2, group2, groupCollapsed2, groupEnd2, info2, log2, profile2, profileEnd2, table2, time2, timeEnd2, timeLog2, timeStamp2, trace2, warn2, console_default;
 var init_console2 = __esm({
   "node_modules/@cloudflare/unenv-preset/dist/runtime/node/console.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -491,7 +485,6 @@ var init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console = __
 var hrtime;
 var init_hrtime = __esm({
   "node_modules/unenv/dist/runtime/node/internal/process/hrtime.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -519,7 +512,6 @@ var init_hrtime = __esm({
 var ReadStream;
 var init_read_stream = __esm({
   "node_modules/unenv/dist/runtime/node/internal/tty/read-stream.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -545,7 +537,6 @@ var init_read_stream = __esm({
 var WriteStream;
 var init_write_stream = __esm({
   "node_modules/unenv/dist/runtime/node/internal/tty/write-stream.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -603,7 +594,6 @@ var init_write_stream = __esm({
 // node_modules/unenv/dist/runtime/node/tty.mjs
 var init_tty = __esm({
   "node_modules/unenv/dist/runtime/node/tty.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -616,7 +606,6 @@ var init_tty = __esm({
 var NODE_VERSION;
 var init_node_version = __esm({
   "node_modules/unenv/dist/runtime/node/internal/process/node-version.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -629,7 +618,6 @@ import { EventEmitter } from "node:events";
 var Process;
 var init_process = __esm({
   "node_modules/unenv/dist/runtime/node/internal/process/process.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -876,7 +864,6 @@ var init_process = __esm({
 var globalProcess, getBuiltinModule, workerdProcess, unenvProcess, exit, features, platform, _channel, _debugEnd, _debugProcess, _disconnect, _events, _eventsCount, _exiting, _fatalException, _getActiveHandles, _getActiveRequests, _handleQueue, _kill, _linkedBinding, _maxListeners, _pendingMessage, _preload_modules, _rawDebug, _send, _startProfilerIdleNotifier, _stopProfilerIdleNotifier, _tickCallback, abort, addListener, allowedNodeEnvironmentFlags, arch, argv, argv0, assert2, availableMemory, binding, channel, chdir, config, connected, constrainedMemory, cpuUsage, cwd, debugPort, disconnect, dlopen, domain, emit, emitWarning, env, eventNames, execArgv, execPath, exitCode, finalization, getActiveResourcesInfo, getegid, geteuid, getgid, getgroups, getMaxListeners, getuid, hasUncaughtExceptionCaptureCallback, hrtime3, initgroups, kill, listenerCount, listeners, loadEnvFile, mainModule, memoryUsage, moduleLoadList, nextTick, off, on, once, openStdin, permission, pid, ppid, prependListener, prependOnceListener, rawListeners, reallyExit, ref, release, removeAllListeners, removeListener, report, resourceUsage, send, setegid, seteuid, setgid, setgroups, setMaxListeners, setSourceMapsEnabled, setuid, setUncaughtExceptionCaptureCallback, sourceMapsEnabled, stderr, stdin, stdout, throwDeprecation, title, traceDeprecation, umask, unref, uptime, version, versions, _process, process_default;
 var init_process2 = __esm({
   "node_modules/@cloudflare/unenv-preset/dist/runtime/node/process.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -1121,28 +1108,10 @@ var init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process = __
   }
 });
 
-// wrangler-modules-watch:wrangler:modules-watch
-var init_wrangler_modules_watch = __esm({
-  "wrangler-modules-watch:wrangler:modules-watch"() {
-    init_modules_watch_stub();
-    init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
-    init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
-    init_performance2();
-  }
-});
-
-// node_modules/wrangler/templates/modules-watch-stub.js
-var init_modules_watch_stub = __esm({
-  "node_modules/wrangler/templates/modules-watch-stub.js"() {
-    init_wrangler_modules_watch();
-  }
-});
-
 // node_modules/unenv/dist/runtime/node/internal/fs/promises.mjs
 var access, copyFile, cp, open, opendir, rename, truncate, rm, rmdir, mkdir, readdir, readlink, symlink, lstat, stat, link, unlink, chmod, lchmod, lchown, chown, utimes, lutimes, realpath, mkdtemp, writeFile, appendFile, readFile, watch, statfs, glob;
 var init_promises = __esm({
   "node_modules/unenv/dist/runtime/node/internal/fs/promises.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -1246,7 +1215,6 @@ __export(constants_exports, {
 var UV_FS_SYMLINK_DIR, UV_FS_SYMLINK_JUNCTION, O_RDONLY, O_WRONLY, O_RDWR, UV_DIRENT_UNKNOWN, UV_DIRENT_FILE, UV_DIRENT_DIR, UV_DIRENT_LINK, UV_DIRENT_FIFO, UV_DIRENT_SOCKET, UV_DIRENT_CHAR, UV_DIRENT_BLOCK, EXTENSIONLESS_FORMAT_JAVASCRIPT, EXTENSIONLESS_FORMAT_WASM, S_IFMT, S_IFREG, S_IFDIR, S_IFCHR, S_IFBLK, S_IFIFO, S_IFLNK, S_IFSOCK, O_CREAT, O_EXCL, UV_FS_O_FILEMAP, O_NOCTTY, O_TRUNC, O_APPEND, O_DIRECTORY, O_NOATIME, O_NOFOLLOW, O_SYNC, O_DSYNC, O_DIRECT, O_NONBLOCK, S_IRWXU, S_IRUSR, S_IWUSR, S_IXUSR, S_IRWXG, S_IRGRP, S_IWGRP, S_IXGRP, S_IRWXO, S_IROTH, S_IWOTH, S_IXOTH, F_OK, R_OK, W_OK, X_OK, UV_FS_COPYFILE_EXCL, COPYFILE_EXCL, UV_FS_COPYFILE_FICLONE, COPYFILE_FICLONE, UV_FS_COPYFILE_FICLONE_FORCE, COPYFILE_FICLONE_FORCE;
 var init_constants = __esm({
   "node_modules/unenv/dist/runtime/node/internal/fs/constants.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -1315,7 +1283,6 @@ var init_constants = __esm({
 var promises_default;
 var init_promises2 = __esm({
   "node_modules/unenv/dist/runtime/node/fs/promises.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -1363,7 +1330,6 @@ var init_promises2 = __esm({
 var Dir, Dirent, Stats, ReadStream2, WriteStream2, FileReadStream, FileWriteStream;
 var init_classes = __esm({
   "node_modules/unenv/dist/runtime/node/internal/fs/classes.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -1391,7 +1357,6 @@ function callbackify(fn) {
 var access2, appendFile2, chown2, chmod2, copyFile2, cp2, lchown2, lchmod2, link2, lstat2, lutimes2, mkdir2, mkdtemp2, realpath2, open2, opendir2, readdir2, readFile2, readlink2, rename2, rm2, rmdir2, stat2, symlink2, truncate2, unlink2, utimes2, writeFile2, statfs2, close, createReadStream, createWriteStream, exists, fchown, fchmod, fdatasync, fstat, fsync, ftruncate, futimes, lstatSync, read, readv, realpathSync, statSync, unwatchFile, watch2, watchFile, write, writev, _toUnixTimestamp, openAsBlob, glob2, appendFileSync, accessSync, chownSync, chmodSync, closeSync, copyFileSync, cpSync, existsSync, fchownSync, fchmodSync, fdatasyncSync, fstatSync, fsyncSync, ftruncateSync, futimesSync, lchownSync, lchmodSync, linkSync, lutimesSync, mkdirSync, mkdtempSync, openSync, opendirSync, readdirSync, readSync, readvSync, readFileSync, readlinkSync, renameSync, rmSync, rmdirSync, symlinkSync, truncateSync, unlinkSync, utimesSync, writeFileSync, writeSync, writevSync, statfsSync, globSync;
 var init_fs = __esm({
   "node_modules/unenv/dist/runtime/node/internal/fs/fs.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -1498,7 +1463,6 @@ var init_fs = __esm({
 var fs_default;
 var init_fs2 = __esm({
   "node_modules/unenv/dist/runtime/node/fs.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -1623,7 +1587,6 @@ var init_fs2 = __esm({
 // node-built-in-modules:fs
 var require_fs = __commonJS({
   "node-built-in-modules:fs"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -1636,7 +1599,6 @@ var require_fs = __commonJS({
 import libDefault from "path";
 var require_path = __commonJS({
   "node-built-in-modules:path"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -1648,7 +1610,6 @@ var require_path = __commonJS({
 var UV_UDP_REUSEADDR, dlopen2, errno, signals, priority;
 var init_constants2 = __esm({
   "node_modules/unenv/dist/runtime/node/internal/os/constants.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -1791,7 +1752,6 @@ var init_constants2 = __esm({
 var constants, NUM_CPUS, availableParallelism, arch2, machine, endianness, cpus, getPriority, setPriority, homedir, tmpdir, devNull, freemem, totalmem, loadavg, uptime2, hostname, networkInterfaces, platform2, type, release2, version2, userInfo, EOL, os_default;
 var init_os = __esm({
   "node_modules/unenv/dist/runtime/node/os.mjs"() {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -1919,7 +1879,6 @@ var init_os = __esm({
 // node-built-in-modules:os
 var require_os = __commonJS({
   "node-built-in-modules:os"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -1932,7 +1891,6 @@ var require_os = __commonJS({
 import libDefault2 from "crypto";
 var require_crypto = __commonJS({
   "node-built-in-modules:crypto"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -1943,7 +1901,6 @@ var require_crypto = __commonJS({
 // node_modules/dotenv/lib/main.js
 var require_main = __commonJS({
   "node_modules/dotenv/lib/main.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -2284,7 +2241,6 @@ var require_main = __commonJS({
 // node_modules/dotenv/lib/env-options.js
 var require_env_options = __commonJS({
   "node_modules/dotenv/lib/env-options.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -2314,7 +2270,6 @@ var require_env_options = __commonJS({
 // node_modules/dotenv/lib/cli-options.js
 var require_cli_options = __commonJS({
   "node_modules/dotenv/lib/cli-options.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -2339,7 +2294,6 @@ var require_cli_options = __commonJS({
 import libDefault3 from "buffer";
 var require_buffer = __commonJS({
   "node-built-in-modules:buffer"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -2350,7 +2304,6 @@ var require_buffer = __commonJS({
 // node_modules/safe-buffer/index.js
 var require_safe_buffer = __commonJS({
   "node_modules/safe-buffer/index.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -2415,7 +2368,6 @@ var require_safe_buffer = __commonJS({
 import libDefault4 from "stream";
 var require_stream = __commonJS({
   "node-built-in-modules:stream"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -2427,7 +2379,6 @@ var require_stream = __commonJS({
 import libDefault5 from "util";
 var require_util = __commonJS({
   "node-built-in-modules:util"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -2438,7 +2389,6 @@ var require_util = __commonJS({
 // node_modules/jws/lib/data-stream.js
 var require_data_stream = __commonJS({
   "node_modules/jws/lib/data-stream.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -2492,7 +2442,6 @@ var require_data_stream = __commonJS({
 var require_param_bytes_for_alg = __commonJS({
   "node_modules/ecdsa-sig-formatter/src/param-bytes-for-alg.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -2522,7 +2471,6 @@ var require_param_bytes_for_alg = __commonJS({
 var require_ecdsa_sig_formatter = __commonJS({
   "node_modules/ecdsa-sig-formatter/src/ecdsa-sig-formatter.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -2671,25 +2619,24 @@ var require_ecdsa_sig_formatter = __commonJS({
 var require_buffer_equal_constant_time = __commonJS({
   "node_modules/buffer-equal-constant-time/index.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var Buffer2 = require_buffer().Buffer;
     var SlowBuffer = require_buffer().SlowBuffer;
     module.exports = bufferEq;
-    function bufferEq(a2, b) {
-      if (!Buffer2.isBuffer(a2) || !Buffer2.isBuffer(b)) {
+    function bufferEq(a4, b2) {
+      if (!Buffer2.isBuffer(a4) || !Buffer2.isBuffer(b2)) {
         return false;
       }
-      if (a2.length !== b.length) {
+      if (a4.length !== b2.length) {
         return false;
       }
-      var c = 0;
-      for (var i = 0; i < a2.length; i++) {
-        c |= a2[i] ^ b[i];
+      var c2 = 0;
+      for (var i = 0; i < a4.length; i++) {
+        c2 |= a4[i] ^ b2[i];
       }
-      return c === 0;
+      return c2 === 0;
     }
     __name(bufferEq, "bufferEq");
     bufferEq.install = function() {
@@ -2709,7 +2656,6 @@ var require_buffer_equal_constant_time = __commonJS({
 // node_modules/jwa/index.js
 var require_jwa = __commonJS({
   "node_modules/jwa/index.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -2826,16 +2772,16 @@ var require_jwa = __commonJS({
     }
     __name(createHmacSigner, "createHmacSigner");
     var bufferEqual;
-    var timingSafeEqual = "timingSafeEqual" in crypto2 ? /* @__PURE__ */ __name(function timingSafeEqual2(a2, b) {
-      if (a2.byteLength !== b.byteLength) {
+    var timingSafeEqual = "timingSafeEqual" in crypto2 ? /* @__PURE__ */ __name(function timingSafeEqual2(a4, b2) {
+      if (a4.byteLength !== b2.byteLength) {
         return false;
       }
-      return crypto2.timingSafeEqual(a2, b);
-    }, "timingSafeEqual") : /* @__PURE__ */ __name(function timingSafeEqual2(a2, b) {
+      return crypto2.timingSafeEqual(a4, b2);
+    }, "timingSafeEqual") : /* @__PURE__ */ __name(function timingSafeEqual2(a4, b2) {
       if (!bufferEqual) {
         bufferEqual = require_buffer_equal_constant_time();
       }
-      return bufferEqual(a2, b);
+      return bufferEqual(a4, b2);
     }, "timingSafeEqual");
     function createHmacVerifier(bits) {
       return /* @__PURE__ */ __name(function verify(thing, signature, secret) {
@@ -2955,7 +2901,6 @@ var require_jwa = __commonJS({
 // node_modules/jws/lib/tostring.js
 var require_tostring = __commonJS({
   "node_modules/jws/lib/tostring.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -2973,7 +2918,6 @@ var require_tostring = __commonJS({
 // node_modules/jws/lib/sign-stream.js
 var require_sign_stream = __commonJS({
   "node_modules/jws/lib/sign-stream.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3056,7 +3000,6 @@ var require_sign_stream = __commonJS({
 // node_modules/jws/lib/verify-stream.js
 var require_verify_stream = __commonJS({
   "node_modules/jws/lib/verify-stream.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3185,7 +3128,6 @@ var require_verify_stream = __commonJS({
 // node_modules/jws/index.js
 var require_jws = __commonJS({
   "node_modules/jws/index.js"(exports) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3222,7 +3164,6 @@ var require_jws = __commonJS({
 // node_modules/jsonwebtoken/decode.js
 var require_decode = __commonJS({
   "node_modules/jsonwebtoken/decode.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3258,7 +3199,6 @@ var require_decode = __commonJS({
 // node_modules/jsonwebtoken/lib/JsonWebTokenError.js
 var require_JsonWebTokenError = __commonJS({
   "node_modules/jsonwebtoken/lib/JsonWebTokenError.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3280,7 +3220,6 @@ var require_JsonWebTokenError = __commonJS({
 // node_modules/jsonwebtoken/lib/NotBeforeError.js
 var require_NotBeforeError = __commonJS({
   "node_modules/jsonwebtoken/lib/NotBeforeError.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3299,7 +3238,6 @@ var require_NotBeforeError = __commonJS({
 // node_modules/jsonwebtoken/lib/TokenExpiredError.js
 var require_TokenExpiredError = __commonJS({
   "node_modules/jsonwebtoken/lib/TokenExpiredError.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3318,16 +3256,15 @@ var require_TokenExpiredError = __commonJS({
 // node_modules/ms/index.js
 var require_ms = __commonJS({
   "node_modules/ms/index.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var s = 1e3;
     var m2 = s * 60;
     var h = m2 * 60;
-    var d = h * 24;
-    var w = d * 7;
-    var y2 = d * 365.25;
+    var d2 = h * 24;
+    var w2 = d2 * 7;
+    var y2 = d2 * 365.25;
     module.exports = function(val, options) {
       options = options || {};
       var type2 = typeof val;
@@ -3363,11 +3300,11 @@ var require_ms = __commonJS({
         case "weeks":
         case "week":
         case "w":
-          return n * w;
+          return n * w2;
         case "days":
         case "day":
         case "d":
-          return n * d;
+          return n * d2;
         case "hours":
         case "hour":
         case "hrs":
@@ -3399,8 +3336,8 @@ var require_ms = __commonJS({
     __name(parse, "parse");
     function fmtShort(ms2) {
       var msAbs = Math.abs(ms2);
-      if (msAbs >= d) {
-        return Math.round(ms2 / d) + "d";
+      if (msAbs >= d2) {
+        return Math.round(ms2 / d2) + "d";
       }
       if (msAbs >= h) {
         return Math.round(ms2 / h) + "h";
@@ -3416,8 +3353,8 @@ var require_ms = __commonJS({
     __name(fmtShort, "fmtShort");
     function fmtLong(ms2) {
       var msAbs = Math.abs(ms2);
-      if (msAbs >= d) {
-        return plural(ms2, msAbs, d, "day");
+      if (msAbs >= d2) {
+        return plural(ms2, msAbs, d2, "day");
       }
       if (msAbs >= h) {
         return plural(ms2, msAbs, h, "hour");
@@ -3442,7 +3379,6 @@ var require_ms = __commonJS({
 // node_modules/jsonwebtoken/lib/timespan.js
 var require_timespan = __commonJS({
   "node_modules/jsonwebtoken/lib/timespan.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3468,7 +3404,6 @@ var require_timespan = __commonJS({
 var require_constants = __commonJS({
   "node_modules/semver/internal/constants.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3504,7 +3439,6 @@ var require_constants = __commonJS({
 var require_debug = __commonJS({
   "node_modules/semver/internal/debug.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3518,7 +3452,6 @@ var require_debug = __commonJS({
 var require_re = __commonJS({
   "node_modules/semver/internal/re.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3610,7 +3543,6 @@ var require_re = __commonJS({
 var require_parse_options = __commonJS({
   "node_modules/semver/internal/parse-options.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3633,24 +3565,23 @@ var require_parse_options = __commonJS({
 var require_identifiers = __commonJS({
   "node_modules/semver/internal/identifiers.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var numeric = /^[0-9]+$/;
-    var compareIdentifiers = /* @__PURE__ */ __name((a2, b) => {
-      if (typeof a2 === "number" && typeof b === "number") {
-        return a2 === b ? 0 : a2 < b ? -1 : 1;
+    var compareIdentifiers = /* @__PURE__ */ __name((a4, b2) => {
+      if (typeof a4 === "number" && typeof b2 === "number") {
+        return a4 === b2 ? 0 : a4 < b2 ? -1 : 1;
       }
-      const anum = numeric.test(a2);
-      const bnum = numeric.test(b);
+      const anum = numeric.test(a4);
+      const bnum = numeric.test(b2);
       if (anum && bnum) {
-        a2 = +a2;
-        b = +b;
+        a4 = +a4;
+        b2 = +b2;
       }
-      return a2 === b ? 0 : anum && !bnum ? -1 : bnum && !anum ? 1 : a2 < b ? -1 : 1;
+      return a4 === b2 ? 0 : anum && !bnum ? -1 : bnum && !anum ? 1 : a4 < b2 ? -1 : 1;
     }, "compareIdentifiers");
-    var rcompareIdentifiers = /* @__PURE__ */ __name((a2, b) => compareIdentifiers(b, a2), "rcompareIdentifiers");
+    var rcompareIdentifiers = /* @__PURE__ */ __name((a4, b2) => compareIdentifiers(b2, a4), "rcompareIdentifiers");
     module.exports = {
       compareIdentifiers,
       rcompareIdentifiers
@@ -3662,7 +3593,6 @@ var require_identifiers = __commonJS({
 var require_semver = __commonJS({
   "node_modules/semver/classes/semver.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3800,19 +3730,19 @@ var require_semver = __commonJS({
         }
         let i = 0;
         do {
-          const a2 = this.prerelease[i];
-          const b = other.prerelease[i];
-          debug3("prerelease compare", i, a2, b);
-          if (a2 === void 0 && b === void 0) {
+          const a4 = this.prerelease[i];
+          const b2 = other.prerelease[i];
+          debug3("prerelease compare", i, a4, b2);
+          if (a4 === void 0 && b2 === void 0) {
             return 0;
-          } else if (b === void 0) {
+          } else if (b2 === void 0) {
             return 1;
-          } else if (a2 === void 0) {
+          } else if (a4 === void 0) {
             return -1;
-          } else if (a2 === b) {
+          } else if (a4 === b2) {
             continue;
           } else {
-            return compareIdentifiers(a2, b);
+            return compareIdentifiers(a4, b2);
           }
         } while (++i);
       }
@@ -3822,19 +3752,19 @@ var require_semver = __commonJS({
         }
         let i = 0;
         do {
-          const a2 = this.build[i];
-          const b = other.build[i];
-          debug3("build compare", i, a2, b);
-          if (a2 === void 0 && b === void 0) {
+          const a4 = this.build[i];
+          const b2 = other.build[i];
+          debug3("build compare", i, a4, b2);
+          if (a4 === void 0 && b2 === void 0) {
             return 0;
-          } else if (b === void 0) {
+          } else if (b2 === void 0) {
             return 1;
-          } else if (a2 === void 0) {
+          } else if (a4 === void 0) {
             return -1;
-          } else if (a2 === b) {
+          } else if (a4 === b2) {
             continue;
           } else {
-            return compareIdentifiers(a2, b);
+            return compareIdentifiers(a4, b2);
           }
         } while (++i);
       }
@@ -3961,7 +3891,6 @@ var require_semver = __commonJS({
 var require_parse = __commonJS({
   "node_modules/semver/functions/parse.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -3987,14 +3916,13 @@ var require_parse = __commonJS({
 var require_valid = __commonJS({
   "node_modules/semver/functions/valid.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var parse = require_parse();
     var valid = /* @__PURE__ */ __name((version4, options) => {
-      const v2 = parse(version4, options);
-      return v2 ? v2.version : null;
+      const v3 = parse(version4, options);
+      return v3 ? v3.version : null;
     }, "valid");
     module.exports = valid;
   }
@@ -4004,7 +3932,6 @@ var require_valid = __commonJS({
 var require_clean = __commonJS({
   "node_modules/semver/functions/clean.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -4021,7 +3948,6 @@ var require_clean = __commonJS({
 var require_inc = __commonJS({
   "node_modules/semver/functions/inc.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -4049,21 +3975,20 @@ var require_inc = __commonJS({
 var require_diff = __commonJS({
   "node_modules/semver/functions/diff.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var parse = require_parse();
     var diff = /* @__PURE__ */ __name((version1, version22) => {
       const v1 = parse(version1, null, true);
-      const v2 = parse(version22, null, true);
-      const comparison = v1.compare(v2);
+      const v22 = parse(version22, null, true);
+      const comparison = v1.compare(v22);
       if (comparison === 0) {
         return null;
       }
       const v1Higher = comparison > 0;
-      const highVersion = v1Higher ? v1 : v2;
-      const lowVersion = v1Higher ? v2 : v1;
+      const highVersion = v1Higher ? v1 : v22;
+      const lowVersion = v1Higher ? v22 : v1;
       const highHasPre = !!highVersion.prerelease.length;
       const lowHasPre = !!lowVersion.prerelease.length;
       if (lowHasPre && !highHasPre) {
@@ -4078,13 +4003,13 @@ var require_diff = __commonJS({
         }
       }
       const prefix = highHasPre ? "pre" : "";
-      if (v1.major !== v2.major) {
+      if (v1.major !== v22.major) {
         return prefix + "major";
       }
-      if (v1.minor !== v2.minor) {
+      if (v1.minor !== v22.minor) {
         return prefix + "minor";
       }
-      if (v1.patch !== v2.patch) {
+      if (v1.patch !== v22.patch) {
         return prefix + "patch";
       }
       return "prerelease";
@@ -4097,12 +4022,11 @@ var require_diff = __commonJS({
 var require_major = __commonJS({
   "node_modules/semver/functions/major.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var SemVer = require_semver();
-    var major = /* @__PURE__ */ __name((a2, loose) => new SemVer(a2, loose).major, "major");
+    var major = /* @__PURE__ */ __name((a4, loose) => new SemVer(a4, loose).major, "major");
     module.exports = major;
   }
 });
@@ -4111,12 +4035,11 @@ var require_major = __commonJS({
 var require_minor = __commonJS({
   "node_modules/semver/functions/minor.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var SemVer = require_semver();
-    var minor = /* @__PURE__ */ __name((a2, loose) => new SemVer(a2, loose).minor, "minor");
+    var minor = /* @__PURE__ */ __name((a4, loose) => new SemVer(a4, loose).minor, "minor");
     module.exports = minor;
   }
 });
@@ -4125,12 +4048,11 @@ var require_minor = __commonJS({
 var require_patch = __commonJS({
   "node_modules/semver/functions/patch.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var SemVer = require_semver();
-    var patch = /* @__PURE__ */ __name((a2, loose) => new SemVer(a2, loose).patch, "patch");
+    var patch = /* @__PURE__ */ __name((a4, loose) => new SemVer(a4, loose).patch, "patch");
     module.exports = patch;
   }
 });
@@ -4139,7 +4061,6 @@ var require_patch = __commonJS({
 var require_prerelease = __commonJS({
   "node_modules/semver/functions/prerelease.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -4156,12 +4077,11 @@ var require_prerelease = __commonJS({
 var require_compare = __commonJS({
   "node_modules/semver/functions/compare.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var SemVer = require_semver();
-    var compare = /* @__PURE__ */ __name((a2, b, loose) => new SemVer(a2, loose).compare(new SemVer(b, loose)), "compare");
+    var compare = /* @__PURE__ */ __name((a4, b2, loose) => new SemVer(a4, loose).compare(new SemVer(b2, loose)), "compare");
     module.exports = compare;
   }
 });
@@ -4170,12 +4090,11 @@ var require_compare = __commonJS({
 var require_rcompare = __commonJS({
   "node_modules/semver/functions/rcompare.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var compare = require_compare();
-    var rcompare = /* @__PURE__ */ __name((a2, b, loose) => compare(b, a2, loose), "rcompare");
+    var rcompare = /* @__PURE__ */ __name((a4, b2, loose) => compare(b2, a4, loose), "rcompare");
     module.exports = rcompare;
   }
 });
@@ -4184,12 +4103,11 @@ var require_rcompare = __commonJS({
 var require_compare_loose = __commonJS({
   "node_modules/semver/functions/compare-loose.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var compare = require_compare();
-    var compareLoose = /* @__PURE__ */ __name((a2, b) => compare(a2, b, true), "compareLoose");
+    var compareLoose = /* @__PURE__ */ __name((a4, b2) => compare(a4, b2, true), "compareLoose");
     module.exports = compareLoose;
   }
 });
@@ -4198,14 +4116,13 @@ var require_compare_loose = __commonJS({
 var require_compare_build = __commonJS({
   "node_modules/semver/functions/compare-build.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var SemVer = require_semver();
-    var compareBuild = /* @__PURE__ */ __name((a2, b, loose) => {
-      const versionA = new SemVer(a2, loose);
-      const versionB = new SemVer(b, loose);
+    var compareBuild = /* @__PURE__ */ __name((a4, b2, loose) => {
+      const versionA = new SemVer(a4, loose);
+      const versionB = new SemVer(b2, loose);
       return versionA.compare(versionB) || versionA.compareBuild(versionB);
     }, "compareBuild");
     module.exports = compareBuild;
@@ -4216,12 +4133,11 @@ var require_compare_build = __commonJS({
 var require_sort = __commonJS({
   "node_modules/semver/functions/sort.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var compareBuild = require_compare_build();
-    var sort = /* @__PURE__ */ __name((list, loose) => list.sort((a2, b) => compareBuild(a2, b, loose)), "sort");
+    var sort = /* @__PURE__ */ __name((list, loose) => list.sort((a4, b2) => compareBuild(a4, b2, loose)), "sort");
     module.exports = sort;
   }
 });
@@ -4230,12 +4146,11 @@ var require_sort = __commonJS({
 var require_rsort = __commonJS({
   "node_modules/semver/functions/rsort.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var compareBuild = require_compare_build();
-    var rsort = /* @__PURE__ */ __name((list, loose) => list.sort((a2, b) => compareBuild(b, a2, loose)), "rsort");
+    var rsort = /* @__PURE__ */ __name((list, loose) => list.sort((a4, b2) => compareBuild(b2, a4, loose)), "rsort");
     module.exports = rsort;
   }
 });
@@ -4244,12 +4159,11 @@ var require_rsort = __commonJS({
 var require_gt = __commonJS({
   "node_modules/semver/functions/gt.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var compare = require_compare();
-    var gt3 = /* @__PURE__ */ __name((a2, b, loose) => compare(a2, b, loose) > 0, "gt");
+    var gt3 = /* @__PURE__ */ __name((a4, b2, loose) => compare(a4, b2, loose) > 0, "gt");
     module.exports = gt3;
   }
 });
@@ -4258,12 +4172,11 @@ var require_gt = __commonJS({
 var require_lt = __commonJS({
   "node_modules/semver/functions/lt.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var compare = require_compare();
-    var lt2 = /* @__PURE__ */ __name((a2, b, loose) => compare(a2, b, loose) < 0, "lt");
+    var lt2 = /* @__PURE__ */ __name((a4, b2, loose) => compare(a4, b2, loose) < 0, "lt");
     module.exports = lt2;
   }
 });
@@ -4272,12 +4185,11 @@ var require_lt = __commonJS({
 var require_eq = __commonJS({
   "node_modules/semver/functions/eq.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var compare = require_compare();
-    var eq2 = /* @__PURE__ */ __name((a2, b, loose) => compare(a2, b, loose) === 0, "eq");
+    var eq2 = /* @__PURE__ */ __name((a4, b2, loose) => compare(a4, b2, loose) === 0, "eq");
     module.exports = eq2;
   }
 });
@@ -4286,12 +4198,11 @@ var require_eq = __commonJS({
 var require_neq = __commonJS({
   "node_modules/semver/functions/neq.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var compare = require_compare();
-    var neq = /* @__PURE__ */ __name((a2, b, loose) => compare(a2, b, loose) !== 0, "neq");
+    var neq = /* @__PURE__ */ __name((a4, b2, loose) => compare(a4, b2, loose) !== 0, "neq");
     module.exports = neq;
   }
 });
@@ -4300,12 +4211,11 @@ var require_neq = __commonJS({
 var require_gte = __commonJS({
   "node_modules/semver/functions/gte.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var compare = require_compare();
-    var gte2 = /* @__PURE__ */ __name((a2, b, loose) => compare(a2, b, loose) >= 0, "gte");
+    var gte2 = /* @__PURE__ */ __name((a4, b2, loose) => compare(a4, b2, loose) >= 0, "gte");
     module.exports = gte2;
   }
 });
@@ -4314,12 +4224,11 @@ var require_gte = __commonJS({
 var require_lte = __commonJS({
   "node_modules/semver/functions/lte.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var compare = require_compare();
-    var lte2 = /* @__PURE__ */ __name((a2, b, loose) => compare(a2, b, loose) <= 0, "lte");
+    var lte2 = /* @__PURE__ */ __name((a4, b2, loose) => compare(a4, b2, loose) <= 0, "lte");
     module.exports = lte2;
   }
 });
@@ -4328,7 +4237,6 @@ var require_lte = __commonJS({
 var require_cmp = __commonJS({
   "node_modules/semver/functions/cmp.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -4338,38 +4246,38 @@ var require_cmp = __commonJS({
     var gte2 = require_gte();
     var lt2 = require_lt();
     var lte2 = require_lte();
-    var cmp = /* @__PURE__ */ __name((a2, op, b, loose) => {
+    var cmp = /* @__PURE__ */ __name((a4, op, b2, loose) => {
       switch (op) {
         case "===":
-          if (typeof a2 === "object") {
-            a2 = a2.version;
+          if (typeof a4 === "object") {
+            a4 = a4.version;
           }
-          if (typeof b === "object") {
-            b = b.version;
+          if (typeof b2 === "object") {
+            b2 = b2.version;
           }
-          return a2 === b;
+          return a4 === b2;
         case "!==":
-          if (typeof a2 === "object") {
-            a2 = a2.version;
+          if (typeof a4 === "object") {
+            a4 = a4.version;
           }
-          if (typeof b === "object") {
-            b = b.version;
+          if (typeof b2 === "object") {
+            b2 = b2.version;
           }
-          return a2 !== b;
+          return a4 !== b2;
         case "":
         case "=":
         case "==":
-          return eq2(a2, b, loose);
+          return eq2(a4, b2, loose);
         case "!=":
-          return neq(a2, b, loose);
+          return neq(a4, b2, loose);
         case ">":
-          return gt3(a2, b, loose);
+          return gt3(a4, b2, loose);
         case ">=":
-          return gte2(a2, b, loose);
+          return gte2(a4, b2, loose);
         case "<":
-          return lt2(a2, b, loose);
+          return lt2(a4, b2, loose);
         case "<=":
-          return lte2(a2, b, loose);
+          return lte2(a4, b2, loose);
         default:
           throw new TypeError(`Invalid operator: ${op}`);
       }
@@ -4382,7 +4290,6 @@ var require_cmp = __commonJS({
 var require_coerce = __commonJS({
   "node_modules/semver/functions/coerce.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -4432,7 +4339,6 @@ var require_coerce = __commonJS({
 var require_truncate = __commonJS({
   "node_modules/semver/functions/truncate.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -4477,7 +4383,6 @@ var require_truncate = __commonJS({
 var require_lrucache = __commonJS({
   "node_modules/semver/internal/lrucache.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -4522,7 +4427,6 @@ var require_lrucache = __commonJS({
 var require_range = __commonJS({
   "node_modules/semver/classes/range.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -4550,19 +4454,19 @@ var require_range = __commonJS({
         this.loose = !!options.loose;
         this.includePrerelease = !!options.includePrerelease;
         this.raw = range.trim().replace(SPACE_CHARACTERS, " ");
-        this.set = this.raw.split("||").map((r) => this.parseRange(r.trim())).filter((c) => c.length);
+        this.set = this.raw.split("||").map((r) => this.parseRange(r.trim())).filter((c2) => c2.length);
         if (!this.set.length) {
           throw new TypeError(`Invalid SemVer Range: ${this.raw}`);
         }
         if (this.set.length > 1) {
           const first = this.set[0];
-          this.set = this.set.filter((c) => !isNullSet(c[0]));
+          this.set = this.set.filter((c2) => !isNullSet(c2[0]));
           if (this.set.length === 0) {
             this.set = [first];
           } else if (this.set.length > 1) {
-            for (const c of this.set) {
-              if (c.length === 1 && isAny(c[0])) {
-                this.set = [c];
+            for (const c2 of this.set) {
+              if (c2.length === 1 && isAny(c2[0])) {
+                this.set = [c2];
                 break;
               }
             }
@@ -4686,8 +4590,8 @@ var require_range = __commonJS({
     } = require_re();
     var { FLAG_INCLUDE_PRERELEASE, FLAG_LOOSE } = require_constants();
     var BUILDSTRIPRE = new RegExp(src[t.BUILD], "g");
-    var isNullSet = /* @__PURE__ */ __name((c) => c.value === "<0.0.0-0", "isNullSet");
-    var isAny = /* @__PURE__ */ __name((c) => c.value === "", "isAny");
+    var isNullSet = /* @__PURE__ */ __name((c2) => c2.value === "<0.0.0-0", "isNullSet");
+    var isAny = /* @__PURE__ */ __name((c2) => c2.value === "", "isAny");
     var isSatisfiable = /* @__PURE__ */ __name((comparators, options) => {
       let result = true;
       const remainingComparators = comparators.slice();
@@ -4714,47 +4618,47 @@ var require_range = __commonJS({
       return comp;
     }, "parseComparator");
     var isX = /* @__PURE__ */ __name((id) => !id || id.toLowerCase() === "x" || id === "*", "isX");
-    var invalidXRangeOrder = /* @__PURE__ */ __name((M, m2, p2) => isX(M) && !isX(m2) || isX(m2) && p2 && !isX(p2), "invalidXRangeOrder");
+    var invalidXRangeOrder = /* @__PURE__ */ __name((M, m2, p3) => isX(M) && !isX(m2) || isX(m2) && p3 && !isX(p3), "invalidXRangeOrder");
     var replaceTildes = /* @__PURE__ */ __name((comp, options) => {
-      return comp.trim().split(/\s+/).map((c) => replaceTilde(c, options)).join(" ");
+      return comp.trim().split(/\s+/).map((c2) => replaceTilde(c2, options)).join(" ");
     }, "replaceTildes");
     var replaceTilde = /* @__PURE__ */ __name((comp, options) => {
       const r = options.loose ? re[t.TILDELOOSE] : re[t.TILDE];
       const z2 = options.includePrerelease ? "-0" : "";
-      return comp.replace(r, (_2, M, m2, p2, pr2) => {
-        debug3("tilde", comp, _2, M, m2, p2, pr2);
+      return comp.replace(r, (_2, M, m2, p3, pr2) => {
+        debug3("tilde", comp, _2, M, m2, p3, pr2);
         let ret;
         if (isX(M)) {
           ret = "";
         } else if (isX(m2)) {
           ret = `>=${M}.0.0${z2} <${+M + 1}.0.0-0`;
-        } else if (isX(p2)) {
+        } else if (isX(p3)) {
           ret = `>=${M}.${m2}.0${z2} <${M}.${+m2 + 1}.0-0`;
         } else if (pr2) {
           debug3("replaceTilde pr", pr2);
-          ret = `>=${M}.${m2}.${p2}-${pr2} <${M}.${+m2 + 1}.0-0`;
+          ret = `>=${M}.${m2}.${p3}-${pr2} <${M}.${+m2 + 1}.0-0`;
         } else {
-          ret = `>=${M}.${m2}.${p2} <${M}.${+m2 + 1}.0-0`;
+          ret = `>=${M}.${m2}.${p3} <${M}.${+m2 + 1}.0-0`;
         }
         debug3("tilde return", ret);
         return ret;
       });
     }, "replaceTilde");
     var replaceCarets = /* @__PURE__ */ __name((comp, options) => {
-      return comp.trim().split(/\s+/).map((c) => replaceCaret(c, options)).join(" ");
+      return comp.trim().split(/\s+/).map((c2) => replaceCaret(c2, options)).join(" ");
     }, "replaceCarets");
     var replaceCaret = /* @__PURE__ */ __name((comp, options) => {
       debug3("caret", comp, options);
       const r = options.loose ? re[t.CARETLOOSE] : re[t.CARET];
       const z2 = options.includePrerelease ? "-0" : "";
-      return comp.replace(r, (_2, M, m2, p2, pr2) => {
-        debug3("caret", comp, _2, M, m2, p2, pr2);
+      return comp.replace(r, (_2, M, m2, p3, pr2) => {
+        debug3("caret", comp, _2, M, m2, p3, pr2);
         let ret;
         if (isX(M)) {
           ret = "";
         } else if (isX(m2)) {
           ret = `>=${M}.0.0${z2} <${+M + 1}.0.0-0`;
-        } else if (isX(p2)) {
+        } else if (isX(p3)) {
           if (M === "0") {
             ret = `>=${M}.${m2}.0${z2} <${M}.${+m2 + 1}.0-0`;
           } else {
@@ -4764,23 +4668,23 @@ var require_range = __commonJS({
           debug3("replaceCaret pr", pr2);
           if (M === "0") {
             if (m2 === "0") {
-              ret = `>=${M}.${m2}.${p2}-${pr2} <${M}.${m2}.${+p2 + 1}-0`;
+              ret = `>=${M}.${m2}.${p3}-${pr2} <${M}.${m2}.${+p3 + 1}-0`;
             } else {
-              ret = `>=${M}.${m2}.${p2}-${pr2} <${M}.${+m2 + 1}.0-0`;
+              ret = `>=${M}.${m2}.${p3}-${pr2} <${M}.${+m2 + 1}.0-0`;
             }
           } else {
-            ret = `>=${M}.${m2}.${p2}-${pr2} <${+M + 1}.0.0-0`;
+            ret = `>=${M}.${m2}.${p3}-${pr2} <${+M + 1}.0.0-0`;
           }
         } else {
           debug3("no pr");
           if (M === "0") {
             if (m2 === "0") {
-              ret = `>=${M}.${m2}.${p2} <${M}.${m2}.${+p2 + 1}-0`;
+              ret = `>=${M}.${m2}.${p3} <${M}.${m2}.${+p3 + 1}-0`;
             } else {
-              ret = `>=${M}.${m2}.${p2} <${M}.${+m2 + 1}.0-0`;
+              ret = `>=${M}.${m2}.${p3} <${M}.${+m2 + 1}.0-0`;
             }
           } else {
-            ret = `>=${M}.${m2}.${p2} <${+M + 1}.0.0-0`;
+            ret = `>=${M}.${m2}.${p3} <${+M + 1}.0.0-0`;
           }
         }
         debug3("caret return", ret);
@@ -4789,19 +4693,19 @@ var require_range = __commonJS({
     }, "replaceCaret");
     var replaceXRanges = /* @__PURE__ */ __name((comp, options) => {
       debug3("replaceXRanges", comp, options);
-      return comp.split(/\s+/).map((c) => replaceXRange(c, options)).join(" ");
+      return comp.split(/\s+/).map((c2) => replaceXRange(c2, options)).join(" ");
     }, "replaceXRanges");
     var replaceXRange = /* @__PURE__ */ __name((comp, options) => {
       comp = comp.trim();
       const r = options.loose ? re[t.XRANGELOOSE] : re[t.XRANGE];
-      return comp.replace(r, (ret, gtlt, M, m2, p2, pr2) => {
-        debug3("xRange", comp, ret, gtlt, M, m2, p2, pr2);
-        if (invalidXRangeOrder(M, m2, p2)) {
+      return comp.replace(r, (ret, gtlt, M, m2, p3, pr2) => {
+        debug3("xRange", comp, ret, gtlt, M, m2, p3, pr2);
+        if (invalidXRangeOrder(M, m2, p3)) {
           return comp;
         }
         const xM = isX(M);
         const xm = xM || isX(m2);
-        const xp = xm || isX(p2);
+        const xp = xm || isX(p3);
         const anyX = xp;
         if (gtlt === "=" && anyX) {
           gtlt = "";
@@ -4817,16 +4721,16 @@ var require_range = __commonJS({
           if (xm) {
             m2 = 0;
           }
-          p2 = 0;
+          p3 = 0;
           if (gtlt === ">") {
             gtlt = ">=";
             if (xm) {
               M = +M + 1;
               m2 = 0;
-              p2 = 0;
+              p3 = 0;
             } else {
               m2 = +m2 + 1;
-              p2 = 0;
+              p3 = 0;
             }
           } else if (gtlt === "<=") {
             gtlt = "<";
@@ -4839,7 +4743,7 @@ var require_range = __commonJS({
           if (gtlt === "<") {
             pr2 = "-0";
           }
-          ret = `${gtlt + M}.${m2}.${p2}${pr2}`;
+          ret = `${gtlt + M}.${m2}.${p3}${pr2}`;
         } else if (xm) {
           ret = `>=${M}.0.0${pr2} <${+M + 1}.0.0-0`;
         } else if (xp) {
@@ -4914,7 +4818,6 @@ var require_range = __commonJS({
 var require_comparator = __commonJS({
   "node_modules/semver/classes/comparator.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5034,7 +4937,6 @@ var require_comparator = __commonJS({
 var require_satisfies = __commonJS({
   "node_modules/semver/functions/satisfies.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5055,12 +4957,11 @@ var require_satisfies = __commonJS({
 var require_to_comparators = __commonJS({
   "node_modules/semver/ranges/to-comparators.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
     var Range = require_range();
-    var toComparators = /* @__PURE__ */ __name((range, options) => new Range(range, options).set.map((comp) => comp.map((c) => c.value).join(" ").trim().split(" ")), "toComparators");
+    var toComparators = /* @__PURE__ */ __name((range, options) => new Range(range, options).set.map((comp) => comp.map((c2) => c2.value).join(" ").trim().split(" ")), "toComparators");
     module.exports = toComparators;
   }
 });
@@ -5069,7 +4970,6 @@ var require_to_comparators = __commonJS({
 var require_max_satisfying = __commonJS({
   "node_modules/semver/ranges/max-satisfying.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5084,10 +4984,10 @@ var require_max_satisfying = __commonJS({
       } catch (er) {
         return null;
       }
-      versions2.forEach((v2) => {
-        if (rangeObj.test(v2)) {
-          if (!max || maxSV.compare(v2) === -1) {
-            max = v2;
+      versions2.forEach((v3) => {
+        if (rangeObj.test(v3)) {
+          if (!max || maxSV.compare(v3) === -1) {
+            max = v3;
             maxSV = new SemVer(max, options);
           }
         }
@@ -5102,7 +5002,6 @@ var require_max_satisfying = __commonJS({
 var require_min_satisfying = __commonJS({
   "node_modules/semver/ranges/min-satisfying.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5117,10 +5016,10 @@ var require_min_satisfying = __commonJS({
       } catch (er) {
         return null;
       }
-      versions2.forEach((v2) => {
-        if (rangeObj.test(v2)) {
-          if (!min || minSV.compare(v2) === 1) {
-            min = v2;
+      versions2.forEach((v3) => {
+        if (rangeObj.test(v3)) {
+          if (!min || minSV.compare(v3) === 1) {
+            min = v3;
             minSV = new SemVer(min, options);
           }
         }
@@ -5135,7 +5034,6 @@ var require_min_satisfying = __commonJS({
 var require_min_version = __commonJS({
   "node_modules/semver/ranges/min-version.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5198,7 +5096,6 @@ var require_min_version = __commonJS({
 var require_valid2 = __commonJS({
   "node_modules/semver/ranges/valid.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5218,7 +5115,6 @@ var require_valid2 = __commonJS({
 var require_outside = __commonJS({
   "node_modules/semver/ranges/outside.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5291,7 +5187,6 @@ var require_outside = __commonJS({
 var require_gtr = __commonJS({
   "node_modules/semver/ranges/gtr.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5305,7 +5200,6 @@ var require_gtr = __commonJS({
 var require_ltr = __commonJS({
   "node_modules/semver/ranges/ltr.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5319,7 +5213,6 @@ var require_ltr = __commonJS({
 var require_intersects = __commonJS({
   "node_modules/semver/ranges/intersects.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5337,7 +5230,6 @@ var require_intersects = __commonJS({
 var require_simplify = __commonJS({
   "node_modules/semver/ranges/simplify.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5347,8 +5239,8 @@ var require_simplify = __commonJS({
       const set = [];
       let first = null;
       let prev = null;
-      const v2 = versions2.sort((a2, b) => compare(a2, b, options));
-      for (const version4 of v2) {
+      const v3 = versions2.sort((a4, b2) => compare(a4, b2, options));
+      for (const version4 of v3) {
         const included = satisfies(version4, range, options);
         if (included) {
           prev = version4;
@@ -5370,11 +5262,11 @@ var require_simplify = __commonJS({
       for (const [min, max] of set) {
         if (min === max) {
           ranges.push(min);
-        } else if (!max && min === v2[0]) {
+        } else if (!max && min === v3[0]) {
           ranges.push("*");
         } else if (!max) {
           ranges.push(`>=${min}`);
-        } else if (min === v2[0]) {
+        } else if (min === v3[0]) {
           ranges.push(`<=${max}`);
         } else {
           ranges.push(`${min} - ${max}`);
@@ -5391,7 +5283,6 @@ var require_simplify = __commonJS({
 var require_subset = __commonJS({
   "node_modules/semver/ranges/subset.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5445,13 +5336,13 @@ var require_subset = __commonJS({
       }
       const eqSet = /* @__PURE__ */ new Set();
       let gt3, lt2;
-      for (const c of sub) {
-        if (c.operator === ">" || c.operator === ">=") {
-          gt3 = higherGT(gt3, c, options);
-        } else if (c.operator === "<" || c.operator === "<=") {
-          lt2 = lowerLT(lt2, c, options);
+      for (const c2 of sub) {
+        if (c2.operator === ">" || c2.operator === ">=") {
+          gt3 = higherGT(gt3, c2, options);
+        } else if (c2.operator === "<" || c2.operator === "<=") {
+          lt2 = lowerLT(lt2, c2, options);
         } else {
-          eqSet.add(c.semver);
+          eqSet.add(c2.semver);
         }
       }
       if (eqSet.size > 1) {
@@ -5473,8 +5364,8 @@ var require_subset = __commonJS({
         if (lt2 && !satisfies(eq2, String(lt2), options)) {
           return null;
         }
-        for (const c of dom) {
-          if (!satisfies(eq2, String(c), options)) {
+        for (const c2 of dom) {
+          if (!satisfies(eq2, String(c2), options)) {
             return false;
           }
         }
@@ -5487,40 +5378,40 @@ var require_subset = __commonJS({
       if (needDomLTPre && needDomLTPre.prerelease.length === 1 && lt2.operator === "<" && needDomLTPre.prerelease[0] === 0) {
         needDomLTPre = false;
       }
-      for (const c of dom) {
-        hasDomGT = hasDomGT || c.operator === ">" || c.operator === ">=";
-        hasDomLT = hasDomLT || c.operator === "<" || c.operator === "<=";
+      for (const c2 of dom) {
+        hasDomGT = hasDomGT || c2.operator === ">" || c2.operator === ">=";
+        hasDomLT = hasDomLT || c2.operator === "<" || c2.operator === "<=";
         if (gt3) {
           if (needDomGTPre) {
-            if (c.semver.prerelease && c.semver.prerelease.length && c.semver.major === needDomGTPre.major && c.semver.minor === needDomGTPre.minor && c.semver.patch === needDomGTPre.patch) {
+            if (c2.semver.prerelease && c2.semver.prerelease.length && c2.semver.major === needDomGTPre.major && c2.semver.minor === needDomGTPre.minor && c2.semver.patch === needDomGTPre.patch) {
               needDomGTPre = false;
             }
           }
-          if (c.operator === ">" || c.operator === ">=") {
-            higher = higherGT(gt3, c, options);
-            if (higher === c && higher !== gt3) {
+          if (c2.operator === ">" || c2.operator === ">=") {
+            higher = higherGT(gt3, c2, options);
+            if (higher === c2 && higher !== gt3) {
               return false;
             }
-          } else if (gt3.operator === ">=" && !c.test(gt3.semver)) {
+          } else if (gt3.operator === ">=" && !c2.test(gt3.semver)) {
             return false;
           }
         }
         if (lt2) {
           if (needDomLTPre) {
-            if (c.semver.prerelease && c.semver.prerelease.length && c.semver.major === needDomLTPre.major && c.semver.minor === needDomLTPre.minor && c.semver.patch === needDomLTPre.patch) {
+            if (c2.semver.prerelease && c2.semver.prerelease.length && c2.semver.major === needDomLTPre.major && c2.semver.minor === needDomLTPre.minor && c2.semver.patch === needDomLTPre.patch) {
               needDomLTPre = false;
             }
           }
-          if (c.operator === "<" || c.operator === "<=") {
-            lower = lowerLT(lt2, c, options);
-            if (lower === c && lower !== lt2) {
+          if (c2.operator === "<" || c2.operator === "<=") {
+            lower = lowerLT(lt2, c2, options);
+            if (lower === c2 && lower !== lt2) {
               return false;
             }
-          } else if (lt2.operator === "<=" && !c.test(lt2.semver)) {
+          } else if (lt2.operator === "<=" && !c2.test(lt2.semver)) {
             return false;
           }
         }
-        if (!c.operator && (lt2 || gt3) && gtltComp !== 0) {
+        if (!c2.operator && (lt2 || gt3) && gtltComp !== 0) {
           return false;
         }
       }
@@ -5535,19 +5426,19 @@ var require_subset = __commonJS({
       }
       return true;
     }, "simpleSubset");
-    var higherGT = /* @__PURE__ */ __name((a2, b, options) => {
-      if (!a2) {
-        return b;
+    var higherGT = /* @__PURE__ */ __name((a4, b2, options) => {
+      if (!a4) {
+        return b2;
       }
-      const comp = compare(a2.semver, b.semver, options);
-      return comp > 0 ? a2 : comp < 0 ? b : b.operator === ">" && a2.operator === ">=" ? b : a2;
+      const comp = compare(a4.semver, b2.semver, options);
+      return comp > 0 ? a4 : comp < 0 ? b2 : b2.operator === ">" && a4.operator === ">=" ? b2 : a4;
     }, "higherGT");
-    var lowerLT = /* @__PURE__ */ __name((a2, b, options) => {
-      if (!a2) {
-        return b;
+    var lowerLT = /* @__PURE__ */ __name((a4, b2, options) => {
+      if (!a4) {
+        return b2;
       }
-      const comp = compare(a2.semver, b.semver, options);
-      return comp < 0 ? a2 : comp > 0 ? b : b.operator === "<" && a2.operator === "<=" ? b : a2;
+      const comp = compare(a4.semver, b2.semver, options);
+      return comp < 0 ? a4 : comp > 0 ? b2 : b2.operator === "<" && a4.operator === "<=" ? b2 : a4;
     }, "lowerLT");
     module.exports = subset;
   }
@@ -5557,7 +5448,6 @@ var require_subset = __commonJS({
 var require_semver2 = __commonJS({
   "node_modules/semver/index.js"(exports, module) {
     "use strict";
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5657,7 +5547,6 @@ var require_semver2 = __commonJS({
 // node_modules/jsonwebtoken/lib/asymmetricKeyDetailsSupported.js
 var require_asymmetricKeyDetailsSupported = __commonJS({
   "node_modules/jsonwebtoken/lib/asymmetricKeyDetailsSupported.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5669,7 +5558,6 @@ var require_asymmetricKeyDetailsSupported = __commonJS({
 // node_modules/jsonwebtoken/lib/rsaPssKeyDetailsSupported.js
 var require_rsaPssKeyDetailsSupported = __commonJS({
   "node_modules/jsonwebtoken/lib/rsaPssKeyDetailsSupported.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5681,7 +5569,6 @@ var require_rsaPssKeyDetailsSupported = __commonJS({
 // node_modules/jsonwebtoken/lib/validateAsymmetricKey.js
 var require_validateAsymmetricKey = __commonJS({
   "node_modules/jsonwebtoken/lib/validateAsymmetricKey.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5738,7 +5625,6 @@ var require_validateAsymmetricKey = __commonJS({
 // node_modules/jsonwebtoken/lib/psSupported.js
 var require_psSupported = __commonJS({
   "node_modules/jsonwebtoken/lib/psSupported.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5750,7 +5636,6 @@ var require_psSupported = __commonJS({
 // node_modules/jsonwebtoken/verify.js
 var require_verify = __commonJS({
   "node_modules/jsonwebtoken/verify.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -5969,7 +5854,6 @@ var require_verify = __commonJS({
 // node_modules/lodash.includes/index.js
 var require_lodash = __commonJS({
   "node_modules/lodash.includes/index.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -6183,7 +6067,6 @@ var require_lodash = __commonJS({
 // node_modules/lodash.isboolean/index.js
 var require_lodash2 = __commonJS({
   "node_modules/lodash.isboolean/index.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -6205,7 +6088,6 @@ var require_lodash2 = __commonJS({
 // node_modules/lodash.isinteger/index.js
 var require_lodash3 = __commonJS({
   "node_modules/lodash.isinteger/index.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -6280,7 +6162,6 @@ var require_lodash3 = __commonJS({
 // node_modules/lodash.isnumber/index.js
 var require_lodash4 = __commonJS({
   "node_modules/lodash.isnumber/index.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -6302,7 +6183,6 @@ var require_lodash4 = __commonJS({
 // node_modules/lodash.isplainobject/index.js
 var require_lodash5 = __commonJS({
   "node_modules/lodash.isplainobject/index.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -6354,7 +6234,6 @@ var require_lodash5 = __commonJS({
 // node_modules/lodash.isstring/index.js
 var require_lodash6 = __commonJS({
   "node_modules/lodash.isstring/index.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -6377,7 +6256,6 @@ var require_lodash6 = __commonJS({
 // node_modules/lodash.once/index.js
 var require_lodash7 = __commonJS({
   "node_modules/lodash.once/index.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -6470,7 +6348,6 @@ var require_lodash7 = __commonJS({
 // node_modules/jsonwebtoken/sign.js
 var require_sign = __commonJS({
   "node_modules/jsonwebtoken/sign.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -6703,7 +6580,6 @@ var require_sign = __commonJS({
 // node_modules/jsonwebtoken/index.js
 var require_jsonwebtoken = __commonJS({
   "node_modules/jsonwebtoken/index.js"(exports, module) {
-    init_modules_watch_stub();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
     init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
     init_performance2();
@@ -6718,26 +6594,12 @@ var require_jsonwebtoken = __commonJS({
   }
 });
 
-// .wrangler/tmp/bundle-MxwPWh/middleware-loader.entry.ts
-init_modules_watch_stub();
-init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
-init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
-init_performance2();
-
-// .wrangler/tmp/bundle-MxwPWh/middleware-insertion-facade.js
-init_modules_watch_stub();
-init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
-init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
-init_performance2();
-
 // src/index.ts
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/dotenv/config.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -6752,25 +6614,21 @@ init_performance2();
 })();
 
 // node_modules/hono/dist/index.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/hono.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/hono-base.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/compose.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -6819,44 +6677,37 @@ var compose = /* @__PURE__ */ __name((middleware, onError, onNotFound) => {
 }, "compose");
 
 // node_modules/hono/dist/context.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/request.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/http-exception.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/request/constants.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 var GET_MATCH_RESULT = /* @__PURE__ */ Symbol();
 
 // node_modules/hono/dist/utils/body.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/utils/buffer.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/utils/crypto.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -6955,7 +6806,6 @@ var handleParsingNestedValues = /* @__PURE__ */ __name((form, key, value) => {
 }, "handleParsingNestedValues");
 
 // node_modules/hono/dist/utils/url.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -7078,7 +6928,7 @@ var checkOptionalParameter = /* @__PURE__ */ __name((path) => {
       }
     }
   });
-  return results.filter((v2, i, a2) => a2.indexOf(v2) === i);
+  return results.filter((v3, i, a4) => a4.indexOf(v3) === i);
 }, "checkOptionalParameter");
 var _decodeURI = /* @__PURE__ */ __name((value) => {
   if (!/[%+]/.test(value)) {
@@ -7449,7 +7299,6 @@ var HonoRequest = class {
 };
 
 // node_modules/hono/dist/utils/html.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -7482,7 +7331,7 @@ var resolveCallback = /* @__PURE__ */ __name(async (str, phase, preserveCallback
   } else {
     buffer = [str];
   }
-  const resStr = Promise.all(callbacks.map((c) => c({ phase, buffer, context: context2 }))).then(
+  const resStr = Promise.all(callbacks.map((c2) => c2({ phase, buffer, context: context2 }))).then(
     (res) => Promise.all(
       res.filter(Boolean).map((str2) => resolveCallback(str2, phase, false, context2, buffer))
     ).then(() => buffer[0])
@@ -7616,7 +7465,7 @@ var Context = class {
   set res(_res) {
     if (this.#res && _res) {
       _res = createResponseInstance(_res.body, _res);
-      for (const [k, v2] of this.#res.headers.entries()) {
+      for (const [k, v3] of this.#res.headers.entries()) {
         if (k === "content-type") {
           continue;
         }
@@ -7627,7 +7476,7 @@ var Context = class {
             _res.headers.append("set-cookie", cookie);
           }
         } else {
-          _res.headers.set(k, v2);
+          _res.headers.set(k, v3);
         }
       }
     }
@@ -7782,12 +7631,12 @@ var Context = class {
       }
     }
     if (headers) {
-      for (const [k, v2] of Object.entries(headers)) {
-        if (typeof v2 === "string") {
-          responseHeaders.set(k, v2);
+      for (const [k, v3] of Object.entries(headers)) {
+        if (typeof v3 === "string") {
+          responseHeaders.set(k, v3);
         } else {
           responseHeaders.delete(k);
-          for (const v22 of v2) {
+          for (const v22 of v3) {
             responseHeaders.append(k, v22);
           }
         }
@@ -7905,7 +7754,6 @@ var Context = class {
 };
 
 // node_modules/hono/dist/router.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -7920,23 +7768,22 @@ var UnsupportedPathError = class extends Error {
 };
 
 // node_modules/hono/dist/utils/constants.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 var COMPOSED_HANDLER = "__COMPOSED_HANDLER";
 
 // node_modules/hono/dist/hono-base.js
-var notFoundHandler = /* @__PURE__ */ __name((c) => {
-  return c.text("404 Not Found", 404);
+var notFoundHandler = /* @__PURE__ */ __name((c2) => {
+  return c2.text("404 Not Found", 404);
 }, "notFoundHandler");
-var errorHandler = /* @__PURE__ */ __name((err, c) => {
+var errorHandler = /* @__PURE__ */ __name((err, c2) => {
   if ("getResponse" in err) {
     const res = err.getResponse();
-    return c.newResponse(res.body, res);
+    return c2.newResponse(res.body, res);
   }
   console.error(err);
-  return c.text("Internal Server Error", 500);
+  return c2.text("Internal Server Error", 500);
 }, "errorHandler");
 var Hono = class _Hono {
   static {
@@ -7977,8 +7824,8 @@ var Hono = class _Hono {
       };
     });
     this.on = (method, path, ...handlers) => {
-      for (const p2 of [path].flat()) {
-        this.#path = p2;
+      for (const p3 of [path].flat()) {
+        this.#path = p3;
         for (const m2 of [method].flat()) {
           handlers.map((handler) => {
             this.#addRoute(m2.toUpperCase(), this.#path, handler);
@@ -8041,7 +7888,7 @@ var Hono = class _Hono {
       if (app2.errorHandler === errorHandler) {
         handler = r.handler;
       } else {
-        handler = /* @__PURE__ */ __name(async (c, next) => (await compose([], app2.errorHandler)(c, () => r.handler(c, next))).res, "handler");
+        handler = /* @__PURE__ */ __name(async (c2, next) => (await compose([], app2.errorHandler)(c2, () => r.handler(c2, next))).res, "handler");
         handler[COMPOSED_HANDLER] = r.handler;
       }
       subApp.#addRoute(r.method, r.path, handler, r.basePath);
@@ -8152,16 +7999,16 @@ var Hono = class _Hono {
         }
       }
     }
-    const getOptions = optionHandler ? (c) => {
-      const options2 = optionHandler(c);
+    const getOptions = optionHandler ? (c2) => {
+      const options2 = optionHandler(c2);
       return Array.isArray(options2) ? options2 : [options2];
-    } : (c) => {
+    } : (c2) => {
       let executionContext = void 0;
       try {
-        executionContext = c.executionCtx;
+        executionContext = c2.executionCtx;
       } catch {
       }
-      return [c.env, executionContext];
+      return [c2.env, executionContext];
     };
     replaceRequest ||= (() => {
       const mergedPath = mergePath(this._basePath, path);
@@ -8172,8 +8019,8 @@ var Hono = class _Hono {
         return new Request(url, request);
       };
     })();
-    const handler = /* @__PURE__ */ __name(async (c, next) => {
-      const res = await applicationHandler(replaceRequest(c.req.raw), ...getOptions(c));
+    const handler = /* @__PURE__ */ __name(async (c2, next) => {
+      const res = await applicationHandler(replaceRequest(c2.req.raw), ...getOptions(c2));
       if (res) {
         return res;
       }
@@ -8194,9 +8041,9 @@ var Hono = class _Hono {
     this.router.add(method, path, [handler, r]);
     this.routes.push(r);
   }
-  #handleError(err, c) {
+  #handleError(err, c2) {
     if (err instanceof Error) {
-      return this.errorHandler(err, c);
+      return this.errorHandler(err, c2);
     }
     throw err;
   }
@@ -8206,7 +8053,7 @@ var Hono = class _Hono {
     }
     const path = this.getPath(request, { env: env2 });
     const matchResult = this.router.match(method, path);
-    const c = new Context(request, {
+    const c2 = new Context(request, {
       path,
       matchResult,
       env: env2,
@@ -8216,20 +8063,20 @@ var Hono = class _Hono {
     if (matchResult[0].length === 1) {
       let res;
       try {
-        res = matchResult[0][0][0][0](c, async () => {
-          c.res = await this.#notFoundHandler(c);
+        res = matchResult[0][0][0][0](c2, async () => {
+          c2.res = await this.#notFoundHandler(c2);
         });
       } catch (err) {
-        return this.#handleError(err, c);
+        return this.#handleError(err, c2);
       }
       return res instanceof Promise ? res.then(
-        (resolved) => resolved || (c.finalized ? c.res : this.#notFoundHandler(c))
-      ).catch((err) => this.#handleError(err, c)) : res ?? this.#notFoundHandler(c);
+        (resolved) => resolved || (c2.finalized ? c2.res : this.#notFoundHandler(c2))
+      ).catch((err) => this.#handleError(err, c2)) : res ?? this.#notFoundHandler(c2);
     }
     const composed = compose(matchResult[0], this.errorHandler, this.#notFoundHandler);
     return (async () => {
       try {
-        const context2 = await composed(c);
+        const context2 = await composed(c2);
         if (!context2.finalized) {
           throw new Error(
             "Context is not finalized. Did you forget to return a Response object or `await next()`?"
@@ -8237,7 +8084,7 @@ var Hono = class _Hono {
         }
         return context2.res;
       } catch (err) {
-        return this.#handleError(err, c);
+        return this.#handleError(err, c2);
       }
     })();
   }
@@ -8306,19 +8153,16 @@ var Hono = class _Hono {
 };
 
 // node_modules/hono/dist/router/reg-exp-router/index.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/router/reg-exp-router/router.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/router/reg-exp-router/matcher.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -8344,7 +8188,6 @@ function match(method, path) {
 __name(match, "match");
 
 // node_modules/hono/dist/router/reg-exp-router/node.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -8353,24 +8196,24 @@ var ONLY_WILDCARD_REG_EXP_STR = ".*";
 var TAIL_WILDCARD_REG_EXP_STR = "(?:|/.*)";
 var PATH_ERROR = /* @__PURE__ */ Symbol();
 var regExpMetaChars = new Set(".\\+*[^]$()");
-function compareKey(a2, b) {
-  if (a2.length === 1) {
-    return b.length === 1 ? a2 < b ? -1 : 1 : -1;
+function compareKey(a4, b2) {
+  if (a4.length === 1) {
+    return b2.length === 1 ? a4 < b2 ? -1 : 1 : -1;
   }
-  if (b.length === 1) {
+  if (b2.length === 1) {
     return 1;
   }
-  if (a2 === ONLY_WILDCARD_REG_EXP_STR || a2 === TAIL_WILDCARD_REG_EXP_STR) {
+  if (a4 === ONLY_WILDCARD_REG_EXP_STR || a4 === TAIL_WILDCARD_REG_EXP_STR) {
     return 1;
-  } else if (b === ONLY_WILDCARD_REG_EXP_STR || b === TAIL_WILDCARD_REG_EXP_STR) {
+  } else if (b2 === ONLY_WILDCARD_REG_EXP_STR || b2 === TAIL_WILDCARD_REG_EXP_STR) {
     return -1;
   }
-  if (a2 === LABEL_REG_EXP_STR) {
+  if (a4 === LABEL_REG_EXP_STR) {
     return 1;
-  } else if (b === LABEL_REG_EXP_STR) {
+  } else if (b2 === LABEL_REG_EXP_STR) {
     return -1;
   }
-  return a2.length === b.length ? a2 < b ? -1 : 1 : b.length - a2.length;
+  return a4.length === b2.length ? a4 < b2 ? -1 : 1 : b2.length - a4.length;
 }
 __name(compareKey, "compareKey");
 var Node = class _Node {
@@ -8443,8 +8286,8 @@ var Node = class _Node {
   buildRegExpStr() {
     const childKeys = Object.keys(this.#children).sort(compareKey);
     const strList = childKeys.map((k) => {
-      const c = this.#children[k];
-      return (typeof c.#varIndex === "number" ? `(${k})@${c.#varIndex}` : regExpMetaChars.has(k) ? `\\${k}` : k) + c.buildRegExpStr();
+      const c2 = this.#children[k];
+      return (typeof c2.#varIndex === "number" ? `(${k})@${c2.#varIndex}` : regExpMetaChars.has(k) ? `\\${k}` : k) + c2.buildRegExpStr();
     });
     if (typeof this.#index === "number") {
       strList.unshift(`#${this.#index}`);
@@ -8460,7 +8303,6 @@ var Node = class _Node {
 };
 
 // node_modules/hono/dist/router/reg-exp-router/trie.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -8600,7 +8442,7 @@ function findMiddleware(middleware, path) {
   if (!middleware) {
     return void 0;
   }
-  for (const k of Object.keys(middleware).sort((a2, b) => b.length - a2.length)) {
+  for (const k of Object.keys(middleware).sort((a4, b2) => b2.length - a4.length)) {
     if (buildWildcardRegExp(k).test(path)) {
       return [...middleware[k]];
     }
@@ -8629,8 +8471,8 @@ var RegExpRouter = class {
       ;
       [middleware, routes].forEach((handlerMap) => {
         handlerMap[method] = /* @__PURE__ */ Object.create(null);
-        Object.keys(handlerMap[METHOD_NAME_ALL]).forEach((p2) => {
-          handlerMap[method][p2] = [...handlerMap[METHOD_NAME_ALL][p2]];
+        Object.keys(handlerMap[METHOD_NAME_ALL]).forEach((p3) => {
+          handlerMap[method][p3] = [...handlerMap[METHOD_NAME_ALL][p3]];
         });
       });
     }
@@ -8649,15 +8491,15 @@ var RegExpRouter = class {
       }
       Object.keys(middleware).forEach((m2) => {
         if (method === METHOD_NAME_ALL || method === m2) {
-          Object.keys(middleware[m2]).forEach((p2) => {
-            re.test(p2) && middleware[m2][p2].push([handler, paramCount]);
+          Object.keys(middleware[m2]).forEach((p3) => {
+            re.test(p3) && middleware[m2][p3].push([handler, paramCount]);
           });
         }
       });
       Object.keys(routes).forEach((m2) => {
         if (method === METHOD_NAME_ALL || method === m2) {
           Object.keys(routes[m2]).forEach(
-            (p2) => re.test(p2) && routes[m2][p2].push([handler, paramCount])
+            (p3) => re.test(p3) && routes[m2][p3].push([handler, paramCount])
           );
         }
       });
@@ -8709,19 +8551,16 @@ var RegExpRouter = class {
 };
 
 // node_modules/hono/dist/router/reg-exp-router/prepared-router.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/router/smart-router/index.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/router/smart-router/router.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -8783,19 +8622,16 @@ var SmartRouter = class {
 };
 
 // node_modules/hono/dist/router/trie-router/index.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/router/trie-router/router.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/router/trie-router/node.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -8831,10 +8667,10 @@ var Node2 = class _Node2 {
     const parts = splitRoutingPath(path);
     const possibleKeys = [];
     for (let i = 0, len = parts.length; i < len; i++) {
-      const p2 = parts[i];
+      const p3 = parts[i];
       const nextP = parts[i + 1];
-      const pattern = getPattern(p2, nextP);
-      const key = Array.isArray(pattern) ? pattern[0] : p2;
+      const pattern = getPattern(p3, nextP);
+      const key = Array.isArray(pattern) ? pattern[0] : p3;
       if (key in curNode.#children) {
         curNode = curNode.#children[key];
         if (pattern) {
@@ -8852,7 +8688,7 @@ var Node2 = class _Node2 {
     curNode.#methods.push({
       [method]: {
         handler,
-        possibleKeys: possibleKeys.filter((v2, i, a2) => a2.indexOf(v2) === i),
+        possibleKeys: possibleKeys.filter((v3, i, a4) => a4.indexOf(v3) === i),
         score: this.#order
       }
     });
@@ -8925,9 +8761,9 @@ var Node2 = class _Node2 {
             if (partOffsets === null) {
               partOffsets = new Array(len);
               let offset = path[0] === "/" ? 1 : 0;
-              for (let p2 = 0; p2 < len; p2++) {
-                partOffsets[p2] = offset;
-                offset += parts[p2].length + 1;
+              for (let p3 = 0; p3 < len; p3++) {
+                partOffsets[p3] = offset;
+                offset += parts[p3].length + 1;
               }
             }
             const restPathString = path.substring(partOffsets[i]);
@@ -8968,8 +8804,8 @@ var Node2 = class _Node2 {
       curNodes = shifted ? tempNodes.concat(shifted) : tempNodes;
     }
     if (handlerSets.length > 1) {
-      handlerSets.sort((a2, b) => {
-        return a2.score - b.score;
+      handlerSets.sort((a4, b2) => {
+        return a4.score - b2.score;
       });
     }
     return [handlerSets.map(({ handler, params }) => [handler, params])];
@@ -9020,7 +8856,6 @@ var Hono2 = class extends Hono {
 };
 
 // node_modules/hono/dist/middleware/cors/index.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -9054,12 +8889,12 @@ var cors = /* @__PURE__ */ __name((options) => {
       return () => [];
     }
   })(opts.allowMethods);
-  return /* @__PURE__ */ __name(async function cors2(c, next) {
+  return /* @__PURE__ */ __name(async function cors2(c2, next) {
     function set(key, value) {
-      c.res.headers.set(key, value);
+      c2.res.headers.set(key, value);
     }
     __name(set, "set");
-    const allowOrigin = await findAllowOrigin(c.req.header("origin") || "", c);
+    const allowOrigin = await findAllowOrigin(c2.req.header("origin") || "", c2);
     if (allowOrigin) {
       set("Access-Control-Allow-Origin", allowOrigin);
     }
@@ -9069,51 +8904,49 @@ var cors = /* @__PURE__ */ __name((options) => {
     if (opts.exposeHeaders?.length) {
       set("Access-Control-Expose-Headers", opts.exposeHeaders.join(","));
     }
-    if (c.req.method === "OPTIONS") {
+    if (c2.req.method === "OPTIONS") {
       if (opts.origin !== "*") {
         set("Vary", "Origin");
       }
       if (opts.maxAge != null) {
         set("Access-Control-Max-Age", opts.maxAge.toString());
       }
-      const allowMethods = await findAllowMethods(c.req.header("origin") || "", c);
+      const allowMethods = await findAllowMethods(c2.req.header("origin") || "", c2);
       if (allowMethods.length) {
         set("Access-Control-Allow-Methods", allowMethods.join(","));
       }
       let headers = opts.allowHeaders;
       if (!headers?.length) {
-        const requestHeaders = c.req.header("Access-Control-Request-Headers");
+        const requestHeaders = c2.req.header("Access-Control-Request-Headers");
         if (requestHeaders) {
           headers = requestHeaders.split(/\s*,\s*/);
         }
       }
       if (headers?.length) {
         set("Access-Control-Allow-Headers", headers.join(","));
-        c.res.headers.append("Vary", "Access-Control-Request-Headers");
+        c2.res.headers.append("Vary", "Access-Control-Request-Headers");
       }
-      c.res.headers.delete("Content-Length");
-      c.res.headers.delete("Content-Type");
+      c2.res.headers.delete("Content-Length");
+      c2.res.headers.delete("Content-Type");
       return new Response(null, {
-        headers: c.res.headers,
+        headers: c2.res.headers,
         status: 204,
         statusText: "No Content"
       });
     }
     await next();
     if (opts.origin !== "*") {
-      c.header("Vary", "Origin", { append: true });
+      c2.header("Vary", "Origin", { append: true });
     }
   }, "cors2");
 }, "cors");
 
 // node_modules/hono/dist/middleware/logger/index.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/hono/dist/utils/color.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -9143,7 +8976,7 @@ __name(getColorEnabledAsync, "getColorEnabledAsync");
 // node_modules/hono/dist/middleware/logger/index.js
 var humanize = /* @__PURE__ */ __name((times) => {
   const [delimiter, separator] = [",", "."];
-  const orderTimes = times.map((v2) => v2.replace(/(\d)(?=(\d\d\d)+(?!\d))/g, "$1" + delimiter));
+  const orderTimes = times.map((v3) => v3.replace(/(\d)(?=(\d\d\d)+(?!\d))/g, "$1" + delimiter));
   return orderTimes.join(separator);
 }, "humanize");
 var time3 = /* @__PURE__ */ __name((start) => {
@@ -9172,18 +9005,17 @@ async function log3(fn, prefix, method, path, status = 0, elapsed) {
 }
 __name(log3, "log");
 var logger = /* @__PURE__ */ __name((fn = console.log) => {
-  return /* @__PURE__ */ __name(async function logger2(c, next) {
-    const { method, url } = c.req;
+  return /* @__PURE__ */ __name(async function logger2(c2, next) {
+    const { method, url } = c2.req;
     const path = url.slice(url.indexOf("/", 8));
     await log3(fn, "<--", method, path);
     const start = Date.now();
     await next();
-    await log3(fn, "-->", method, path, c.res.status, time3(start));
+    await log3(fn, "-->", method, path, c2.res.status, time3(start));
   }, "logger2");
 }, "logger");
 
 // src/middleware/auth.ts
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -9196,32 +9028,30 @@ function verifyToken(secret, token) {
   return import_jsonwebtoken.default.verify(token, secret);
 }
 __name(verifyToken, "verifyToken");
-async function authMiddleware(c, next) {
-  const authHeader = c.req.header("Authorization");
+async function authMiddleware(c2, next) {
+  const authHeader = c2.req.header("Authorization");
   if (!authHeader || !authHeader.startsWith("Bearer ")) {
-    return c.json({ error: "Unauthorized" }, 401);
+    return c2.json({ error: "Unauthorized" }, 401);
   }
   const token = authHeader.replace("Bearer ", "");
   try {
-    const secret = c.env.JWT_SECRET;
+    const secret = c2.env.JWT_SECRET;
     const payload = verifyToken(secret, token);
-    c.set("userId", payload.userId);
-    c.set("phone", payload.phone);
+    c2.set("userId", payload.userId);
+    c2.set("phone", payload.phone);
     await next();
   } catch {
-    return c.json({ error: "Invalid token" }, 401);
+    return c2.json({ error: "Invalid token" }, 401);
   }
 }
 __name(authMiddleware, "authMiddleware");
 
 // src/routes/auth.ts
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/zod/index.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -9337,31 +9167,26 @@ __export(external_exports, {
   util: () => util,
   void: () => voidType
 });
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/zod/v3/errors.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/zod/v3/locales/en.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/zod/v3/ZodError.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/zod/v3/helpers/util.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -9737,7 +9562,6 @@ function getErrorMap() {
 __name(getErrorMap, "getErrorMap");
 
 // node_modules/zod/v3/helpers/parseUtil.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -9855,13 +9679,11 @@ var isValid = /* @__PURE__ */ __name((x2) => x2.status === "valid", "isValid");
 var isAsync = /* @__PURE__ */ __name((x2) => typeof Promise !== "undefined" && x2 instanceof Promise, "isAsync");
 
 // node_modules/zod/v3/types.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/zod/v3/helpers/errorUtil.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -12246,17 +12068,17 @@ var ZodDiscriminatedUnion = class _ZodDiscriminatedUnion extends ZodType {
     });
   }
 };
-function mergeValues(a2, b) {
-  const aType = getParsedType(a2);
-  const bType = getParsedType(b);
-  if (a2 === b) {
-    return { valid: true, data: a2 };
+function mergeValues(a4, b2) {
+  const aType = getParsedType(a4);
+  const bType = getParsedType(b2);
+  if (a4 === b2) {
+    return { valid: true, data: a4 };
   } else if (aType === ZodParsedType.object && bType === ZodParsedType.object) {
-    const bKeys = util.objectKeys(b);
-    const sharedKeys = util.objectKeys(a2).filter((key) => bKeys.indexOf(key) !== -1);
-    const newObj = { ...a2, ...b };
+    const bKeys = util.objectKeys(b2);
+    const sharedKeys = util.objectKeys(a4).filter((key) => bKeys.indexOf(key) !== -1);
+    const newObj = { ...a4, ...b2 };
     for (const key of sharedKeys) {
-      const sharedValue = mergeValues(a2[key], b[key]);
+      const sharedValue = mergeValues(a4[key], b2[key]);
       if (!sharedValue.valid) {
         return { valid: false };
       }
@@ -12264,13 +12086,13 @@ function mergeValues(a2, b) {
     }
     return { valid: true, data: newObj };
   } else if (aType === ZodParsedType.array && bType === ZodParsedType.array) {
-    if (a2.length !== b.length) {
+    if (a4.length !== b2.length) {
       return { valid: false };
     }
     const newArray = [];
-    for (let index = 0; index < a2.length; index++) {
-      const itemA = a2[index];
-      const itemB = b[index];
+    for (let index = 0; index < a4.length; index++) {
+      const itemA = a4[index];
+      const itemB = b2[index];
       const sharedValue = mergeValues(itemA, itemB);
       if (!sharedValue.valid) {
         return { valid: false };
@@ -12278,8 +12100,8 @@ function mergeValues(a2, b) {
       newArray.push(sharedValue.data);
     }
     return { valid: true, data: newArray };
-  } else if (aType === ZodParsedType.date && bType === ZodParsedType.date && +a2 === +b) {
-    return { valid: true, data: a2 };
+  } else if (aType === ZodParsedType.date && bType === ZodParsedType.date && +a4 === +b2) {
+    return { valid: true, data: a4 };
   } else {
     return { valid: false };
   }
@@ -13294,10 +13116,10 @@ var ZodPipeline = class _ZodPipeline extends ZodType {
       }
     }
   }
-  static create(a2, b) {
+  static create(a4, b2) {
     return new _ZodPipeline({
-      in: a2,
-      out: b,
+      in: a4,
+      out: b2,
       typeName: ZodFirstPartyTypeKind.ZodPipeline
     });
   }
@@ -13328,8 +13150,8 @@ ZodReadonly.create = (type2, params) => {
   });
 };
 function cleanParams(params, data) {
-  const p2 = typeof params === "function" ? params(data) : typeof params === "string" ? { message: params } : params;
-  const p22 = typeof p2 === "string" ? { message: p2 } : p2;
+  const p3 = typeof params === "function" ? params(data) : typeof params === "string" ? { message: params } : params;
+  const p22 = typeof p3 === "string" ? { message: p3 } : p3;
   return p22;
 }
 __name(cleanParams, "cleanParams");
@@ -13451,19 +13273,16 @@ var coerce = {
 var NEVER = INVALID;
 
 // node_modules/drizzle-orm/alias.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/column.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/entity.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -13538,25 +13357,21 @@ var Column = class {
 };
 
 // node_modules/drizzle-orm/sql/sql.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/pg-core/columns/enum.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/pg-core/columns/common.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/column-builder.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -13659,19 +13474,16 @@ var ColumnBuilder = class {
 };
 
 // node_modules/drizzle-orm/pg-core/foreign-keys.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/pg-core/table.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/table.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -13849,7 +13661,6 @@ var ForeignKey = class {
 };
 
 // node_modules/drizzle-orm/tracing-utils.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -13859,7 +13670,6 @@ function iife(fn, ...args) {
 __name(iife, "iife");
 
 // node_modules/drizzle-orm/pg-core/unique-constraint.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -13923,7 +13733,6 @@ var UniqueConstraint = class {
 };
 
 // node_modules/drizzle-orm/pg-core/utils/array.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -14187,15 +13996,15 @@ var PgArray = class _PgArray extends PgColumn {
     if (typeof value === "string") {
       value = parsePgArray(value);
     }
-    return value.map((v2) => this.baseColumn.mapFromDriverValue(v2));
+    return value.map((v3) => this.baseColumn.mapFromDriverValue(v3));
   }
   mapToDriverValue(value, isNestedArray = false) {
-    const a2 = value.map(
-      (v2) => v2 === null ? null : is(this.baseColumn, _PgArray) ? this.baseColumn.mapToDriverValue(v2, true) : this.baseColumn.mapToDriverValue(v2)
+    const a4 = value.map(
+      (v3) => v3 === null ? null : is(this.baseColumn, _PgArray) ? this.baseColumn.mapToDriverValue(v3, true) : this.baseColumn.mapToDriverValue(v3)
     );
     if (isNestedArray)
-      return a2;
-    return makePgArray(a2);
+      return a4;
+    return makePgArray(a4);
   }
 };
 
@@ -14239,7 +14048,6 @@ var PgEnumColumn = class extends PgColumn {
 };
 
 // node_modules/drizzle-orm/subquery.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -14269,13 +14077,11 @@ var WithSubquery = class extends Subquery {
 };
 
 // node_modules/drizzle-orm/tracing.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/version.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -14317,7 +14123,6 @@ var tracer = {
 };
 
 // node_modules/drizzle-orm/view-common.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -14411,8 +14216,8 @@ var SQL = class _SQL {
       }
       if (Array.isArray(chunk)) {
         const result = [new StringChunk("(")];
-        for (const [i, p2] of chunk.entries()) {
-          result.push(p2);
+        for (const [i, p3] of chunk.entries()) {
+          result.push(p3);
           if (i < chunk.length - 1) {
             result.push(new StringChunk(", "));
           }
@@ -14682,14 +14487,14 @@ var Placeholder = class {
   }
 };
 function fillPlaceholders(params, values) {
-  return params.map((p2) => {
-    if (is(p2, Placeholder)) {
-      if (!(p2.name in values)) {
-        throw new Error(`No value for placeholder "${p2.name}" was provided`);
+  return params.map((p3) => {
+    if (is(p3, Placeholder)) {
+      if (!(p3.name in values)) {
+        throw new Error(`No value for placeholder "${p3.name}" was provided`);
       }
-      return values[p2.name];
+      return values[p3.name];
     }
-    return p2;
+    return p3;
   });
 }
 __name(fillPlaceholders, "fillPlaceholders");
@@ -14819,23 +14624,22 @@ function mapColumnsInAliasedSQLToAlias(query, alias) {
 }
 __name(mapColumnsInAliasedSQLToAlias, "mapColumnsInAliasedSQLToAlias");
 function mapColumnsInSQLToAlias(query, alias) {
-  return sql.join(query.queryChunks.map((c) => {
-    if (is(c, Column)) {
-      return aliasedTableColumn(c, alias);
+  return sql.join(query.queryChunks.map((c2) => {
+    if (is(c2, Column)) {
+      return aliasedTableColumn(c2, alias);
     }
-    if (is(c, SQL)) {
-      return mapColumnsInSQLToAlias(c, alias);
+    if (is(c2, SQL)) {
+      return mapColumnsInSQLToAlias(c2, alias);
     }
-    if (is(c, SQL.Aliased)) {
-      return mapColumnsInAliasedSQLToAlias(c, alias);
+    if (is(c2, SQL.Aliased)) {
+      return mapColumnsInAliasedSQLToAlias(c2, alias);
     }
-    return c;
+    return c2;
   }));
 }
 __name(mapColumnsInSQLToAlias, "mapColumnsInSQLToAlias");
 
 // node_modules/drizzle-orm/errors.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -14861,7 +14665,6 @@ var TransactionRollbackError = class extends DrizzleError {
 };
 
 // node_modules/drizzle-orm/sql/expressions/conditions.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -14880,7 +14683,7 @@ var ne = /* @__PURE__ */ __name((left, right) => {
 }, "ne");
 function and(...unfilteredConditions) {
   const conditions = unfilteredConditions.filter(
-    (c) => c !== void 0
+    (c2) => c2 !== void 0
   );
   if (conditions.length === 0) {
     return void 0;
@@ -14897,7 +14700,7 @@ function and(...unfilteredConditions) {
 __name(and, "and");
 function or(...unfilteredConditions) {
   const conditions = unfilteredConditions.filter(
-    (c) => c !== void 0
+    (c2) => c2 !== void 0
   );
   if (conditions.length === 0) {
     return void 0;
@@ -14933,7 +14736,7 @@ function inArray(column, values) {
     if (values.length === 0) {
       throw new Error("inArray requires at least one value");
     }
-    return sql`${column} in ${values.map((v2) => bindIfParam(v2, column))}`;
+    return sql`${column} in ${values.map((v3) => bindIfParam(v3, column))}`;
   }
   return sql`${column} in ${bindIfParam(values, column)}`;
 }
@@ -14943,7 +14746,7 @@ function notInArray(column, values) {
     if (values.length === 0) {
       throw new Error("notInArray requires at least one value");
     }
-    return sql`${column} not in ${values.map((v2) => bindIfParam(v2, column))}`;
+    return sql`${column} not in ${values.map((v3) => bindIfParam(v3, column))}`;
   }
   return sql`${column} not in ${bindIfParam(values, column)}`;
 }
@@ -14996,7 +14799,6 @@ function notIlike(column, value) {
 __name(notIlike, "notIlike");
 
 // node_modules/drizzle-orm/sql/expressions/select.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -15010,7 +14812,6 @@ function desc(column) {
 __name(desc, "desc");
 
 // node_modules/drizzle-orm/logger.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -15033,11 +14834,11 @@ var DefaultLogger = class {
     this.writer = config2?.writer ?? new ConsoleLogWriter();
   }
   logQuery(query, params) {
-    const stringifiedParams = params.map((p2) => {
+    const stringifiedParams = params.map((p3) => {
       try {
-        return JSON.stringify(p2);
+        return JSON.stringify(p3);
       } catch {
-        return String(p2);
+        return String(p3);
       }
     });
     const paramsStr = stringifiedParams.length ? ` -- params: [${stringifiedParams.join(", ")}]` : "";
@@ -15054,7 +14855,6 @@ var NoopLogger = class {
 };
 
 // node_modules/drizzle-orm/query-promise.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -15085,13 +14885,11 @@ var QueryPromise = class {
 };
 
 // node_modules/drizzle-orm/relations.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/pg-core/primary-keys.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -15300,7 +15098,7 @@ function createOne(sourceTable) {
       sourceTable,
       table3,
       config2,
-      config2?.fields.reduce((res, f) => res && f.notNull, true) ?? false
+      config2?.fields.reduce((res, f2) => res && f2.notNull, true) ?? false
     );
   }, "one");
 }
@@ -15412,7 +15210,6 @@ function mapRelationalRow(tablesConfig, tableConfig, row, buildQueryResultSelect
 __name(mapRelationalRow, "mapRelationalRow");
 
 // node_modules/drizzle-orm/utils.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -15531,13 +15328,11 @@ function getTableLikeName(table3) {
 __name(getTableLikeName, "getTableLikeName");
 
 // src/db/index.ts
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/@neondatabase/serverless/index.mjs
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -15602,11 +15397,11 @@ var In = I((nt) => {
   __name(co, "co");
   a(co, "_byteLength");
   function ho(r) {
-    var e, t = Tn(r), n = t[0], i = t[1], s = new ao(co(r, n, i)), o = 0, u = i > 0 ? n - 4 : n, c;
-    for (c = 0; c < u; c += 4) e = te[r.charCodeAt(c)] << 18 | te[r.charCodeAt(c + 1)] << 12 | te[r.charCodeAt(c + 2)] << 6 | te[r.charCodeAt(c + 3)], s[o++] = e >> 16 & 255, s[o++] = e >> 8 & 255, s[o++] = e & 255;
-    return i === 2 && (e = te[r.charCodeAt(c)] << 2 | te[r.charCodeAt(c + 1)] >> 4, s[o++] = e & 255), i === 1 && (e = te[r.charCodeAt(
-      c
-    )] << 10 | te[r.charCodeAt(c + 1)] << 4 | te[r.charCodeAt(c + 2)] >> 2, s[o++] = e >> 8 & 255, s[o++] = e & 255), s;
+    var e, t = Tn(r), n = t[0], i = t[1], s = new ao(co(r, n, i)), o = 0, u2 = i > 0 ? n - 4 : n, c2;
+    for (c2 = 0; c2 < u2; c2 += 4) e = te[r.charCodeAt(c2)] << 18 | te[r.charCodeAt(c2 + 1)] << 12 | te[r.charCodeAt(c2 + 2)] << 6 | te[r.charCodeAt(c2 + 3)], s[o++] = e >> 16 & 255, s[o++] = e >> 8 & 255, s[o++] = e & 255;
+    return i === 2 && (e = te[r.charCodeAt(c2)] << 2 | te[r.charCodeAt(c2 + 1)] >> 4, s[o++] = e & 255), i === 1 && (e = te[r.charCodeAt(
+      c2
+    )] << 10 | te[r.charCodeAt(c2 + 1)] << 4 | te[r.charCodeAt(c2 + 2)] >> 2, s[o++] = e >> 8 & 255, s[o++] = e & 255), s;
   }
   __name(ho, "ho");
   a(ho, "toByteArray");
@@ -15624,7 +15419,7 @@ var In = I((nt) => {
   __name(fo, "fo");
   a(fo, "encodeChunk");
   function po(r) {
-    for (var e, t = r.length, n = t % 3, i = [], s = 16383, o = 0, u = t - n; o < u; o += s) i.push(fo(r, o, o + s > u ? u : o + s));
+    for (var e, t = r.length, n = t % 3, i = [], s = 16383, o = 0, u2 = t - n; o < u2; o += s) i.push(fo(r, o, o + s > u2 ? u2 : o + s));
     return n === 1 ? (e = r[t - 1], i.push(ae[e >> 2] + ae[e << 4 & 63] + "==")) : n === 2 && (e = (r[t - 2] << 8) + r[t - 1], i.push(ae[e >> 10] + ae[e >> 4 & 63] + ae[e << 2 & 63] + "=")), i.join("");
   }
   __name(po, "po");
@@ -15633,23 +15428,23 @@ var In = I((nt) => {
 var Pn = I((Bt) => {
   p();
   Bt.read = function(r, e, t, n, i) {
-    var s, o, u = i * 8 - n - 1, c = (1 << u) - 1, h = c >> 1, l = -7, d = t ? i - 1 : 0, b = t ? -1 : 1, C = r[e + d];
-    for (d += b, s = C & (1 << -l) - 1, C >>= -l, l += u; l > 0; s = s * 256 + r[e + d], d += b, l -= 8) ;
-    for (o = s & (1 << -l) - 1, s >>= -l, l += n; l > 0; o = o * 256 + r[e + d], d += b, l -= 8) ;
+    var s, o, u2 = i * 8 - n - 1, c2 = (1 << u2) - 1, h = c2 >> 1, l = -7, d2 = t ? i - 1 : 0, b2 = t ? -1 : 1, C = r[e + d2];
+    for (d2 += b2, s = C & (1 << -l) - 1, C >>= -l, l += u2; l > 0; s = s * 256 + r[e + d2], d2 += b2, l -= 8) ;
+    for (o = s & (1 << -l) - 1, s >>= -l, l += n; l > 0; o = o * 256 + r[e + d2], d2 += b2, l -= 8) ;
     if (s === 0) s = 1 - h;
     else {
-      if (s === c) return o ? NaN : (C ? -1 : 1) * (1 / 0);
+      if (s === c2) return o ? NaN : (C ? -1 : 1) * (1 / 0);
       o = o + Math.pow(2, n), s = s - h;
     }
     return (C ? -1 : 1) * o * Math.pow(2, s - n);
   };
   Bt.write = function(r, e, t, n, i, s) {
-    var o, u, c, h = s * 8 - i - 1, l = (1 << h) - 1, d = l >> 1, b = i === 23 ? Math.pow(2, -24) - Math.pow(2, -77) : 0, C = n ? 0 : s - 1, B = n ? 1 : -1, W = e < 0 || e === 0 && 1 / e < 0 ? 1 : 0;
-    for (e = Math.abs(e), isNaN(e) || e === 1 / 0 ? (u = isNaN(e) ? 1 : 0, o = l) : (o = Math.floor(Math.log(e) / Math.LN2), e * (c = Math.pow(2, -o)) < 1 && (o--, c *= 2), o + d >= 1 ? e += b / c : e += b * Math.pow(2, 1 - d), e * c >= 2 && (o++, c /= 2), o + d >= l ? (u = 0, o = l) : o + d >= 1 ? (u = (e * c - 1) * Math.pow(
+    var o, u2, c2, h = s * 8 - i - 1, l = (1 << h) - 1, d2 = l >> 1, b2 = i === 23 ? Math.pow(2, -24) - Math.pow(2, -77) : 0, C = n ? 0 : s - 1, B = n ? 1 : -1, W = e < 0 || e === 0 && 1 / e < 0 ? 1 : 0;
+    for (e = Math.abs(e), isNaN(e) || e === 1 / 0 ? (u2 = isNaN(e) ? 1 : 0, o = l) : (o = Math.floor(Math.log(e) / Math.LN2), e * (c2 = Math.pow(2, -o)) < 1 && (o--, c2 *= 2), o + d2 >= 1 ? e += b2 / c2 : e += b2 * Math.pow(2, 1 - d2), e * c2 >= 2 && (o++, c2 /= 2), o + d2 >= l ? (u2 = 0, o = l) : o + d2 >= 1 ? (u2 = (e * c2 - 1) * Math.pow(
       2,
       i
-    ), o = o + d) : (u = e * Math.pow(2, d - 1) * Math.pow(2, i), o = 0)); i >= 8; r[t + C] = u & 255, C += B, u /= 256, i -= 8) ;
-    for (o = o << i | u, h += i; h > 0; r[t + C] = o & 255, C += B, o /= 256, h -= 8) ;
+    ), o = o + d2) : (u2 = e * Math.pow(2, d2 - 1) * Math.pow(2, i), o = 0)); i >= 8; r[t + C] = u2 & 255, C += B, u2 /= 256, i -= 8) ;
+    for (o = o << i | u2, h += i; h > 0; r[t + C] = o & 255, C += B, o /= 256, h -= 8) ;
     r[t + C - B] |= W * 128;
   };
 });
@@ -15657,13 +15452,13 @@ var $n = I((Le) => {
   "use strict";
   p();
   var Lt = In(), Pe = Pn(), Bn = typeof Symbol == "function" && typeof Symbol.for == "function" ? /* @__PURE__ */ Symbol.for("nodejs.util.inspect.custom") : null;
-  Le.Buffer = f;
+  Le.Buffer = f2;
   Le.SlowBuffer = So;
   Le.INSPECT_MAX_BYTES = 50;
   var it = 2147483647;
   Le.kMaxLength = it;
-  f.TYPED_ARRAY_SUPPORT = yo();
-  !f.TYPED_ARRAY_SUPPORT && typeof console < "u" && typeof console.error == "function" && console.error("This browser lacks typed array (Uint8Array) support which is required by `buffer` v5.x. Use `buffer` v4.x if you require old browser support.");
+  f2.TYPED_ARRAY_SUPPORT = yo();
+  !f2.TYPED_ARRAY_SUPPORT && typeof console < "u" && typeof console.error == "function" && console.error("This browser lacks typed array (Uint8Array) support which is required by `buffer` v5.x. Use `buffer` v4.x if you require old browser support.");
   function yo() {
     try {
       let r = new Uint8Array(1), e = { foo: a(function() {
@@ -15680,15 +15475,15 @@ var $n = I((Le) => {
   __name(yo, "yo");
   a(yo, "typedArraySupport");
   Object.defineProperty(
-    f.prototype,
+    f2.prototype,
     "parent",
     { enumerable: true, get: a(function() {
-      if (f.isBuffer(this)) return this.buffer;
+      if (f2.isBuffer(this)) return this.buffer;
     }, "get") }
   );
-  Object.defineProperty(f.prototype, "offset", { enumerable: true, get: a(
+  Object.defineProperty(f2.prototype, "offset", { enumerable: true, get: a(
     function() {
-      if (f.isBuffer(this)) return this.byteOffset;
+      if (f2.isBuffer(this)) return this.byteOffset;
     },
     "get"
   ) });
@@ -15697,11 +15492,11 @@ var $n = I((Le) => {
     let e = new Uint8Array(
       r
     );
-    return Object.setPrototypeOf(e, f.prototype), e;
+    return Object.setPrototypeOf(e, f2.prototype), e;
   }
   __name(fe, "fe");
   a(fe, "createBuffer");
-  function f(r, e, t) {
+  function f2(r, e, t) {
     if (typeof r == "number") {
       if (typeof e == "string") throw new TypeError('The "string" argument must be of type string. Received type number');
       return Dt(r);
@@ -15712,9 +15507,9 @@ var $n = I((Le) => {
       t
     );
   }
-  __name(f, "f");
-  a(f, "Buffer");
-  f.poolSize = 8192;
+  __name(f2, "f");
+  a(f2, "Buffer");
+  f2.poolSize = 8192;
   function Mn(r, e, t) {
     if (typeof r == "string") return go(
       r,
@@ -15726,20 +15521,20 @@ var $n = I((Le) => {
       return Ft(r, e, t);
     if (typeof r == "number") throw new TypeError('The "value" argument must not be of type number. Received type number');
     let n = r.valueOf && r.valueOf();
-    if (n != null && n !== r) return f.from(n, e, t);
+    if (n != null && n !== r) return f2.from(n, e, t);
     let i = bo(r);
     if (i) return i;
-    if (typeof Symbol < "u" && Symbol.toPrimitive != null && typeof r[Symbol.toPrimitive] == "function") return f.from(r[Symbol.toPrimitive]("string"), e, t);
+    if (typeof Symbol < "u" && Symbol.toPrimitive != null && typeof r[Symbol.toPrimitive] == "function") return f2.from(r[Symbol.toPrimitive]("string"), e, t);
     throw new TypeError("The first argument must be one of type string, Buffer, ArrayBuffer, Array, or Array-like Object. Received type " + typeof r);
   }
   __name(Mn, "Mn");
   a(Mn, "from");
-  f.from = function(r, e, t) {
+  f2.from = function(r, e, t) {
     return Mn(r, e, t);
   };
-  Object.setPrototypeOf(f.prototype, Uint8Array.prototype);
+  Object.setPrototypeOf(f2.prototype, Uint8Array.prototype);
   Object.setPrototypeOf(
-    f,
+    f2,
     Uint8Array
   );
   function Dn(r) {
@@ -15756,7 +15551,7 @@ var $n = I((Le) => {
     mo,
     "alloc"
   );
-  f.alloc = function(r, e, t) {
+  f2.alloc = function(r, e, t) {
     return mo(r, e, t);
   };
   function Dt(r) {
@@ -15766,14 +15561,14 @@ var $n = I((Le) => {
   }
   __name(Dt, "Dt");
   a(Dt, "allocUnsafe");
-  f.allocUnsafe = function(r) {
+  f2.allocUnsafe = function(r) {
     return Dt(r);
   };
-  f.allocUnsafeSlow = function(r) {
+  f2.allocUnsafeSlow = function(r) {
     return Dt(r);
   };
   function go(r, e) {
-    if ((typeof e != "string" || e === "") && (e = "utf8"), !f.isEncoding(e)) throw new TypeError("Unknown encoding: " + e);
+    if ((typeof e != "string" || e === "") && (e = "utf8"), !f2.isEncoding(e)) throw new TypeError("Unknown encoding: " + e);
     let t = kn(r, e) | 0, n = fe(t), i = n.write(r, e);
     return i !== t && (n = n.slice(0, i)), n;
   }
@@ -15803,13 +15598,13 @@ var $n = I((Le) => {
       r
     ) : t === void 0 ? n = new Uint8Array(r, e) : n = new Uint8Array(r, e, t), Object.setPrototypeOf(
       n,
-      f.prototype
+      f2.prototype
     ), n;
   }
   __name(Ft, "Ft");
   a(Ft, "fromArrayBuffer");
   function bo(r) {
-    if (f.isBuffer(r)) {
+    if (f2.isBuffer(r)) {
       let e = kt(
         r.length
       ) | 0, t = fe(e);
@@ -15828,15 +15623,15 @@ var $n = I((Le) => {
   __name(kt, "kt");
   a(kt, "checked");
   function So(r) {
-    return +r != r && (r = 0), f.alloc(+r);
+    return +r != r && (r = 0), f2.alloc(+r);
   }
   __name(So, "So");
   a(So, "SlowBuffer");
-  f.isBuffer = a(function(e) {
-    return e != null && e._isBuffer === true && e !== f.prototype;
+  f2.isBuffer = a(function(e) {
+    return e != null && e._isBuffer === true && e !== f2.prototype;
   }, "isBuffer");
-  f.compare = a(function(e, t) {
-    if (ue(e, Uint8Array) && (e = f.from(e, e.offset, e.byteLength)), ue(t, Uint8Array) && (t = f.from(t, t.offset, t.byteLength)), !f.isBuffer(e) || !f.isBuffer(t)) throw new TypeError('The "buf1", "buf2" arguments must be one of type Buffer or Uint8Array');
+  f2.compare = a(function(e, t) {
+    if (ue(e, Uint8Array) && (e = f2.from(e, e.offset, e.byteLength)), ue(t, Uint8Array) && (t = f2.from(t, t.offset, t.byteLength)), !f2.isBuffer(e) || !f2.isBuffer(t)) throw new TypeError('The "buf1", "buf2" arguments must be one of type Buffer or Uint8Array');
     if (e === t) return 0;
     let n = e.length, i = t.length;
     for (let s = 0, o = Math.min(n, i); s < o; ++s) if (e[s] !== t[s]) {
@@ -15845,7 +15640,7 @@ var $n = I((Le) => {
     }
     return n < i ? -1 : i < n ? 1 : 0;
   }, "compare");
-  f.isEncoding = a(function(e) {
+  f2.isEncoding = a(function(e) {
     switch (String(e).toLowerCase()) {
       case "hex":
       case "utf8":
@@ -15863,18 +15658,18 @@ var $n = I((Le) => {
         return false;
     }
   }, "isEncoding");
-  f.concat = a(function(e, t) {
+  f2.concat = a(function(e, t) {
     if (!Array.isArray(e)) throw new TypeError('"list" argument must be an Array of Buffers');
-    if (e.length === 0) return f.alloc(0);
+    if (e.length === 0) return f2.alloc(0);
     let n;
     if (t === void 0) for (t = 0, n = 0; n < e.length; ++n) t += e[n].length;
-    let i = f.allocUnsafe(t), s = 0;
+    let i = f2.allocUnsafe(t), s = 0;
     for (n = 0; n < e.length; ++n) {
       let o = e[n];
-      if (ue(o, Uint8Array)) s + o.length > i.length ? (f.isBuffer(
+      if (ue(o, Uint8Array)) s + o.length > i.length ? (f2.isBuffer(
         o
-      ) || (o = f.from(o)), o.copy(i, s)) : Uint8Array.prototype.set.call(i, o, s);
-      else if (f.isBuffer(
+      ) || (o = f2.from(o)), o.copy(i, s)) : Uint8Array.prototype.set.call(i, o, s);
+      else if (f2.isBuffer(
         o
       )) o.copy(i, s);
       else throw new TypeError('"list" argument must be an Array of Buffers');
@@ -15883,7 +15678,7 @@ var $n = I((Le) => {
     return i;
   }, "concat");
   function kn(r, e) {
-    if (f.isBuffer(r)) return r.length;
+    if (f2.isBuffer(r)) return r.length;
     if (ArrayBuffer.isView(r) || ue(r, ArrayBuffer)) return r.byteLength;
     if (typeof r != "string") throw new TypeError('The "string" argument must be one of type string, Buffer, or ArrayBuffer. Received type ' + typeof r);
     let t = r.length, n = arguments.length > 2 && arguments[2] === true;
@@ -15913,7 +15708,7 @@ var $n = I((Le) => {
   }
   __name(kn, "kn");
   a(kn, "byteLength");
-  f.byteLength = kn;
+  f2.byteLength = kn;
   function xo(r, e, t) {
     let n = false;
     if ((e === void 0 || e < 0) && (e = 0), e > this.length || ((t === void 0 || t > this.length) && (t = this.length), t <= 0) || (t >>>= 0, e >>>= 0, t <= e)) return "";
@@ -15957,27 +15752,27 @@ var $n = I((Le) => {
     xo,
     "slowToString"
   );
-  f.prototype._isBuffer = true;
+  f2.prototype._isBuffer = true;
   function Ee(r, e, t) {
     let n = r[e];
     r[e] = r[t], r[t] = n;
   }
   __name(Ee, "Ee");
   a(Ee, "swap");
-  f.prototype.swap16 = a(function() {
+  f2.prototype.swap16 = a(function() {
     let e = this.length;
     if (e % 2 !== 0)
       throw new RangeError("Buffer size must be a multiple of 16-bits");
     for (let t = 0; t < e; t += 2) Ee(this, t, t + 1);
     return this;
   }, "swap16");
-  f.prototype.swap32 = a(function() {
+  f2.prototype.swap32 = a(function() {
     let e = this.length;
     if (e % 4 !== 0) throw new RangeError("Buffer size must be a multiple of 32-bits");
     for (let t = 0; t < e; t += 4) Ee(this, t, t + 3), Ee(this, t + 1, t + 2);
     return this;
   }, "swap32");
-  f.prototype.swap64 = a(function() {
+  f2.prototype.swap64 = a(function() {
     let e = this.length;
     if (e % 8 !== 0) throw new RangeError(
       "Buffer size must be a multiple of 64-bits"
@@ -15985,7 +15780,7 @@ var $n = I((Le) => {
     for (let t = 0; t < e; t += 8) Ee(this, t, t + 7), Ee(this, t + 1, t + 6), Ee(this, t + 2, t + 5), Ee(this, t + 3, t + 4);
     return this;
   }, "swap64");
-  f.prototype.toString = a(function() {
+  f2.prototype.toString = a(function() {
     let e = this.length;
     return e === 0 ? "" : arguments.length === 0 ? On(
       this,
@@ -15993,14 +15788,14 @@ var $n = I((Le) => {
       e
     ) : xo.apply(this, arguments);
   }, "toString");
-  f.prototype.toLocaleString = f.prototype.toString;
-  f.prototype.equals = a(function(e) {
-    if (!f.isBuffer(e)) throw new TypeError(
+  f2.prototype.toLocaleString = f2.prototype.toString;
+  f2.prototype.equals = a(function(e) {
+    if (!f2.isBuffer(e)) throw new TypeError(
       "Argument must be a Buffer"
     );
-    return this === e ? true : f.compare(this, e) === 0;
+    return this === e ? true : f2.compare(this, e) === 0;
   }, "equals");
-  f.prototype.inspect = a(function() {
+  f2.prototype.inspect = a(function() {
     let e = "", t = Le.INSPECT_MAX_BYTES;
     return e = this.toString(
       "hex",
@@ -16008,21 +15803,21 @@ var $n = I((Le) => {
       t
     ).replace(/(.{2})/g, "$1 ").trim(), this.length > t && (e += " ... "), "<Buffer " + e + ">";
   }, "inspect");
-  Bn && (f.prototype[Bn] = f.prototype.inspect);
-  f.prototype.compare = a(function(e, t, n, i, s) {
-    if (ue(e, Uint8Array) && (e = f.from(e, e.offset, e.byteLength)), !f.isBuffer(e)) throw new TypeError('The "target" argument must be one of type Buffer or Uint8Array. Received type ' + typeof e);
+  Bn && (f2.prototype[Bn] = f2.prototype.inspect);
+  f2.prototype.compare = a(function(e, t, n, i, s) {
+    if (ue(e, Uint8Array) && (e = f2.from(e, e.offset, e.byteLength)), !f2.isBuffer(e)) throw new TypeError('The "target" argument must be one of type Buffer or Uint8Array. Received type ' + typeof e);
     if (t === void 0 && (t = 0), n === void 0 && (n = e ? e.length : 0), i === void 0 && (i = 0), s === void 0 && (s = this.length), t < 0 || n > e.length || i < 0 || s > this.length) throw new RangeError("out of range index");
     if (i >= s && t >= n) return 0;
     if (i >= s) return -1;
     if (t >= n) return 1;
     if (t >>>= 0, n >>>= 0, i >>>= 0, s >>>= 0, this === e) return 0;
-    let o = s - i, u = n - t, c = Math.min(o, u), h = this.slice(i, s), l = e.slice(t, n);
-    for (let d = 0; d < c; ++d)
-      if (h[d] !== l[d]) {
-        o = h[d], u = l[d];
+    let o = s - i, u2 = n - t, c2 = Math.min(o, u2), h = this.slice(i, s), l = e.slice(t, n);
+    for (let d2 = 0; d2 < c2; ++d2)
+      if (h[d2] !== l[d2]) {
+        o = h[d2], u2 = l[d2];
         break;
       }
-    return o < u ? -1 : u < o ? 1 : 0;
+    return o < u2 ? -1 : u2 < o ? 1 : 0;
   }, "compare");
   function Un(r, e, t, n, i) {
     if (r.length === 0) return -1;
@@ -16031,7 +15826,7 @@ var $n = I((Le) => {
       t = r.length - 1;
     } else if (t < 0) if (i) t = 0;
     else return -1;
-    if (typeof e == "string" && (e = f.from(e, n)), f.isBuffer(e)) return e.length === 0 ? -1 : Ln(r, e, t, n, i);
+    if (typeof e == "string" && (e = f2.from(e, n)), f2.isBuffer(e)) return e.length === 0 ? -1 : Ln(r, e, t, n, i);
     if (typeof e == "number") return e = e & 255, typeof Uint8Array.prototype.indexOf == "function" ? i ? Uint8Array.prototype.indexOf.call(r, e, t) : Uint8Array.prototype.lastIndexOf.call(r, e, t) : Ln(
       r,
       [e],
@@ -16044,26 +15839,26 @@ var $n = I((Le) => {
   __name(Un, "Un");
   a(Un, "bidirectionalIndexOf");
   function Ln(r, e, t, n, i) {
-    let s = 1, o = r.length, u = e.length;
+    let s = 1, o = r.length, u2 = e.length;
     if (n !== void 0 && (n = String(n).toLowerCase(), n === "ucs2" || n === "ucs-2" || n === "utf16le" || n === "utf-16le")) {
       if (r.length < 2 || e.length < 2) return -1;
-      s = 2, o /= 2, u /= 2, t /= 2;
+      s = 2, o /= 2, u2 /= 2, t /= 2;
     }
-    function c(l, d) {
-      return s === 1 ? l[d] : l.readUInt16BE(d * s);
+    function c2(l, d2) {
+      return s === 1 ? l[d2] : l.readUInt16BE(d2 * s);
     }
-    __name(c, "c");
-    a(c, "read");
+    __name(c2, "c");
+    a(c2, "read");
     let h;
     if (i) {
       let l = -1;
-      for (h = t; h < o; h++) if (c(r, h) === c(e, l === -1 ? 0 : h - l)) {
-        if (l === -1 && (l = h), h - l + 1 === u) return l * s;
+      for (h = t; h < o; h++) if (c2(r, h) === c2(e, l === -1 ? 0 : h - l)) {
+        if (l === -1 && (l = h), h - l + 1 === u2) return l * s;
       } else l !== -1 && (h -= h - l), l = -1;
-    } else for (t + u > o && (t = o - u), h = t; h >= 0; h--) {
+    } else for (t + u2 > o && (t = o - u2), h = t; h >= 0; h--) {
       let l = true;
-      for (let d = 0; d < u; d++)
-        if (c(r, h + d) !== c(e, d)) {
+      for (let d2 = 0; d2 < u2; d2++)
+        if (c2(r, h + d2) !== c2(e, d2)) {
           l = false;
           break;
         }
@@ -16073,13 +15868,13 @@ var $n = I((Le) => {
   }
   __name(Ln, "Ln");
   a(Ln, "arrayIndexOf");
-  f.prototype.includes = a(function(e, t, n) {
+  f2.prototype.includes = a(function(e, t, n) {
     return this.indexOf(e, t, n) !== -1;
   }, "includes");
-  f.prototype.indexOf = a(function(e, t, n) {
+  f2.prototype.indexOf = a(function(e, t, n) {
     return Un(this, e, t, n, true);
   }, "indexOf");
-  f.prototype.lastIndexOf = a(function(e, t, n) {
+  f2.prototype.lastIndexOf = a(function(e, t, n) {
     return Un(this, e, t, n, false);
   }, "lastIndexOf");
   function vo(r, e, t, n) {
@@ -16090,10 +15885,10 @@ var $n = I((Le) => {
     n > s / 2 && (n = s / 2);
     let o;
     for (o = 0; o < n; ++o) {
-      let u = parseInt(e.substr(o * 2, 2), 16);
-      if (Ot(u))
+      let u2 = parseInt(e.substr(o * 2, 2), 16);
+      if (Ot(u2))
         return o;
-      r[t + o] = u;
+      r[t + o] = u2;
     }
     return o;
   }
@@ -16122,7 +15917,7 @@ var $n = I((Le) => {
   }
   __name(Co, "Co");
   a(Co, "ucs2Write");
-  f.prototype.write = a(function(e, t, n, i) {
+  f2.prototype.write = a(function(e, t, n, i) {
     if (t === void 0) i = "utf8", n = this.length, t = 0;
     else if (n === void 0 && typeof t == "string") i = t, n = this.length, t = 0;
     else if (isFinite(t)) t = t >>> 0, isFinite(n) ? (n = n >>> 0, i === void 0 && (i = "utf8")) : (i = n, n = void 0);
@@ -16160,7 +15955,7 @@ var $n = I((Le) => {
         i = ("" + i).toLowerCase(), o = true;
     }
   }, "write");
-  f.prototype.toJSON = a(function() {
+  f2.prototype.toJSON = a(function() {
     return { type: "Buffer", data: Array.prototype.slice.call(this._arr || this, 0) };
   }, "toJSON");
   function To(r, e, t) {
@@ -16172,24 +15967,24 @@ var $n = I((Le) => {
     t = Math.min(r.length, t);
     let n = [], i = e;
     for (; i < t; ) {
-      let s = r[i], o = null, u = s > 239 ? 4 : s > 223 ? 3 : s > 191 ? 2 : 1;
-      if (i + u <= t) {
-        let c, h, l, d;
-        switch (u) {
+      let s = r[i], o = null, u2 = s > 239 ? 4 : s > 223 ? 3 : s > 191 ? 2 : 1;
+      if (i + u2 <= t) {
+        let c2, h, l, d2;
+        switch (u2) {
           case 1:
             s < 128 && (o = s);
             break;
           case 2:
-            c = r[i + 1], (c & 192) === 128 && (d = (s & 31) << 6 | c & 63, d > 127 && (o = d));
+            c2 = r[i + 1], (c2 & 192) === 128 && (d2 = (s & 31) << 6 | c2 & 63, d2 > 127 && (o = d2));
             break;
           case 3:
-            c = r[i + 1], h = r[i + 2], (c & 192) === 128 && (h & 192) === 128 && (d = (s & 15) << 12 | (c & 63) << 6 | h & 63, d > 2047 && (d < 55296 || d > 57343) && (o = d));
+            c2 = r[i + 1], h = r[i + 2], (c2 & 192) === 128 && (h & 192) === 128 && (d2 = (s & 15) << 12 | (c2 & 63) << 6 | h & 63, d2 > 2047 && (d2 < 55296 || d2 > 57343) && (o = d2));
             break;
           case 4:
-            c = r[i + 1], h = r[i + 2], l = r[i + 3], (c & 192) === 128 && (h & 192) === 128 && (l & 192) === 128 && (d = (s & 15) << 18 | (c & 63) << 12 | (h & 63) << 6 | l & 63, d > 65535 && d < 1114112 && (o = d));
+            c2 = r[i + 1], h = r[i + 2], l = r[i + 3], (c2 & 192) === 128 && (h & 192) === 128 && (l & 192) === 128 && (d2 = (s & 15) << 18 | (c2 & 63) << 12 | (h & 63) << 6 | l & 63, d2 > 65535 && d2 < 1114112 && (o = d2));
         }
       }
-      o === null ? (o = 65533, u = 1) : o > 65535 && (o -= 65536, n.push(o >>> 10 & 1023 | 55296), o = 56320 | o & 1023), n.push(o), i += u;
+      o === null ? (o = 65533, u2 = 1) : o > 65535 && (o -= 65536, n.push(o >>> 10 & 1023 | 55296), o = 56320 | o & 1023), n.push(o), i += u2;
     }
     return Io(n);
   }
@@ -16237,14 +16032,14 @@ var $n = I((Le) => {
   }
   __name(Ro, "Ro");
   a(Ro, "utf16leSlice");
-  f.prototype.slice = a(function(e, t) {
+  f2.prototype.slice = a(function(e, t) {
     let n = this.length;
     e = ~~e, t = t === void 0 ? n : ~~t, e < 0 ? (e += n, e < 0 && (e = 0)) : e > n && (e = n), t < 0 ? (t += n, t < 0 && (t = 0)) : t > n && (t = n), t < e && (t = e);
     let i = this.subarray(
       e,
       t
     );
-    return Object.setPrototypeOf(i, f.prototype), i;
+    return Object.setPrototypeOf(i, f2.prototype), i;
   }, "slice");
   function q(r, e, t) {
     if (r % 1 !== 0 || r < 0) throw new RangeError("offset is not uint");
@@ -16254,41 +16049,41 @@ var $n = I((Le) => {
   }
   __name(q, "q");
   a(q, "checkOffset");
-  f.prototype.readUintLE = f.prototype.readUIntLE = a(function(e, t, n) {
+  f2.prototype.readUintLE = f2.prototype.readUIntLE = a(function(e, t, n) {
     e = e >>> 0, t = t >>> 0, n || q(e, t, this.length);
     let i = this[e], s = 1, o = 0;
     for (; ++o < t && (s *= 256); ) i += this[e + o] * s;
     return i;
   }, "readUIntLE");
-  f.prototype.readUintBE = f.prototype.readUIntBE = a(function(e, t, n) {
+  f2.prototype.readUintBE = f2.prototype.readUIntBE = a(function(e, t, n) {
     e = e >>> 0, t = t >>> 0, n || q(e, t, this.length);
     let i = this[e + --t], s = 1;
     for (; t > 0 && (s *= 256); ) i += this[e + --t] * s;
     return i;
   }, "readUIntBE");
-  f.prototype.readUint8 = f.prototype.readUInt8 = a(function(e, t) {
+  f2.prototype.readUint8 = f2.prototype.readUInt8 = a(function(e, t) {
     return e = e >>> 0, t || q(e, 1, this.length), this[e];
   }, "readUInt8");
-  f.prototype.readUint16LE = f.prototype.readUInt16LE = a(function(e, t) {
+  f2.prototype.readUint16LE = f2.prototype.readUInt16LE = a(function(e, t) {
     return e = e >>> 0, t || q(e, 2, this.length), this[e] | this[e + 1] << 8;
   }, "readUInt16LE");
-  f.prototype.readUint16BE = f.prototype.readUInt16BE = a(function(e, t) {
+  f2.prototype.readUint16BE = f2.prototype.readUInt16BE = a(function(e, t) {
     return e = e >>> 0, t || q(e, 2, this.length), this[e] << 8 | this[e + 1];
   }, "readUInt16BE");
-  f.prototype.readUint32LE = f.prototype.readUInt32LE = a(function(e, t) {
+  f2.prototype.readUint32LE = f2.prototype.readUInt32LE = a(function(e, t) {
     return e = e >>> 0, t || q(e, 4, this.length), (this[e] | this[e + 1] << 8 | this[e + 2] << 16) + this[e + 3] * 16777216;
   }, "readUInt32LE");
-  f.prototype.readUint32BE = f.prototype.readUInt32BE = a(function(e, t) {
+  f2.prototype.readUint32BE = f2.prototype.readUInt32BE = a(function(e, t) {
     return e = e >>> 0, t || q(e, 4, this.length), this[e] * 16777216 + (this[e + 1] << 16 | this[e + 2] << 8 | this[e + 3]);
   }, "readUInt32BE");
-  f.prototype.readBigUInt64LE = ge(a(function(e) {
+  f2.prototype.readBigUInt64LE = ge(a(function(e) {
     e = e >>> 0, Be(e, "offset");
     let t = this[e], n = this[e + 7];
     (t === void 0 || n === void 0) && We(e, this.length - 8);
     let i = t + this[++e] * 2 ** 8 + this[++e] * 2 ** 16 + this[++e] * 2 ** 24, s = this[++e] + this[++e] * 2 ** 8 + this[++e] * 2 ** 16 + n * 2 ** 24;
     return BigInt(i) + (BigInt(s) << BigInt(32));
   }, "readBigUInt64LE"));
-  f.prototype.readBigUInt64BE = ge(a(function(e) {
+  f2.prototype.readBigUInt64BE = ge(a(function(e) {
     e = e >>> 0, Be(e, "offset");
     let t = this[e], n = this[e + 7];
     (t === void 0 || n === void 0) && We(e, this.length - 8);
@@ -16297,28 +16092,28 @@ var $n = I((Le) => {
       i
     ) << BigInt(32)) + BigInt(s);
   }, "readBigUInt64BE"));
-  f.prototype.readIntLE = a(function(e, t, n) {
+  f2.prototype.readIntLE = a(function(e, t, n) {
     e = e >>> 0, t = t >>> 0, n || q(e, t, this.length);
     let i = this[e], s = 1, o = 0;
     for (; ++o < t && (s *= 256); )
       i += this[e + o] * s;
     return s *= 128, i >= s && (i -= Math.pow(2, 8 * t)), i;
   }, "readIntLE");
-  f.prototype.readIntBE = a(function(e, t, n) {
+  f2.prototype.readIntBE = a(function(e, t, n) {
     e = e >>> 0, t = t >>> 0, n || q(e, t, this.length);
     let i = t, s = 1, o = this[e + --i];
     for (; i > 0 && (s *= 256); ) o += this[e + --i] * s;
     return s *= 128, o >= s && (o -= Math.pow(2, 8 * t)), o;
   }, "readIntBE");
-  f.prototype.readInt8 = a(function(e, t) {
+  f2.prototype.readInt8 = a(function(e, t) {
     return e = e >>> 0, t || q(e, 1, this.length), this[e] & 128 ? (255 - this[e] + 1) * -1 : this[e];
   }, "readInt8");
-  f.prototype.readInt16LE = a(function(e, t) {
+  f2.prototype.readInt16LE = a(function(e, t) {
     e = e >>> 0, t || q(e, 2, this.length);
     let n = this[e] | this[e + 1] << 8;
     return n & 32768 ? n | 4294901760 : n;
   }, "readInt16LE");
-  f.prototype.readInt16BE = a(
+  f2.prototype.readInt16BE = a(
     function(e, t) {
       e = e >>> 0, t || q(e, 2, this.length);
       let n = this[e + 1] | this[e] << 8;
@@ -16326,13 +16121,13 @@ var $n = I((Le) => {
     },
     "readInt16BE"
   );
-  f.prototype.readInt32LE = a(function(e, t) {
+  f2.prototype.readInt32LE = a(function(e, t) {
     return e = e >>> 0, t || q(e, 4, this.length), this[e] | this[e + 1] << 8 | this[e + 2] << 16 | this[e + 3] << 24;
   }, "readInt32LE");
-  f.prototype.readInt32BE = a(function(e, t) {
+  f2.prototype.readInt32BE = a(function(e, t) {
     return e = e >>> 0, t || q(e, 4, this.length), this[e] << 24 | this[e + 1] << 16 | this[e + 2] << 8 | this[e + 3];
   }, "readInt32BE");
-  f.prototype.readBigInt64LE = ge(a(function(e) {
+  f2.prototype.readBigInt64LE = ge(a(function(e) {
     e = e >>> 0, Be(e, "offset");
     let t = this[e], n = this[e + 7];
     (t === void 0 || n === void 0) && We(
@@ -16344,7 +16139,7 @@ var $n = I((Le) => {
       i
     ) << BigInt(32)) + BigInt(t + this[++e] * 2 ** 8 + this[++e] * 2 ** 16 + this[++e] * 2 ** 24);
   }, "readBigInt64LE"));
-  f.prototype.readBigInt64BE = ge(a(function(e) {
+  f2.prototype.readBigInt64BE = ge(a(function(e) {
     e = e >>> 0, Be(e, "offset");
     let t = this[e], n = this[e + 7];
     (t === void 0 || n === void 0) && We(e, this.length - 8);
@@ -16353,7 +16148,7 @@ var $n = I((Le) => {
       this[++e] * 2 ** 24 + this[++e] * 2 ** 16 + this[++e] * 2 ** 8 + n
     );
   }, "readBigInt64BE"));
-  f.prototype.readFloatLE = a(function(e, t) {
+  f2.prototype.readFloatLE = a(function(e, t) {
     return e = e >>> 0, t || q(e, 4, this.length), Pe.read(
       this,
       e,
@@ -16362,17 +16157,17 @@ var $n = I((Le) => {
       4
     );
   }, "readFloatLE");
-  f.prototype.readFloatBE = a(function(e, t) {
+  f2.prototype.readFloatBE = a(function(e, t) {
     return e = e >>> 0, t || q(e, 4, this.length), Pe.read(this, e, false, 23, 4);
   }, "readFloatBE");
-  f.prototype.readDoubleLE = a(function(e, t) {
+  f2.prototype.readDoubleLE = a(function(e, t) {
     return e = e >>> 0, t || q(e, 8, this.length), Pe.read(this, e, true, 52, 8);
   }, "readDoubleLE");
-  f.prototype.readDoubleBE = a(function(e, t) {
+  f2.prototype.readDoubleBE = a(function(e, t) {
     return e = e >>> 0, t || q(e, 8, this.length), Pe.read(this, e, false, 52, 8);
   }, "readDoubleBE");
   function Y(r, e, t, n, i, s) {
-    if (!f.isBuffer(
+    if (!f2.isBuffer(
       r
     )) throw new TypeError('"buffer" argument must be a Buffer instance');
     if (e > i || e < s) throw new RangeError('"value" argument is out of bounds');
@@ -16382,15 +16177,15 @@ var $n = I((Le) => {
   }
   __name(Y, "Y");
   a(Y, "checkInt");
-  f.prototype.writeUintLE = f.prototype.writeUIntLE = a(function(e, t, n, i) {
+  f2.prototype.writeUintLE = f2.prototype.writeUIntLE = a(function(e, t, n, i) {
     if (e = +e, t = t >>> 0, n = n >>> 0, !i) {
-      let u = Math.pow(2, 8 * n) - 1;
+      let u2 = Math.pow(2, 8 * n) - 1;
       Y(
         this,
         e,
         t,
         n,
-        u,
+        u2,
         0
       );
     }
@@ -16398,19 +16193,19 @@ var $n = I((Le) => {
     for (this[t] = e & 255; ++o < n && (s *= 256); ) this[t + o] = e / s & 255;
     return t + n;
   }, "writeUIntLE");
-  f.prototype.writeUintBE = f.prototype.writeUIntBE = a(function(e, t, n, i) {
+  f2.prototype.writeUintBE = f2.prototype.writeUIntBE = a(function(e, t, n, i) {
     if (e = +e, t = t >>> 0, n = n >>> 0, !i) {
-      let u = Math.pow(2, 8 * n) - 1;
-      Y(this, e, t, n, u, 0);
+      let u2 = Math.pow(2, 8 * n) - 1;
+      Y(this, e, t, n, u2, 0);
     }
     let s = n - 1, o = 1;
     for (this[t + s] = e & 255; --s >= 0 && (o *= 256); ) this[t + s] = e / o & 255;
     return t + n;
   }, "writeUIntBE");
-  f.prototype.writeUint8 = f.prototype.writeUInt8 = a(function(e, t, n) {
+  f2.prototype.writeUint8 = f2.prototype.writeUInt8 = a(function(e, t, n) {
     return e = +e, t = t >>> 0, n || Y(this, e, t, 1, 255, 0), this[t] = e & 255, t + 1;
   }, "writeUInt8");
-  f.prototype.writeUint16LE = f.prototype.writeUInt16LE = a(function(e, t, n) {
+  f2.prototype.writeUint16LE = f2.prototype.writeUInt16LE = a(function(e, t, n) {
     return e = +e, t = t >>> 0, n || Y(
       this,
       e,
@@ -16420,7 +16215,7 @@ var $n = I((Le) => {
       0
     ), this[t] = e & 255, this[t + 1] = e >>> 8, t + 2;
   }, "writeUInt16LE");
-  f.prototype.writeUint16BE = f.prototype.writeUInt16BE = a(function(e, t, n) {
+  f2.prototype.writeUint16BE = f2.prototype.writeUInt16BE = a(function(e, t, n) {
     return e = +e, t = t >>> 0, n || Y(
       this,
       e,
@@ -16430,7 +16225,7 @@ var $n = I((Le) => {
       0
     ), this[t] = e >>> 8, this[t + 1] = e & 255, t + 2;
   }, "writeUInt16BE");
-  f.prototype.writeUint32LE = f.prototype.writeUInt32LE = a(function(e, t, n) {
+  f2.prototype.writeUint32LE = f2.prototype.writeUInt32LE = a(function(e, t, n) {
     return e = +e, t = t >>> 0, n || Y(
       this,
       e,
@@ -16440,7 +16235,7 @@ var $n = I((Le) => {
       0
     ), this[t + 3] = e >>> 24, this[t + 2] = e >>> 16, this[t + 1] = e >>> 8, this[t] = e & 255, t + 4;
   }, "writeUInt32LE");
-  f.prototype.writeUint32BE = f.prototype.writeUInt32BE = a(function(e, t, n) {
+  f2.prototype.writeUint32BE = f2.prototype.writeUInt32BE = a(function(e, t, n) {
     return e = +e, t = t >>> 0, n || Y(this, e, t, 4, 4294967295, 0), this[t] = e >>> 24, this[t + 1] = e >>> 16, this[t + 2] = e >>> 8, this[t + 3] = e & 255, t + 4;
   }, "writeUInt32BE");
   function Nn(r, e, t, n, i) {
@@ -16468,39 +16263,39 @@ var $n = I((Le) => {
   }
   __name(qn, "qn");
   a(qn, "wrtBigUInt64BE");
-  f.prototype.writeBigUInt64LE = ge(a(function(e, t = 0) {
+  f2.prototype.writeBigUInt64LE = ge(a(function(e, t = 0) {
     return Nn(this, e, t, BigInt(0), BigInt(
       "0xffffffffffffffff"
     ));
   }, "writeBigUInt64LE"));
-  f.prototype.writeBigUInt64BE = ge(a(function(e, t = 0) {
+  f2.prototype.writeBigUInt64BE = ge(a(function(e, t = 0) {
     return qn(this, e, t, BigInt(0), BigInt("0xffffffffffffffff"));
   }, "writeBigUInt64BE"));
-  f.prototype.writeIntLE = a(function(e, t, n, i) {
+  f2.prototype.writeIntLE = a(function(e, t, n, i) {
     if (e = +e, t = t >>> 0, !i) {
-      let c = Math.pow(
+      let c2 = Math.pow(
         2,
         8 * n - 1
       );
-      Y(this, e, t, n, c - 1, -c);
+      Y(this, e, t, n, c2 - 1, -c2);
     }
-    let s = 0, o = 1, u = 0;
-    for (this[t] = e & 255; ++s < n && (o *= 256); ) e < 0 && u === 0 && this[t + s - 1] !== 0 && (u = 1), this[t + s] = (e / o >> 0) - u & 255;
+    let s = 0, o = 1, u2 = 0;
+    for (this[t] = e & 255; ++s < n && (o *= 256); ) e < 0 && u2 === 0 && this[t + s - 1] !== 0 && (u2 = 1), this[t + s] = (e / o >> 0) - u2 & 255;
     return t + n;
   }, "writeIntLE");
-  f.prototype.writeIntBE = a(function(e, t, n, i) {
+  f2.prototype.writeIntBE = a(function(e, t, n, i) {
     if (e = +e, t = t >>> 0, !i) {
-      let c = Math.pow(
+      let c2 = Math.pow(
         2,
         8 * n - 1
       );
-      Y(this, e, t, n, c - 1, -c);
+      Y(this, e, t, n, c2 - 1, -c2);
     }
-    let s = n - 1, o = 1, u = 0;
-    for (this[t + s] = e & 255; --s >= 0 && (o *= 256); ) e < 0 && u === 0 && this[t + s + 1] !== 0 && (u = 1), this[t + s] = (e / o >> 0) - u & 255;
+    let s = n - 1, o = 1, u2 = 0;
+    for (this[t + s] = e & 255; --s >= 0 && (o *= 256); ) e < 0 && u2 === 0 && this[t + s + 1] !== 0 && (u2 = 1), this[t + s] = (e / o >> 0) - u2 & 255;
     return t + n;
   }, "writeIntBE");
-  f.prototype.writeInt8 = a(function(e, t, n) {
+  f2.prototype.writeInt8 = a(function(e, t, n) {
     return e = +e, t = t >>> 0, n || Y(
       this,
       e,
@@ -16510,24 +16305,24 @@ var $n = I((Le) => {
       -128
     ), e < 0 && (e = 255 + e + 1), this[t] = e & 255, t + 1;
   }, "writeInt8");
-  f.prototype.writeInt16LE = a(function(e, t, n) {
+  f2.prototype.writeInt16LE = a(function(e, t, n) {
     return e = +e, t = t >>> 0, n || Y(this, e, t, 2, 32767, -32768), this[t] = e & 255, this[t + 1] = e >>> 8, t + 2;
   }, "writeInt16LE");
-  f.prototype.writeInt16BE = a(function(e, t, n) {
+  f2.prototype.writeInt16BE = a(function(e, t, n) {
     return e = +e, t = t >>> 0, n || Y(this, e, t, 2, 32767, -32768), this[t] = e >>> 8, this[t + 1] = e & 255, t + 2;
   }, "writeInt16BE");
-  f.prototype.writeInt32LE = a(function(e, t, n) {
+  f2.prototype.writeInt32LE = a(function(e, t, n) {
     return e = +e, t = t >>> 0, n || Y(this, e, t, 4, 2147483647, -2147483648), this[t] = e & 255, this[t + 1] = e >>> 8, this[t + 2] = e >>> 16, this[t + 3] = e >>> 24, t + 4;
   }, "writeInt32LE");
-  f.prototype.writeInt32BE = a(function(e, t, n) {
+  f2.prototype.writeInt32BE = a(function(e, t, n) {
     return e = +e, t = t >>> 0, n || Y(this, e, t, 4, 2147483647, -2147483648), e < 0 && (e = 4294967295 + e + 1), this[t] = e >>> 24, this[t + 1] = e >>> 16, this[t + 2] = e >>> 8, this[t + 3] = e & 255, t + 4;
   }, "writeInt32BE");
-  f.prototype.writeBigInt64LE = ge(a(function(e, t = 0) {
+  f2.prototype.writeBigInt64LE = ge(a(function(e, t = 0) {
     return Nn(this, e, t, -BigInt(
       "0x8000000000000000"
     ), BigInt("0x7fffffffffffffff"));
   }, "writeBigInt64LE"));
-  f.prototype.writeBigInt64BE = ge(a(function(e, t = 0) {
+  f2.prototype.writeBigInt64BE = ge(a(function(e, t = 0) {
     return qn(this, e, t, -BigInt("0x8000000000000000"), BigInt("0x7fffffffffffffff"));
   }, "writeBigInt64BE"));
   function Qn(r, e, t, n, i, s) {
@@ -16550,7 +16345,7 @@ var $n = I((Le) => {
   }
   __name(Wn, "Wn");
   a(Wn, "writeFloat");
-  f.prototype.writeFloatLE = a(function(e, t, n) {
+  f2.prototype.writeFloatLE = a(function(e, t, n) {
     return Wn(
       this,
       e,
@@ -16559,7 +16354,7 @@ var $n = I((Le) => {
       n
     );
   }, "writeFloatLE");
-  f.prototype.writeFloatBE = a(function(e, t, n) {
+  f2.prototype.writeFloatBE = a(function(e, t, n) {
     return Wn(
       this,
       e,
@@ -16580,7 +16375,7 @@ var $n = I((Le) => {
   }
   __name(jn, "jn");
   a(jn, "writeDouble");
-  f.prototype.writeDoubleLE = a(function(e, t, n) {
+  f2.prototype.writeDoubleLE = a(function(e, t, n) {
     return jn(
       this,
       e,
@@ -16589,7 +16384,7 @@ var $n = I((Le) => {
       n
     );
   }, "writeDoubleLE");
-  f.prototype.writeDoubleBE = a(function(e, t, n) {
+  f2.prototype.writeDoubleBE = a(function(e, t, n) {
     return jn(
       this,
       e,
@@ -16598,8 +16393,8 @@ var $n = I((Le) => {
       n
     );
   }, "writeDoubleBE");
-  f.prototype.copy = a(function(e, t, n, i) {
-    if (!f.isBuffer(
+  f2.prototype.copy = a(function(e, t, n, i) {
+    if (!f2.isBuffer(
       e
     )) throw new TypeError("argument should be a Buffer");
     if (n || (n = 0), !i && i !== 0 && (i = this.length), t >= e.length && (t = e.length), t || (t = 0), i > 0 && i < n && (i = n), i === n || e.length === 0 || this.length === 0) return 0;
@@ -16612,10 +16407,10 @@ var $n = I((Le) => {
     let s = i - n;
     return this === e && typeof Uint8Array.prototype.copyWithin == "function" ? this.copyWithin(t, n, i) : Uint8Array.prototype.set.call(e, this.subarray(n, i), t), s;
   }, "copy");
-  f.prototype.fill = a(function(e, t, n, i) {
+  f2.prototype.fill = a(function(e, t, n, i) {
     if (typeof e == "string") {
       if (typeof t == "string" ? (i = t, t = 0, n = this.length) : typeof n == "string" && (i = n, n = this.length), i !== void 0 && typeof i != "string") throw new TypeError("encoding must be a string");
-      if (typeof i == "string" && !f.isEncoding(i)) throw new TypeError("Unknown encoding: " + i);
+      if (typeof i == "string" && !f2.isEncoding(i)) throw new TypeError("Unknown encoding: " + i);
       if (e.length === 1) {
         let o = e.charCodeAt(0);
         (i === "utf8" && o < 128 || i === "latin1") && (e = o);
@@ -16628,11 +16423,11 @@ var $n = I((Le) => {
     if (typeof e == "number") for (s = t; s < n; ++s)
       this[s] = e;
     else {
-      let o = f.isBuffer(e) ? e : f.from(e, i), u = o.length;
-      if (u === 0) throw new TypeError(
+      let o = f2.isBuffer(e) ? e : f2.from(e, i), u2 = o.length;
+      if (u2 === 0) throw new TypeError(
         'The value "' + e + '" is invalid for argument "value"'
       );
-      for (s = 0; s < n - t; ++s) this[s + t] = o[s % u];
+      for (s = 0; s < n - t; ++s) this[s + t] = o[s % u2];
     }
     return this;
   }, "fill");
@@ -16695,10 +16490,10 @@ var $n = I((Le) => {
   a(Fo, "checkBounds");
   function Hn(r, e, t, n, i, s) {
     if (r > t || r < e) {
-      let o = typeof e == "bigint" ? "n" : "", u;
-      throw s > 3 ? e === 0 || e === BigInt(0) ? u = `>= 0${o} and < 2${o} ** ${(s + 1) * 8}${o}` : u = `>= -(2${o} ** ${(s + 1) * 8 - 1}${o}) and < 2 ** ${(s + 1) * 8 - 1}${o}` : u = `>= ${e}${o} and <= ${t}${o}`, new Ie.ERR_OUT_OF_RANGE(
+      let o = typeof e == "bigint" ? "n" : "", u2;
+      throw s > 3 ? e === 0 || e === BigInt(0) ? u2 = `>= 0${o} and < 2${o} ** ${(s + 1) * 8}${o}` : u2 = `>= -(2${o} ** ${(s + 1) * 8 - 1}${o}) and < 2 ** ${(s + 1) * 8 - 1}${o}` : u2 = `>= ${e}${o} and <= ${t}${o}`, new Ie.ERR_OUT_OF_RANGE(
         "value",
-        u,
+        u2,
         r
       );
     }
@@ -16931,13 +16726,13 @@ var we = I((Xc, Nt) => {
     if (i) {
       var o;
       if (t.length > 0 && (o = t[0]), o instanceof Error) throw o;
-      var u = new Error("Unhandled error." + (o ? " (" + o.message + ")" : ""));
-      throw u.context = o, u;
+      var u2 = new Error("Unhandled error." + (o ? " (" + o.message + ")" : ""));
+      throw u2.context = o, u2;
     }
-    var c = s[e];
-    if (c === void 0) return false;
-    if (typeof c == "function") Vn(c, this, t);
-    else for (var h = c.length, l = ti(c, h), n = 0; n < h; ++n) Vn(
+    var c2 = s[e];
+    if (c2 === void 0) return false;
+    if (typeof c2 == "function") Vn(c2, this, t);
+    else for (var h = c2.length, l = ti(c2, h), n = 0; n < h; ++n) Vn(
       l[n],
       this,
       t
@@ -16955,8 +16750,8 @@ var we = I((Xc, Nt) => {
       t
     ) : o.push(t), i = Yn(r), i > 0 && o.length > i && !o.warned) {
       o.warned = true;
-      var u = new Error("Possible EventEmitter memory leak detected. " + o.length + " " + String(e) + " listeners added. Use emitter.setMaxListeners() to increase limit");
-      u.name = "MaxListenersExceededWarning", u.emitter = r, u.type = e, u.count = o.length, qo(u);
+      var u2 = new Error("Possible EventEmitter memory leak detected. " + o.length + " " + String(e) + " listeners added. Use emitter.setMaxListeners() to increase limit");
+      u2.name = "MaxListenersExceededWarning", u2.emitter = r, u2.type = e, u2.count = o.length, qo(u2);
     }
     return r;
   }
@@ -17001,17 +16796,17 @@ var we = I((Xc, Nt) => {
   }, "prependOnceListener");
   L.prototype.removeListener = a(
     function(e, t) {
-      var n, i, s, o, u;
+      var n, i, s, o, u2;
       if (at(t), i = this._events, i === void 0) return this;
       if (n = i[e], n === void 0) return this;
       if (n === t || n.listener === t) --this._eventsCount === 0 ? this._events = /* @__PURE__ */ Object.create(null) : (delete i[e], i.removeListener && this.emit("removeListener", e, n.listener || t));
       else if (typeof n != "function") {
         for (s = -1, o = n.length - 1; o >= 0; o--) if (n[o] === t || n[o].listener === t) {
-          u = n[o].listener, s = o;
+          u2 = n[o].listener, s = o;
           break;
         }
         if (s < 0) return this;
-        s === 0 ? n.shift() : Wo(n, s), n.length === 1 && (i[e] = n[0]), i.removeListener !== void 0 && this.emit("removeListener", e, u || t);
+        s === 0 ? n.shift() : Wo(n, s), n.length === 1 && (i[e] = n[0]), i.removeListener !== void 0 && this.emit("removeListener", e, u2 || t);
       }
       return this;
     },
@@ -17136,7 +16931,7 @@ var He = z(() => {
   $o = {};
 });
 function Ge(r) {
-  let e = 1779033703, t = 3144134277, n = 1013904242, i = 2773480762, s = 1359893119, o = 2600822924, u = 528734635, c = 1541459225, h = 0, l = 0, d = [
+  let e = 1779033703, t = 3144134277, n = 1013904242, i = 2773480762, s = 1359893119, o = 2600822924, u2 = 528734635, c2 = 1541459225, h = 0, l = 0, d2 = [
     1116352408,
     1899447441,
     3049323471,
@@ -17201,38 +16996,38 @@ function Ge(r) {
     2756734187,
     3204031479,
     3329325298
-  ], b = a(
-    (A, w) => A >>> w | A << 32 - w,
+  ], b2 = a(
+    (A2, w2) => A2 >>> w2 | A2 << 32 - w2,
     "rrot"
   ), C = new Uint32Array(64), B = new Uint8Array(64), W = a(() => {
     for (let R = 0, G = 0; R < 16; R++, G += 4) C[R] = B[G] << 24 | B[G + 1] << 16 | B[G + 2] << 8 | B[G + 3];
     for (let R = 16; R < 64; R++) {
-      let G = b(C[R - 15], 7) ^ b(C[R - 15], 18) ^ C[R - 15] >>> 3, he = b(C[R - 2], 17) ^ b(C[R - 2], 19) ^ C[R - 2] >>> 10;
+      let G = b2(C[R - 15], 7) ^ b2(C[R - 15], 18) ^ C[R - 15] >>> 3, he = b2(C[R - 2], 17) ^ b2(C[R - 2], 19) ^ C[R - 2] >>> 10;
       C[R] = C[R - 16] + G + C[R - 7] + he | 0;
     }
-    let A = e, w = t, P = n, V = i, k = s, j = o, ce = u, ee = c;
+    let A2 = e, w2 = t, P = n, V = i, k = s, j = o, ce = u2, ee = c2;
     for (let R = 0; R < 64; R++) {
-      let G = b(
+      let G = b2(
         k,
         6
-      ) ^ b(k, 11) ^ b(k, 25), he = k & j ^ ~k & ce, ye = ee + G + he + d[R] + C[R] | 0, xe = b(A, 2) ^ b(A, 13) ^ b(A, 22), me = A & w ^ A & P ^ w & P, se = xe + me | 0;
-      ee = ce, ce = j, j = k, k = V + ye | 0, V = P, P = w, w = A, A = ye + se | 0;
+      ) ^ b2(k, 11) ^ b2(k, 25), he = k & j ^ ~k & ce, ye = ee + G + he + d2[R] + C[R] | 0, xe = b2(A2, 2) ^ b2(A2, 13) ^ b2(A2, 22), me = A2 & w2 ^ A2 & P ^ w2 & P, se = xe + me | 0;
+      ee = ce, ce = j, j = k, k = V + ye | 0, V = P, P = w2, w2 = A2, A2 = ye + se | 0;
     }
-    e = e + A | 0, t = t + w | 0, n = n + P | 0, i = i + V | 0, s = s + k | 0, o = o + j | 0, u = u + ce | 0, c = c + ee | 0, l = 0;
-  }, "process"), X = a((A) => {
-    typeof A == "string" && (A = new TextEncoder().encode(A));
-    for (let w = 0; w < A.length; w++) B[l++] = A[w], l === 64 && W();
-    h += A.length;
+    e = e + A2 | 0, t = t + w2 | 0, n = n + P | 0, i = i + V | 0, s = s + k | 0, o = o + j | 0, u2 = u2 + ce | 0, c2 = c2 + ee | 0, l = 0;
+  }, "process"), X = a((A2) => {
+    typeof A2 == "string" && (A2 = new TextEncoder().encode(A2));
+    for (let w2 = 0; w2 < A2.length; w2++) B[l++] = A2[w2], l === 64 && W();
+    h += A2.length;
   }, "add"), de = a(() => {
     if (B[l++] = 128, l == 64 && W(), l + 8 > 64) {
       for (; l < 64; ) B[l++] = 0;
       W();
     }
     for (; l < 58; ) B[l++] = 0;
-    let A = h * 8;
-    B[l++] = A / 1099511627776 & 255, B[l++] = A / 4294967296 & 255, B[l++] = A >>> 24, B[l++] = A >>> 16 & 255, B[l++] = A >>> 8 & 255, B[l++] = A & 255, W();
-    let w = new Uint8Array(32);
-    return w[0] = e >>> 24, w[1] = e >>> 16 & 255, w[2] = e >>> 8 & 255, w[3] = e & 255, w[4] = t >>> 24, w[5] = t >>> 16 & 255, w[6] = t >>> 8 & 255, w[7] = t & 255, w[8] = n >>> 24, w[9] = n >>> 16 & 255, w[10] = n >>> 8 & 255, w[11] = n & 255, w[12] = i >>> 24, w[13] = i >>> 16 & 255, w[14] = i >>> 8 & 255, w[15] = i & 255, w[16] = s >>> 24, w[17] = s >>> 16 & 255, w[18] = s >>> 8 & 255, w[19] = s & 255, w[20] = o >>> 24, w[21] = o >>> 16 & 255, w[22] = o >>> 8 & 255, w[23] = o & 255, w[24] = u >>> 24, w[25] = u >>> 16 & 255, w[26] = u >>> 8 & 255, w[27] = u & 255, w[28] = c >>> 24, w[29] = c >>> 16 & 255, w[30] = c >>> 8 & 255, w[31] = c & 255, w;
+    let A2 = h * 8;
+    B[l++] = A2 / 1099511627776 & 255, B[l++] = A2 / 4294967296 & 255, B[l++] = A2 >>> 24, B[l++] = A2 >>> 16 & 255, B[l++] = A2 >>> 8 & 255, B[l++] = A2 & 255, W();
+    let w2 = new Uint8Array(32);
+    return w2[0] = e >>> 24, w2[1] = e >>> 16 & 255, w2[2] = e >>> 8 & 255, w2[3] = e & 255, w2[4] = t >>> 24, w2[5] = t >>> 16 & 255, w2[6] = t >>> 8 & 255, w2[7] = t & 255, w2[8] = n >>> 24, w2[9] = n >>> 16 & 255, w2[10] = n >>> 8 & 255, w2[11] = n & 255, w2[12] = i >>> 24, w2[13] = i >>> 16 & 255, w2[14] = i >>> 8 & 255, w2[15] = i & 255, w2[16] = s >>> 24, w2[17] = s >>> 16 & 255, w2[18] = s >>> 8 & 255, w2[19] = s & 255, w2[20] = o >>> 24, w2[21] = o >>> 16 & 255, w2[22] = o >>> 8 & 255, w2[23] = o & 255, w2[24] = u2 >>> 24, w2[25] = u2 >>> 16 & 255, w2[26] = u2 >>> 8 & 255, w2[27] = u2 & 255, w2[28] = c2 >>> 24, w2[29] = c2 >>> 16 & 255, w2[30] = c2 >>> 8 & 255, w2[31] = c2 & 255, w2;
   }, "digest");
   return r === void 0 ? { add: X, digest: de } : (X(r), de());
 }
@@ -17284,8 +17079,8 @@ var ii = z(() => {
       return this.onePassHasher.start().appendAsciiStr(e).end(t);
     }
     static _hex(e) {
-      let t = O2.hexChars, n = O2.hexOut, i, s, o, u;
-      for (u = 0; u < 4; u += 1) for (s = u * 8, i = e[u], o = 0; o < 8; o += 2) n[s + 1 + o] = t.charAt(i & 15), i >>>= 4, n[s + 0 + o] = t.charAt(i & 15), i >>>= 4;
+      let t = O2.hexChars, n = O2.hexOut, i, s, o, u2;
+      for (u2 = 0; u2 < 4; u2 += 1) for (s = u2 * 8, i = e[u2], o = 0; o < 8; o += 2) n[s + 1 + o] = t.charAt(i & 15), i >>>= 4, n[s + 0 + o] = t.charAt(i & 15), i >>>= 4;
       return n.join("");
     }
     static _md5cycle(e, t) {
@@ -17348,13 +17143,13 @@ var ii = z(() => {
       if (n[t] = 128, n[t + 1] = n[t + 2] = n[t + 3] = 0, i.set(O2.buffer32Identity.subarray(s), s), t > 55 && (O2._md5cycle(this._state, i), i.set(O2.buffer32Identity)), o <= 4294967295)
         i[14] = o;
       else {
-        let u = o.toString(16).match(/(.*?)(.{0,8})$/);
-        if (u === null) return;
-        let c = parseInt(
-          u[2],
+        let u2 = o.toString(16).match(/(.*?)(.{0,8})$/);
+        if (u2 === null) return;
+        let c2 = parseInt(
+          u2[2],
           16
-        ), h = parseInt(u[1], 16) || 0;
-        i[14] = c, i[15] = h;
+        ), h = parseInt(u2[1], 16) || 0;
+        i[14] = c2, i[15] = h;
       }
       return O2._md5cycle(this._state, i), e ? this._state : O2._hex(this._state);
     }
@@ -17402,20 +17197,20 @@ function zo(r, e) {
         let n = e.length;
         if (n > 64) e = Ge(e);
         else if (n < 64) {
-          let c = new Uint8Array(64);
-          c.set(e), e = c;
+          let c2 = new Uint8Array(64);
+          c2.set(e), e = c2;
         }
         let i = new Uint8Array(64), s = new Uint8Array(
           64
         );
-        for (let c = 0; c < 64; c++) i[c] = 54 ^ e[c], s[c] = 92 ^ e[c];
+        for (let c2 = 0; c2 < 64; c2++) i[c2] = 54 ^ e[c2], s[c2] = 92 ^ e[c2];
         let o = new Uint8Array(t.length + 64);
         o.set(i, 0), o.set(t, 64);
-        let u = new Uint8Array(96);
-        return u.set(s, 0), u.set(
+        let u2 = new Uint8Array(96);
+        return u2.set(s, 0), u2.set(
           Ge(o),
           64
-        ), y.from(Ge(u));
+        ), y.from(Ge(u2));
       }, "digest")
     };
   }, "update") };
@@ -17512,26 +17307,26 @@ var ci = I((bh, ui) => {
     var s = parseInt(
       t[2],
       10
-    ) - 1, o = t[3], u = parseInt(t[4], 10), c = parseInt(t[5], 10), h = parseInt(t[6], 10), l = t[7];
+    ) - 1, o = t[3], u2 = parseInt(t[4], 10), c2 = parseInt(t[5], 10), h = parseInt(t[6], 10), l = t[7];
     l = l ? 1e3 * parseFloat(l) : 0;
-    var d, b = na(e);
-    return b != null ? (d = new Date(Date.UTC(
+    var d2, b2 = na(e);
+    return b2 != null ? (d2 = new Date(Date.UTC(
       i,
       s,
       o,
-      u,
-      c,
+      u2,
+      c2,
       h,
       l
-    )), Gt(i) && d.setUTCFullYear(i), b !== 0 && d.setTime(d.getTime() - b)) : (d = new Date(
+    )), Gt(i) && d2.setUTCFullYear(i), b2 !== 0 && d2.setTime(d2.getTime() - b2)) : (d2 = new Date(
       i,
       s,
       o,
-      u,
-      c,
+      u2,
+      c2,
       h,
       l
-    ), Gt(i) && d.setFullYear(i)), d;
+    ), Gt(i) && d2.setFullYear(i)), d2;
   }, "parseDate");
   function ra(r) {
     var e = Xo.exec(r);
@@ -17810,23 +17605,23 @@ var Ai = I((Mh, _i) => {
       0
     ), t = r.readUInt32BE(4), n = "";
     e < 0 && (e = ~e + (t === 0), t = ~t + 1 >>> 0, n = "-");
-    var i = "", s, o, u, c, h, l;
+    var i = "", s, o, u2, c2, h, l;
     {
-      if (s = e % Z, e = e / Z >>> 0, o = 4294967296 * s + t, t = o / Z >>> 0, u = "" + (o - Z * t), t === 0 && e === 0) return n + u + i;
-      for (c = "", h = 6 - u.length, l = 0; l < h; l++) c += "0";
-      i = c + u + i;
+      if (s = e % Z, e = e / Z >>> 0, o = 4294967296 * s + t, t = o / Z >>> 0, u2 = "" + (o - Z * t), t === 0 && e === 0) return n + u2 + i;
+      for (c2 = "", h = 6 - u2.length, l = 0; l < h; l++) c2 += "0";
+      i = c2 + u2 + i;
     }
     {
-      if (s = e % Z, e = e / Z >>> 0, o = 4294967296 * s + t, t = o / Z >>> 0, u = "" + (o - Z * t), t === 0 && e === 0) return n + u + i;
-      for (c = "", h = 6 - u.length, l = 0; l < h; l++) c += "0";
-      i = c + u + i;
+      if (s = e % Z, e = e / Z >>> 0, o = 4294967296 * s + t, t = o / Z >>> 0, u2 = "" + (o - Z * t), t === 0 && e === 0) return n + u2 + i;
+      for (c2 = "", h = 6 - u2.length, l = 0; l < h; l++) c2 += "0";
+      i = c2 + u2 + i;
     }
     {
-      if (s = e % Z, e = e / Z >>> 0, o = 4294967296 * s + t, t = o / Z >>> 0, u = "" + (o - Z * t), t === 0 && e === 0) return n + u + i;
-      for (c = "", h = 6 - u.length, l = 0; l < h; l++) c += "0";
-      i = c + u + i;
+      if (s = e % Z, e = e / Z >>> 0, o = 4294967296 * s + t, t = o / Z >>> 0, u2 = "" + (o - Z * t), t === 0 && e === 0) return n + u2 + i;
+      for (c2 = "", h = 6 - u2.length, l = 0; l < h; l++) c2 += "0";
+      i = c2 + u2 + i;
     }
-    return s = e % Z, o = 4294967296 * s + t, u = "" + o % Z, n + u + i;
+    return s = e % Z, o = 4294967296 * s + t, u2 = "" + o % Z, n + u2 + i;
   }
   __name(Ta, "Ta");
   a(Ta, "readInt8");
@@ -17840,22 +17635,22 @@ var Bi = I((Uh, Pi) => {
     };
     var s = t >> 3, o = a(function(C) {
       return n ? ~C & 255 : C;
-    }, "inv"), u = 255, c = 8 - t % 8;
-    e < c && (u = 255 << 8 - e & 255, c = e), t && (u = u >> t % 8);
+    }, "inv"), u2 = 255, c2 = 8 - t % 8;
+    e < c2 && (u2 = 255 << 8 - e & 255, c2 = e), t && (u2 = u2 >> t % 8);
     var h = 0;
-    t % 8 + e >= 8 && (h = i(0, o(r[s]) & u, c));
-    for (var l = e + t >> 3, d = s + 1; d < l; d++) h = i(h, o(r[d]), 8);
-    var b = (e + t) % 8;
-    return b > 0 && (h = i(h, o(r[l]) >> 8 - b, b)), h;
+    t % 8 + e >= 8 && (h = i(0, o(r[s]) & u2, c2));
+    for (var l = e + t >> 3, d2 = s + 1; d2 < l; d2++) h = i(h, o(r[d2]), 8);
+    var b2 = (e + t) % 8;
+    return b2 > 0 && (h = i(h, o(r[l]) >> 8 - b2, b2)), h;
   }, "parseBits"), Ii = a(function(r, e, t) {
     var n = Math.pow(2, t - 1) - 1, i = F(r, 1), s = F(r, t, 1);
     if (s === 0) return 0;
-    var o = 1, u = a(function(h, l, d) {
+    var o = 1, u2 = a(function(h, l, d2) {
       h === 0 && (h = 1);
-      for (var b = 1; b <= d; b++) o /= 2, (l & 1 << d - b) > 0 && (h += o);
+      for (var b2 = 1; b2 <= d2; b2++) o /= 2, (l & 1 << d2 - b2) > 0 && (h += o);
       return h;
-    }, "parsePrecisionBits"), c = F(r, e, t + 1, false, u);
-    return s == Math.pow(2, t + 1) - 1 ? c === 0 ? i === 0 ? 1 / 0 : -1 / 0 : NaN : (i === 0 ? 1 : -1) * Math.pow(2, s - n) * c;
+    }, "parsePrecisionBits"), c2 = F(r, e, t + 1, false, u2);
+    return s == Math.pow(2, t + 1) - 1 ? c2 === 0 ? i === 0 ? 1 / 0 : -1 / 0 : NaN : (i === 0 ? 1 : -1) * Math.pow(2, s - n) * c2;
   }, "parseFloatFromBits"), Pa = a(function(r) {
     return F(r, 1) == 1 ? -1 * (F(r, 15, 1, true) + 1) : F(r, 15, 1);
   }, "parseInt16"), Ci = a(function(r) {
@@ -17873,8 +17668,8 @@ var Bi = I((Uh, Pi) => {
     var e = F(r, 16, 32);
     if (e == 49152) return NaN;
     for (var t = Math.pow(1e4, F(r, 16, 16)), n = 0, i = [], s = F(r, 16), o = 0; o < s; o++) n += F(r, 16, 64 + 16 * o) * t, t /= 1e4;
-    var u = Math.pow(10, F(r, 16, 48));
-    return (e === 0 ? 1 : -1) * Math.round(n * u) / u;
+    var u2 = Math.pow(10, F(r, 16, 48));
+    return (e === 0 ? 1 : -1) * Math.round(n * u2) / u2;
   }, "parseNumeric"), Ti = a(function(r, e) {
     var t = F(
       e,
@@ -17889,25 +17684,25 @@ var Bi = I((Uh, Pi) => {
     }, i;
   }, "parseDate"), ze = a(function(r) {
     for (var e = F(r, 32), t = F(r, 32, 32), n = F(r, 32, 64), i = 96, s = [], o = 0; o < e; o++) s[o] = F(r, 32, i), i += 32, i += 32;
-    var u = a(function(h) {
+    var u2 = a(function(h) {
       var l = F(r, 32, i);
       if (i += 32, l == 4294967295) return null;
-      var d;
-      if (h == 23 || h == 20) return d = F(r, l * 8, i), i += l * 8, d;
-      if (h == 25) return d = r.toString(this.encoding, i >> 3, (i += l << 3) >> 3), d;
+      var d2;
+      if (h == 23 || h == 20) return d2 = F(r, l * 8, i), i += l * 8, d2;
+      if (h == 25) return d2 = r.toString(this.encoding, i >> 3, (i += l << 3) >> 3), d2;
       console.log("ERROR: ElementType not implemented: " + h);
-    }, "parseElement"), c = a(function(h, l) {
-      var d = [], b;
+    }, "parseElement"), c2 = a(function(h, l) {
+      var d2 = [], b2;
       if (h.length > 1) {
         var C = h.shift();
-        for (b = 0; b < C; b++) d[b] = c(h, l);
+        for (b2 = 0; b2 < C; b2++) d2[b2] = c2(h, l);
         h.unshift(
           C
         );
-      } else for (b = 0; b < h[0]; b++) d[b] = u(l);
-      return d;
+      } else for (b2 = 0; b2 < h[0]; b2++) d2[b2] = u2(l);
+      return d2;
     }, "parse");
-    return c(s, n);
+    return c2(s, n);
   }, "parseArray"), Fa = a(function(r) {
     return r.toString("utf8");
   }, "parseText"), Ma = a(function(r) {
@@ -18170,10 +17965,10 @@ var qi = I((Yh, Ni) => {
       e,
       i,
       n.iteration
-    ), o = De(s, "Client Key"), u = iu(o), c = "n=*,r=" + r.clientNonce, h = "r=" + n.nonce + ",s=" + n.salt + ",i=" + n.iteration, l = "c=biws,r=" + n.nonce, d = c + "," + h + "," + l, b = De(u, d), C = Oi(
+    ), o = De(s, "Client Key"), u2 = iu(o), c2 = "n=*,r=" + r.clientNonce, h = "r=" + n.nonce + ",s=" + n.salt + ",i=" + n.iteration, l = "c=biws,r=" + n.nonce, d2 = c2 + "," + h + "," + l, b2 = De(u2, d2), C = Oi(
       o,
-      b
-    ), B = C.toString("base64"), W = De(s, "Server Key"), X = De(W, d);
+      b2
+    ), B = C.toString("base64"), W = De(s, "Server Key"), X = De(W, d2);
     r.message = "SASLResponse", r.serverSignature = X.toString("base64"), r.response = l + ",p=" + B;
   }
   __name(Xa, "Xa");
@@ -18459,33 +18254,33 @@ var zi = I((cl, pe) => {
   };
   pe.exports.getPassword = function(r, e, t) {
     var n, i = e.pipe(yu());
-    function s(c) {
-      var h = _u(c);
+    function s(c2) {
+      var h = _u(c2);
       h && Au(h) && Eu(r, h) && (n = h[vu], i.end());
     }
     __name(s, "s");
     a(s, "onLine");
     var o = a(function() {
       e.destroy(), t(n);
-    }, "onEnd"), u = a(function(c) {
-      e.destroy(), hr("WARNING: error on reading file: %s", c), t(void 0);
+    }, "onEnd"), u2 = a(function(c2) {
+      e.destroy(), hr("WARNING: error on reading file: %s", c2), t(void 0);
     }, "onErr");
-    e.on("error", u), i.on("data", s).on("end", o).on("error", u);
+    e.on("error", u2), i.on("data", s).on("end", o).on("error", u2);
   };
   var _u = pe.exports.parseLine = function(r) {
     if (r.length < 11 || r.match(/^\s+#/)) return null;
-    for (var e = "", t = "", n = 0, i = 0, s = 0, o = {}, u = false, c = a(function(l, d, b) {
-      var C = r.substring(d, b);
+    for (var e = "", t = "", n = 0, i = 0, s = 0, o = {}, u2 = false, c2 = a(function(l, d2, b2) {
+      var C = r.substring(d2, b2);
       Object.hasOwnProperty.call(
         m.env,
         "PGPASS_NO_DEESCAPE"
       ) || (C = C.replace(/\\([:\\])/g, "$1")), o[ke[l]] = C;
     }, "addToObj"), h = 0; h < r.length - 1; h += 1) {
-      if (e = r.charAt(h + 1), t = r.charAt(h), u = n == cr - 1, u) {
-        c(n, i);
+      if (e = r.charAt(h + 1), t = r.charAt(h), u2 = n == cr - 1, u2) {
+        c2(n, i);
         break;
       }
-      h >= 0 && e == ":" && t !== "\\" && (c(n, i, h + 1), i = h + 2, n += 1);
+      h >= 0 && e == ":" && t !== "\\" && (c2(n, i, h + 1), i = h + 2, n += 1);
     }
     return o = Object.keys(o).length === cr ? o : null, o;
   }, Au = pe.exports.isValidEntry = function(r) {
@@ -18566,17 +18361,17 @@ function fr(r, e = false) {
     username: i,
     password: s,
     host: o,
-    hostname: u,
-    port: c,
+    hostname: u2,
+    port: c2,
     pathname: h,
     search: l,
-    searchParams: d,
-    hash: b
+    searchParams: d2,
+    hash: b2
   } = new URL(n);
   s = decodeURIComponent(s), i = decodeURIComponent(
     i
   ), h = decodeURIComponent(h);
-  let C = i + ":" + s, B = e ? Object.fromEntries(d.entries()) : l;
+  let C = i + ":" + s, B = e ? Object.fromEntries(d2.entries()) : l;
   return {
     href: r,
     protocol: t,
@@ -18584,12 +18379,12 @@ function fr(r, e = false) {
     username: i,
     password: s,
     host: o,
-    hostname: u,
-    port: c,
+    hostname: u2,
+    port: c2,
     pathname: h,
     search: l,
     query: B,
-    hash: b
+    hash: b2
   };
 }
 __name(fr, "fr");
@@ -18874,7 +18669,7 @@ var wt = z(() => {
   Mu = a((r) => r.replace(
     /^[^.]+\./,
     "api."
-  ), "transformHost"), E = class E2 extends ds.EventEmitter {
+  ), "transformHost"), E = class E3 extends ds.EventEmitter {
     static {
       __name(this, "E");
     }
@@ -18902,16 +18697,16 @@ var wt = z(() => {
       _(this, "tlsWrite");
     }
     static get poolQueryViaFetch() {
-      return E2.opts.poolQueryViaFetch ?? E2.defaults.poolQueryViaFetch;
+      return E3.opts.poolQueryViaFetch ?? E3.defaults.poolQueryViaFetch;
     }
     static set poolQueryViaFetch(t) {
-      E2.opts.poolQueryViaFetch = t;
+      E3.opts.poolQueryViaFetch = t;
     }
     static get fetchEndpoint() {
-      return E2.opts.fetchEndpoint ?? E2.defaults.fetchEndpoint;
+      return E3.opts.fetchEndpoint ?? E3.defaults.fetchEndpoint;
     }
     static set fetchEndpoint(t) {
-      E2.opts.fetchEndpoint = t;
+      E3.opts.fetchEndpoint = t;
     }
     static get fetchConnectionCache() {
       return true;
@@ -18920,127 +18715,127 @@ var wt = z(() => {
       console.warn("The `fetchConnectionCache` option is deprecated (now always `true`)");
     }
     static get fetchFunction() {
-      return E2.opts.fetchFunction ?? E2.defaults.fetchFunction;
+      return E3.opts.fetchFunction ?? E3.defaults.fetchFunction;
     }
     static set fetchFunction(t) {
-      E2.opts.fetchFunction = t;
+      E3.opts.fetchFunction = t;
     }
     static get webSocketConstructor() {
-      return E2.opts.webSocketConstructor ?? E2.defaults.webSocketConstructor;
+      return E3.opts.webSocketConstructor ?? E3.defaults.webSocketConstructor;
     }
     static set webSocketConstructor(t) {
-      E2.opts.webSocketConstructor = t;
+      E3.opts.webSocketConstructor = t;
     }
     get webSocketConstructor() {
-      return this.opts.webSocketConstructor ?? E2.webSocketConstructor;
+      return this.opts.webSocketConstructor ?? E3.webSocketConstructor;
     }
     set webSocketConstructor(t) {
       this.opts.webSocketConstructor = t;
     }
     static get wsProxy() {
-      return E2.opts.wsProxy ?? E2.defaults.wsProxy;
+      return E3.opts.wsProxy ?? E3.defaults.wsProxy;
     }
     static set wsProxy(t) {
-      E2.opts.wsProxy = t;
+      E3.opts.wsProxy = t;
     }
     get wsProxy() {
-      return this.opts.wsProxy ?? E2.wsProxy;
+      return this.opts.wsProxy ?? E3.wsProxy;
     }
     set wsProxy(t) {
       this.opts.wsProxy = t;
     }
     static get coalesceWrites() {
-      return E2.opts.coalesceWrites ?? E2.defaults.coalesceWrites;
+      return E3.opts.coalesceWrites ?? E3.defaults.coalesceWrites;
     }
     static set coalesceWrites(t) {
-      E2.opts.coalesceWrites = t;
+      E3.opts.coalesceWrites = t;
     }
     get coalesceWrites() {
-      return this.opts.coalesceWrites ?? E2.coalesceWrites;
+      return this.opts.coalesceWrites ?? E3.coalesceWrites;
     }
     set coalesceWrites(t) {
       this.opts.coalesceWrites = t;
     }
     static get useSecureWebSocket() {
-      return E2.opts.useSecureWebSocket ?? E2.defaults.useSecureWebSocket;
+      return E3.opts.useSecureWebSocket ?? E3.defaults.useSecureWebSocket;
     }
     static set useSecureWebSocket(t) {
-      E2.opts.useSecureWebSocket = t;
+      E3.opts.useSecureWebSocket = t;
     }
     get useSecureWebSocket() {
-      return this.opts.useSecureWebSocket ?? E2.useSecureWebSocket;
+      return this.opts.useSecureWebSocket ?? E3.useSecureWebSocket;
     }
     set useSecureWebSocket(t) {
       this.opts.useSecureWebSocket = t;
     }
     static get forceDisablePgSSL() {
-      return E2.opts.forceDisablePgSSL ?? E2.defaults.forceDisablePgSSL;
+      return E3.opts.forceDisablePgSSL ?? E3.defaults.forceDisablePgSSL;
     }
     static set forceDisablePgSSL(t) {
-      E2.opts.forceDisablePgSSL = t;
+      E3.opts.forceDisablePgSSL = t;
     }
     get forceDisablePgSSL() {
-      return this.opts.forceDisablePgSSL ?? E2.forceDisablePgSSL;
+      return this.opts.forceDisablePgSSL ?? E3.forceDisablePgSSL;
     }
     set forceDisablePgSSL(t) {
       this.opts.forceDisablePgSSL = t;
     }
     static get disableSNI() {
-      return E2.opts.disableSNI ?? E2.defaults.disableSNI;
+      return E3.opts.disableSNI ?? E3.defaults.disableSNI;
     }
     static set disableSNI(t) {
-      E2.opts.disableSNI = t;
+      E3.opts.disableSNI = t;
     }
     get disableSNI() {
-      return this.opts.disableSNI ?? E2.disableSNI;
+      return this.opts.disableSNI ?? E3.disableSNI;
     }
     set disableSNI(t) {
       this.opts.disableSNI = t;
     }
     static get pipelineConnect() {
-      return E2.opts.pipelineConnect ?? E2.defaults.pipelineConnect;
+      return E3.opts.pipelineConnect ?? E3.defaults.pipelineConnect;
     }
     static set pipelineConnect(t) {
-      E2.opts.pipelineConnect = t;
+      E3.opts.pipelineConnect = t;
     }
     get pipelineConnect() {
-      return this.opts.pipelineConnect ?? E2.pipelineConnect;
+      return this.opts.pipelineConnect ?? E3.pipelineConnect;
     }
     set pipelineConnect(t) {
       this.opts.pipelineConnect = t;
     }
     static get subtls() {
-      return E2.opts.subtls ?? E2.defaults.subtls;
+      return E3.opts.subtls ?? E3.defaults.subtls;
     }
     static set subtls(t) {
-      E2.opts.subtls = t;
+      E3.opts.subtls = t;
     }
     get subtls() {
-      return this.opts.subtls ?? E2.subtls;
+      return this.opts.subtls ?? E3.subtls;
     }
     set subtls(t) {
       this.opts.subtls = t;
     }
     static get pipelineTLS() {
-      return E2.opts.pipelineTLS ?? E2.defaults.pipelineTLS;
+      return E3.opts.pipelineTLS ?? E3.defaults.pipelineTLS;
     }
     static set pipelineTLS(t) {
-      E2.opts.pipelineTLS = t;
+      E3.opts.pipelineTLS = t;
     }
     get pipelineTLS() {
-      return this.opts.pipelineTLS ?? E2.pipelineTLS;
+      return this.opts.pipelineTLS ?? E3.pipelineTLS;
     }
     set pipelineTLS(t) {
       this.opts.pipelineTLS = t;
     }
     static get rootCerts() {
-      return E2.opts.rootCerts ?? E2.defaults.rootCerts;
+      return E3.opts.rootCerts ?? E3.defaults.rootCerts;
     }
     static set rootCerts(t) {
-      E2.opts.rootCerts = t;
+      E3.opts.rootCerts = t;
     }
     get rootCerts() {
-      return this.opts.rootCerts ?? E2.rootCerts;
+      return this.opts.rootCerts ?? E3.rootCerts;
     }
     set rootCerts(t) {
       this.opts.rootCerts = t;
@@ -19066,32 +18861,32 @@ var wt = z(() => {
       this.connecting = true, i && this.once("connect", i);
       let s = a(() => {
         this.connecting = false, this.pending = false, this.emit("connect"), this.emit("ready");
-      }, "handleWebSocketOpen"), o = a((c, h = false) => {
-        c.binaryType = "arraybuffer", c.addEventListener("error", (l) => {
+      }, "handleWebSocketOpen"), o = a((c2, h = false) => {
+        c2.binaryType = "arraybuffer", c2.addEventListener("error", (l) => {
           this.emit("error", l), this.emit("close");
-        }), c.addEventListener("message", (l) => {
+        }), c2.addEventListener("message", (l) => {
           if (this.tlsState === 0) {
-            let d = y.from(l.data);
+            let d2 = y.from(l.data);
             this.emit(
               "data",
-              d
+              d2
             );
           }
-        }), c.addEventListener("close", () => {
+        }), c2.addEventListener("close", () => {
           this.emit("close");
-        }), h ? s() : c.addEventListener(
+        }), h ? s() : c2.addEventListener(
           "open",
           s
         );
-      }, "configureWebSocket"), u;
+      }, "configureWebSocket"), u2;
       try {
-        u = this.wsProxyAddrForHost(n, typeof t == "string" ? parseInt(t, 10) : t);
-      } catch (c) {
-        this.emit("error", c), this.emit("close");
+        u2 = this.wsProxyAddrForHost(n, typeof t == "string" ? parseInt(t, 10) : t);
+      } catch (c2) {
+        this.emit("error", c2), this.emit("close");
         return;
       }
       try {
-        let h = (this.useSecureWebSocket ? "wss:" : "ws:") + "//" + u;
+        let h = (this.useSecureWebSocket ? "wss:" : "ws:") + "//" + u2;
         if (this.webSocketConstructor !== void 0) this.ws = new this.webSocketConstructor(h), o(this.ws);
         else try {
           this.ws = new WebSocket(
@@ -19100,16 +18895,16 @@ var wt = z(() => {
         } catch {
           this.ws = new __unstable_WebSocket(h), o(this.ws);
         }
-      } catch (c) {
-        let l = (this.useSecureWebSocket ? "https:" : "http:") + "//" + u;
-        fetch(l, { headers: { Upgrade: "websocket" } }).then((d) => {
-          if (this.ws = d.webSocket, this.ws == null) throw c;
+      } catch (c2) {
+        let l = (this.useSecureWebSocket ? "https:" : "http:") + "//" + u2;
+        fetch(l, { headers: { Upgrade: "websocket" } }).then((d2) => {
+          if (this.ws = d2.webSocket, this.ws == null) throw c2;
           this.ws.accept(), o(
             this.ws,
             true
           );
-        }).catch((d) => {
-          this.emit("error", new Error(`All attempts to open a WebSocket to connect to the database failed. Please refer to https://github.com/neondatabase/serverless/blob/main/CONFIG.md#websocketconstructor-typeof-websocket--undefined. Details: ${d.message}`)), this.emit("close");
+        }).catch((d2) => {
+          this.emit("error", new Error(`All attempts to open a WebSocket to connect to the database failed. Please refer to https://github.com/neondatabase/serverless/blob/main/CONFIG.md#websocketconstructor-typeof-websocket--undefined. Details: ${d2.message}`)), this.emit("close");
         });
       }
     }
@@ -19118,8 +18913,8 @@ var wt = z(() => {
       this.tlsState = 1;
       let n = this.subtls.TrustedCert.fromPEM(this.rootCerts), i = new this.subtls.WebSocketReadQueue(this.ws), s = i.read.bind(
         i
-      ), o = this.rawWrite.bind(this), [u, c] = await this.subtls.startTls(t, n, s, o, { useSNI: !this.disableSNI, expectPreData: this.pipelineTLS ? new Uint8Array([83]) : void 0 });
-      this.tlsRead = u, this.tlsWrite = c, this.tlsState = 2, this.encrypted = true, this.authorized = true, this.emit(
+      ), o = this.rawWrite.bind(this), [u2, c2] = await this.subtls.startTls(t, n, s, o, { useSNI: !this.disableSNI, expectPreData: this.pipelineTLS ? new Uint8Array([83]) : void 0 });
+      this.tlsRead = u2, this.tlsWrite = c2, this.tlsState = 2, this.encrypted = true, this.authorized = true, this.emit(
         "secureConnection",
         this
       ), this.tlsReadLoop();
@@ -19188,19 +18983,19 @@ var wt = z(() => {
   }), _(E, "opts", {});
   _e = E;
 });
-var Yr = I((T) => {
+var Yr = I((T2) => {
   "use strict";
   p();
-  Object.defineProperty(T, "__esModule", { value: true });
-  T.NoticeMessage = T.DataRowMessage = T.CommandCompleteMessage = T.ReadyForQueryMessage = T.NotificationResponseMessage = T.BackendKeyDataMessage = T.AuthenticationMD5Password = T.ParameterStatusMessage = T.ParameterDescriptionMessage = T.RowDescriptionMessage = T.Field = T.CopyResponse = T.CopyDataMessage = T.DatabaseError = T.copyDone = T.emptyQuery = T.replicationStart = T.portalSuspended = T.noData = T.closeComplete = T.bindComplete = T.parseComplete = void 0;
-  T.parseComplete = { name: "parseComplete", length: 5 };
-  T.bindComplete = { name: "bindComplete", length: 5 };
-  T.closeComplete = { name: "closeComplete", length: 5 };
-  T.noData = { name: "noData", length: 5 };
-  T.portalSuspended = { name: "portalSuspended", length: 5 };
-  T.replicationStart = { name: "replicationStart", length: 4 };
-  T.emptyQuery = { name: "emptyQuery", length: 4 };
-  T.copyDone = { name: "copyDone", length: 4 };
+  Object.defineProperty(T2, "__esModule", { value: true });
+  T2.NoticeMessage = T2.DataRowMessage = T2.CommandCompleteMessage = T2.ReadyForQueryMessage = T2.NotificationResponseMessage = T2.BackendKeyDataMessage = T2.AuthenticationMD5Password = T2.ParameterStatusMessage = T2.ParameterDescriptionMessage = T2.RowDescriptionMessage = T2.Field = T2.CopyResponse = T2.CopyDataMessage = T2.DatabaseError = T2.copyDone = T2.emptyQuery = T2.replicationStart = T2.portalSuspended = T2.noData = T2.closeComplete = T2.bindComplete = T2.parseComplete = void 0;
+  T2.parseComplete = { name: "parseComplete", length: 5 };
+  T2.bindComplete = { name: "bindComplete", length: 5 };
+  T2.closeComplete = { name: "closeComplete", length: 5 };
+  T2.noData = { name: "noData", length: 5 };
+  T2.portalSuspended = { name: "portalSuspended", length: 5 };
+  T2.replicationStart = { name: "replicationStart", length: 4 };
+  T2.emptyQuery = { name: "emptyQuery", length: 4 };
+  T2.copyDone = { name: "copyDone", length: 4 };
   var kr = class kr extends Error {
     static {
       __name(this, "kr");
@@ -19213,7 +19008,7 @@ var Yr = I((T) => {
   };
   a(kr, "DatabaseError");
   var vr = kr;
-  T.DatabaseError = vr;
+  T2.DatabaseError = vr;
   var Ur = class Ur {
     static {
       __name(this, "Ur");
@@ -19224,7 +19019,7 @@ var Yr = I((T) => {
   };
   a(Ur, "CopyDataMessage");
   var Er = Ur;
-  T.CopyDataMessage = Er;
+  T2.CopyDataMessage = Er;
   var Or = class Or {
     static {
       __name(this, "Or");
@@ -19235,18 +19030,18 @@ var Yr = I((T) => {
   };
   a(Or, "CopyResponse");
   var _r = Or;
-  T.CopyResponse = _r;
+  T2.CopyResponse = _r;
   var Nr = class Nr {
     static {
       __name(this, "Nr");
     }
-    constructor(e, t, n, i, s, o, u) {
-      this.name = e, this.tableID = t, this.columnID = n, this.dataTypeID = i, this.dataTypeSize = s, this.dataTypeModifier = o, this.format = u;
+    constructor(e, t, n, i, s, o, u2) {
+      this.name = e, this.tableID = t, this.columnID = n, this.dataTypeID = i, this.dataTypeSize = s, this.dataTypeModifier = o, this.format = u2;
     }
   };
   a(Nr, "Field");
   var Ar = Nr;
-  T.Field = Ar;
+  T2.Field = Ar;
   var qr = class qr {
     static {
       __name(this, "qr");
@@ -19259,7 +19054,7 @@ var Yr = I((T) => {
   };
   a(qr, "RowDescriptionMessage");
   var Cr = qr;
-  T.RowDescriptionMessage = Cr;
+  T2.RowDescriptionMessage = Cr;
   var Qr = class Qr {
     static {
       __name(this, "Qr");
@@ -19270,7 +19065,7 @@ var Yr = I((T) => {
   };
   a(Qr, "ParameterDescriptionMessage");
   var Tr = Qr;
-  T.ParameterDescriptionMessage = Tr;
+  T2.ParameterDescriptionMessage = Tr;
   var Wr = class Wr {
     static {
       __name(this, "Wr");
@@ -19281,7 +19076,7 @@ var Yr = I((T) => {
   };
   a(Wr, "ParameterStatusMessage");
   var Ir = Wr;
-  T.ParameterStatusMessage = Ir;
+  T2.ParameterStatusMessage = Ir;
   var jr = class jr {
     static {
       __name(this, "jr");
@@ -19292,7 +19087,7 @@ var Yr = I((T) => {
   };
   a(jr, "AuthenticationMD5Password");
   var Pr = jr;
-  T.AuthenticationMD5Password = Pr;
+  T2.AuthenticationMD5Password = Pr;
   var Hr = class Hr {
     static {
       __name(this, "Hr");
@@ -19306,7 +19101,7 @@ var Yr = I((T) => {
     "BackendKeyDataMessage"
   );
   var Br = Hr;
-  T.BackendKeyDataMessage = Br;
+  T2.BackendKeyDataMessage = Br;
   var Gr = class Gr {
     static {
       __name(this, "Gr");
@@ -19317,7 +19112,7 @@ var Yr = I((T) => {
   };
   a(Gr, "NotificationResponseMessage");
   var Lr = Gr;
-  T.NotificationResponseMessage = Lr;
+  T2.NotificationResponseMessage = Lr;
   var $r = class $r {
     static {
       __name(this, "$r");
@@ -19328,7 +19123,7 @@ var Yr = I((T) => {
   };
   a($r, "ReadyForQueryMessage");
   var Rr = $r;
-  T.ReadyForQueryMessage = Rr;
+  T2.ReadyForQueryMessage = Rr;
   var Vr = class Vr {
     static {
       __name(this, "Vr");
@@ -19339,7 +19134,7 @@ var Yr = I((T) => {
   };
   a(Vr, "CommandCompleteMessage");
   var Fr = Vr;
-  T.CommandCompleteMessage = Fr;
+  T2.CommandCompleteMessage = Fr;
   var Kr = class Kr {
     static {
       __name(this, "Kr");
@@ -19350,7 +19145,7 @@ var Yr = I((T) => {
   };
   a(Kr, "DataRowMessage");
   var Mr = Kr;
-  T.DataRowMessage = Mr;
+  T2.DataRowMessage = Mr;
   var zr = class zr {
     static {
       __name(this, "zr");
@@ -19361,7 +19156,7 @@ var Yr = I((T) => {
   };
   a(zr, "NoticeMessage");
   var Dr = zr;
-  T.NoticeMessage = Dr;
+  T2.NoticeMessage = Dr;
 });
 var ms = I((bt) => {
   "use strict";
@@ -19583,10 +19378,10 @@ var vs = I((Et) => {
       for (; i + Ss <= n; ) {
         let s = this.buffer[i], o = this.buffer.readUInt32BE(
           i + nn
-        ), u = nn + o;
-        if (u + i <= n) {
-          let c = this.handlePacket(i + Ss, s, o, this.buffer);
-          t(c), i += u;
+        ), u2 = nn + o;
+        if (u2 + i <= n) {
+          let c2 = this.handlePacket(i + Ss, s, o, this.buffer);
+          t(c2), i += u2;
         } else
           break;
       }
@@ -19714,9 +19509,9 @@ var vs = I((Et) => {
     }
     parseCopyMessage(e, t, n, i) {
       this.reader.setBuffer(e, n);
-      let s = this.reader.byte() !== 0, o = this.reader.int16(), u = new D.CopyResponse(t, i, s, o);
-      for (let c = 0; c < o; c++) u.columnTypes[c] = this.reader.int16();
-      return u;
+      let s = this.reader.byte() !== 0, o = this.reader.int16(), u2 = new D.CopyResponse(t, i, s, o);
+      for (let c2 = 0; c2 < o; c2++) u2.columnTypes[c2] = this.reader.int16();
+      return u2;
     }
     parseNotificationMessage(e, t, n) {
       this.reader.setBuffer(
@@ -19733,8 +19528,8 @@ var vs = I((Et) => {
       return s;
     }
     parseField() {
-      let e = this.reader.cstring(), t = this.reader.int32(), n = this.reader.int16(), i = this.reader.int32(), s = this.reader.int16(), o = this.reader.int32(), u = this.reader.int16() === 0 ? "text" : "binary";
-      return new D.Field(e, t, n, i, s, o, u);
+      let e = this.reader.cstring(), t = this.reader.int32(), n = this.reader.int16(), i = this.reader.int32(), s = this.reader.int16(), o = this.reader.int32(), u2 = this.reader.int16() === 0 ? "text" : "binary";
+      return new D.Field(e, t, n, i, s, o, u2);
     }
     parseParameterDescriptionMessage(e, t, n) {
       this.reader.setBuffer(
@@ -19749,8 +19544,8 @@ var vs = I((Et) => {
       this.reader.setBuffer(e, n);
       let i = this.reader.int16(), s = new Array(i);
       for (let o = 0; o < i; o++) {
-        let u = this.reader.int32();
-        s[o] = u === -1 ? null : this.reader.string(u);
+        let u2 = this.reader.int32();
+        s[o] = u2 === -1 ? null : this.reader.string(u2);
       }
       return new D.DataRowMessage(
         t,
@@ -19782,8 +19577,8 @@ var vs = I((Et) => {
         case 5:
           if (s.length === 12) {
             s.name = "authenticationMD5Password";
-            let u = this.reader.bytes(4);
-            return new D.AuthenticationMD5Password(t, u);
+            let u2 = this.reader.bytes(4);
+            return new D.AuthenticationMD5Password(t, u2);
           }
           break;
         case 10:
@@ -19808,11 +19603,11 @@ var vs = I((Et) => {
       this.reader.setBuffer(e, n);
       let s = {}, o = this.reader.string(1);
       for (; o !== "\0"; ) s[o] = this.reader.cstring(), o = this.reader.string(1);
-      let u = s.M, c = i === "notice" ? new D.NoticeMessage(
+      let u2 = s.M, c2 = i === "notice" ? new D.NoticeMessage(
         t,
-        u
-      ) : new D.DatabaseError(u, t, i);
-      return c.severity = s.S, c.code = s.C, c.detail = s.D, c.hint = s.H, c.position = s.P, c.internalPosition = s.p, c.internalQuery = s.q, c.where = s.W, c.schema = s.s, c.table = s.t, c.column = s.c, c.dataType = s.d, c.constraint = s.n, c.file = s.F, c.line = s.L, c.routine = s.R, c;
+        u2
+      ) : new D.DatabaseError(u2, t, i);
+      return c2.severity = s.S, c2.code = s.C, c2.detail = s.D, c2.hint = s.H, c2.position = s.P, c2.internalPosition = s.p, c2.internalQuery = s.q, c2.where = s.W, c2.schema = s.s, c2.table = s.t, c2.column = s.c, c2.dataType = s.d, c2.constraint = s.n, c2.file = s.F, c2.line = s.L, c2.routine = s.R, c2;
     }
   };
   a(on2, "Parser");
@@ -19900,14 +19695,14 @@ var hn = I((tf, Ts) => {
           default:
             return n.stream.end(), n.emit("error", new Error("There was an error establishing an SSL connection"));
         }
-        var u = (_s(), N(Es));
-        let c = { socket: n.stream };
+        var u2 = (_s(), N(Es));
+        let c2 = { socket: n.stream };
         n.ssl !== true && (Object.assign(
-          c,
+          c2,
           n.ssl
-        ), "key" in n.ssl && (c.key = n.ssl.key)), As.isIP(t) === 0 && (c.servername = t);
+        ), "key" in n.ssl && (c2.key = n.ssl.key)), As.isIP(t) === 0 && (c2.servername = t);
         try {
-          n.stream = u.connect(c);
+          n.stream = u2.connect(c2);
         } catch (h) {
           return n.emit("error", h);
         }
@@ -20238,26 +20033,26 @@ var Bs = I((of, Ps) => {
       } else this.hasExecuted && (this.activeQuery = null, this.emit("drain"));
     }
     query(e, t, n) {
-      var i, s, o, u, c;
+      var i, s, o, u2, c2;
       if (e == null) throw new TypeError("Client was passed a null or undefined query");
       return typeof e.submit == "function" ? (o = e.query_timeout || this.connectionParameters.query_timeout, s = i = e, typeof t == "function" && (i.callback = i.callback || t)) : (o = this.connectionParameters.query_timeout, i = new Is(
         e,
         t,
         n
       ), i.callback || (s = new this._Promise((h, l) => {
-        i.callback = (d, b) => d ? l(d) : h(b);
-      }))), o && (c = i.callback, u = setTimeout(() => {
+        i.callback = (d2, b2) => d2 ? l(d2) : h(b2);
+      }))), o && (c2 = i.callback, u2 = setTimeout(() => {
         var h = new Error("Query read timeout");
         m.nextTick(
           () => {
             i.handleError(h, this.connection);
           }
-        ), c(h), i.callback = () => {
+        ), c2(h), i.callback = () => {
         };
         var l = this.queryQueue.indexOf(i);
         l > -1 && this.queryQueue.splice(l, 1), this._pulseQueryQueue();
       }, o), i.callback = (h, l) => {
-        clearTimeout(u), c(h, l);
+        clearTimeout(u2), c2(h, l);
       }), this.binary && !i.binary && (i.binary = true), i._result && !i._result._types && (i._result._types = this._types), this._queryable ? this._ending ? (m.nextTick(() => {
         i.handleError(
           new Error("Client was closed and is not queryable"),
@@ -20325,10 +20120,10 @@ var Ms = I((cf, Fs) => {
   a(_c, "throwOnDoubleRelease");
   function At(r, e) {
     if (e) return { callback: e, result: void 0 };
-    let t, n, i = a(function(o, u) {
-      o ? t(o) : n(u);
-    }, "cb"), s = new r(function(o, u) {
-      n = o, t = u;
+    let t, n, i = a(function(o, u2) {
+      o ? t(o) : n(u2);
+    }, "cb"), s = new r(function(o, u2) {
+      n = o, t = u2;
     }).catch((o) => {
       throw Error.captureStackTrace(
         o
@@ -20412,14 +20207,14 @@ var Ms = I((cf, Fs) => {
       if (this._isFull() || this._idle.length) {
         if (this._idle.length && m.nextTick(() => this._pulseQueue()), !this.options.connectionTimeoutMillis)
           return this._pendingQueue.push(new Ne(t.callback)), n;
-        let i = a((u, c, h) => {
+        let i = a((u2, c2, h) => {
           clearTimeout(
             o
-          ), t.callback(u, c, h);
+          ), t.callback(u2, c2, h);
         }, "queueCallback"), s = new Ne(i), o = setTimeout(() => {
           Rs(
             this._pendingQueue,
-            (u) => u.callback === i
+            (u2) => u2.callback === i
           ), s.timedOut = true, t.callback(new Error("timeout exceeded when trying to connect"));
         }, this.options.connectionTimeoutMillis);
         return this._pendingQueue.push(s), n;
@@ -20435,24 +20230,24 @@ var Ms = I((cf, Fs) => {
       this.options.connectionTimeoutMillis && (i = setTimeout(() => {
         this.log("ending client due to timeout"), s = true, t.connection ? t.connection.stream.destroy() : t.end();
       }, this.options.connectionTimeoutMillis)), this.log("connecting new client"), t.connect((o) => {
-        if (i && clearTimeout(i), t.on("error", n), o) this.log("client failed to connect", o), this._clients = this._clients.filter((u) => u !== t), s && (o.message = "Connection terminated due to connection timeout"), this._pulseQueue(), e.timedOut || e.callback(
+        if (i && clearTimeout(i), t.on("error", n), o) this.log("client failed to connect", o), this._clients = this._clients.filter((u2) => u2 !== t), s && (o.message = "Connection terminated due to connection timeout"), this._pulseQueue(), e.timedOut || e.callback(
           o,
           void 0,
           Ls
         );
         else {
           if (this.log("new client connected"), this.options.maxLifetimeSeconds !== 0) {
-            let u = setTimeout(() => {
+            let u2 = setTimeout(() => {
               this.log("ending client due to expired lifetime"), this._expired.add(t), this._idle.findIndex((h) => h.client === t) !== -1 && this._acquireClient(
                 t,
-                new Ne((h, l, d) => d()),
+                new Ne((h, l, d2) => d2()),
                 n,
                 false
               );
             }, this.options.maxLifetimeSeconds * 1e3);
-            u.unref(), t.once(
+            u2.unref(), t.once(
               "end",
-              () => clearTimeout(u)
+              () => clearTimeout(u2)
             );
           }
           return this._acquireClient(t, e, n, true);
@@ -20508,13 +20303,13 @@ var Ms = I((cf, Fs) => {
       return n = i.callback, this.connect((s, o) => {
         if (s)
           return n(s);
-        let u = false, c = a((h) => {
-          u || (u = true, o.release(h), n(h));
+        let u2 = false, c2 = a((h) => {
+          u2 || (u2 = true, o.release(h), n(h));
         }, "onError");
-        o.once("error", c), this.log("dispatching query");
+        o.once("error", c2), this.log("dispatching query");
         try {
           o.query(e, t, (h, l) => {
-            if (this.log("query dispatched"), o.removeListener("error", c), !u) return u = true, o.release(h), h ? n(h) : n(
+            if (this.log("query dispatched"), o.removeListener("error", c2), !u2) return u2 = true, o.release(h), h ? n(h) : n(
               void 0,
               l
             );
@@ -20619,24 +20414,24 @@ var qs = I((df, Ns) => {
     var e = this;
     this.native = r.native, r.native.arrayMode = this._arrayMode;
     var t = a(
-      function(s, o, u) {
+      function(s, o, u2) {
         if (r.native.arrayMode = false, x(function() {
           e.emit("_done");
         }), s) return e.handleError(s);
-        e._emitRowEvents && (u.length > 1 ? o.forEach((c, h) => {
-          c.forEach((l) => {
+        e._emitRowEvents && (u2.length > 1 ? o.forEach((c2, h) => {
+          c2.forEach((l) => {
             e.emit(
               "row",
               l,
-              u[h]
+              u2[h]
             );
           });
-        }) : o.forEach(function(c) {
-          e.emit("row", c, u);
+        }) : o.forEach(function(c2) {
+          e.emit("row", c2, u2);
         })), e.state = "end", e.emit(
           "end",
-          u
-        ), e.callback && e.callback(null, u);
+          u2
+        ), e.callback && e.callback(null, u2);
       },
       "after"
     );
@@ -20736,25 +20531,25 @@ var Hs = I((wf, js) => {
     );
   };
   J.prototype.query = function(r, e, t) {
-    var n, i, s, o, u;
+    var n, i, s, o, u2;
     if (r == null) throw new TypeError("Client was passed a null or undefined query");
     if (typeof r.submit == "function") s = r.query_timeout || this.connectionParameters.query_timeout, i = n = r, typeof e == "function" && (r.callback = e);
     else if (s = this.connectionParameters.query_timeout, n = new Ws(r, e, t), !n.callback) {
-      let c, h;
-      i = new this._Promise((l, d) => {
-        c = l, h = d;
-      }), n.callback = (l, d) => l ? h(l) : c(d);
+      let c2, h;
+      i = new this._Promise((l, d2) => {
+        c2 = l, h = d2;
+      }), n.callback = (l, d2) => l ? h(l) : c2(d2);
     }
-    return s && (u = n.callback, o = setTimeout(() => {
-      var c = new Error("Query read timeout");
+    return s && (u2 = n.callback, o = setTimeout(() => {
+      var c2 = new Error("Query read timeout");
       m.nextTick(() => {
-        n.handleError(c, this.connection);
-      }), u(c), n.callback = () => {
+        n.handleError(c2, this.connection);
+      }), u2(c2), n.callback = () => {
       };
       var h = this._queryQueue.indexOf(n);
       h > -1 && this._queryQueue.splice(h, 1), this._pulseQueryQueue();
-    }, s), n.callback = (c, h) => {
-      clearTimeout(o), u(c, h);
+    }, s), n.callback = (c2, h) => {
+      clearTimeout(o), u2(c2, h);
     }), this._queryable ? this._ending ? (n.native = this.native, m.nextTick(() => {
       n.handleError(
         new Error("Client was closed and is not queryable")
@@ -20901,8 +20696,8 @@ function Ys(r, {
   isolationLevel: i,
   readOnly: s,
   deferrable: o,
-  queryCallback: u,
-  resultCallback: c
+  queryCallback: u2,
+  resultCallback: c2
 } = {}) {
   if (!r) throw new Error("No database connection string was provided to `neon()`. Perhaps an environment variable has not been set?");
   let h;
@@ -20913,45 +20708,45 @@ function Ys(r, {
   }
   let {
     protocol: l,
-    username: d,
-    password: b,
+    username: d2,
+    password: b2,
     hostname: C,
     port: B,
     pathname: W
   } = h;
-  if (l !== "postgres:" && l !== "postgresql:" || !d || !b || !C || !W) throw new Error("Database connection string format for `neon()` should be: postgresql://user:password@host.tld/dbname?option=value");
-  function X(A, ...w) {
+  if (l !== "postgres:" && l !== "postgresql:" || !d2 || !b2 || !C || !W) throw new Error("Database connection string format for `neon()` should be: postgresql://user:password@host.tld/dbname?option=value");
+  function X(A2, ...w2) {
     let P, V;
-    if (typeof A == "string") P = A, V = w[1], w = w[0] ?? [];
+    if (typeof A2 == "string") P = A2, V = w2[1], w2 = w2[0] ?? [];
     else {
       P = "";
-      for (let j = 0; j < A.length; j++)
-        P += A[j], j < w.length && (P += "$" + (j + 1));
+      for (let j = 0; j < A2.length; j++)
+        P += A2[j], j < w2.length && (P += "$" + (j + 1));
     }
-    w = w.map((j) => (0, Ks.prepareValue)(j));
+    w2 = w2.map((j) => (0, Ks.prepareValue)(j));
     let k = {
       query: P,
-      params: w
+      params: w2
     };
-    return u && u(k), Qc(de, k, V);
+    return u2 && u2(k), Qc(de, k, V);
   }
   __name(X, "X");
-  a(X, "resolve"), X.transaction = async (A, w) => {
-    if (typeof A == "function" && (A = A(X)), !Array.isArray(A)) throw new Error($s);
-    A.forEach((k) => {
+  a(X, "resolve"), X.transaction = async (A2, w2) => {
+    if (typeof A2 == "function" && (A2 = A2(X)), !Array.isArray(A2)) throw new Error($s);
+    A2.forEach((k) => {
       if (k[Symbol.toStringTag] !== "NeonQueryPromise") throw new Error($s);
     });
-    let P = A.map((k) => k.parameterizedQuery), V = A.map((k) => k.opts ?? {});
-    return de(P, V, w);
+    let P = A2.map((k) => k.parameterizedQuery), V = A2.map((k) => k.opts ?? {});
+    return de(P, V, w2);
   };
-  async function de(A, w, P) {
+  async function de(A2, w2, P) {
     let {
       fetchEndpoint: V,
       fetchFunction: k
-    } = _e, j = typeof V == "function" ? V(C, B) : V, ce = Array.isArray(A) ? { queries: A } : A, ee = n ?? {}, R = e ?? false, G = t ?? false, he = i, ye = s, xe = o;
-    P !== void 0 && (P.fetchOptions !== void 0 && (ee = { ...ee, ...P.fetchOptions }), P.arrayMode !== void 0 && (R = P.arrayMode), P.fullResults !== void 0 && (G = P.fullResults), P.isolationLevel !== void 0 && (he = P.isolationLevel), P.readOnly !== void 0 && (ye = P.readOnly), P.deferrable !== void 0 && (xe = P.deferrable)), w !== void 0 && !Array.isArray(w) && w.fetchOptions !== void 0 && (ee = { ...ee, ...w.fetchOptions });
+    } = _e, j = typeof V == "function" ? V(C, B) : V, ce = Array.isArray(A2) ? { queries: A2 } : A2, ee = n ?? {}, R = e ?? false, G = t ?? false, he = i, ye = s, xe = o;
+    P !== void 0 && (P.fetchOptions !== void 0 && (ee = { ...ee, ...P.fetchOptions }), P.arrayMode !== void 0 && (R = P.arrayMode), P.fullResults !== void 0 && (G = P.fullResults), P.isolationLevel !== void 0 && (he = P.isolationLevel), P.readOnly !== void 0 && (ye = P.readOnly), P.deferrable !== void 0 && (xe = P.deferrable)), w2 !== void 0 && !Array.isArray(w2) && w2.fetchOptions !== void 0 && (ee = { ...ee, ...w2.fetchOptions });
     let me = { "Neon-Connection-String": r, "Neon-Raw-Text-Output": "true", "Neon-Array-Mode": "true" };
-    Array.isArray(A) && (he !== void 0 && (me["Neon-Batch-Isolation-Level"] = he), ye !== void 0 && (me["Neon-Batch-Read-Only"] = String(ye)), xe !== void 0 && (me["Neon-Batch-Deferrable"] = String(
+    Array.isArray(A2) && (he !== void 0 && (me["Neon-Batch-Isolation-Level"] = he), ye !== void 0 && (me["Neon-Batch-Read-Only"] = String(ye)), xe !== void 0 && (me["Neon-Batch-Deferrable"] = String(
       xe
     )));
     let se;
@@ -20963,41 +20758,41 @@ function Ys(r, {
         ...ee
       });
     } catch (oe) {
-      let U = new Ae(`Error connecting to database: ${oe.message}`);
-      throw U.sourceError = oe, U;
+      let U2 = new Ae(`Error connecting to database: ${oe.message}`);
+      throw U2.sourceError = oe, U2;
     }
     if (se.ok) {
       let oe = await se.json();
-      if (Array.isArray(A)) {
-        let U = oe.results;
-        if (!Array.isArray(U)) throw new Ae("Neon internal error: unexpected result format");
-        return U.map((K, le) => {
-          let It = w[le] ?? {}, Xs = It.arrayMode ?? R, eo = It.fullResults ?? G;
+      if (Array.isArray(A2)) {
+        let U2 = oe.results;
+        if (!Array.isArray(U2)) throw new Ae("Neon internal error: unexpected result format");
+        return U2.map((K, le) => {
+          let It = w2[le] ?? {}, Xs = It.arrayMode ?? R, eo = It.fullResults ?? G;
           return Vs(K, {
             arrayMode: Xs,
             fullResults: eo,
-            parameterizedQuery: A[le],
-            resultCallback: c,
+            parameterizedQuery: A2[le],
+            resultCallback: c2,
             types: It.types
           });
         });
       } else {
-        let U = w ?? {}, K = U.arrayMode ?? R, le = U.fullResults ?? G;
+        let U2 = w2 ?? {}, K = U2.arrayMode ?? R, le = U2.fullResults ?? G;
         return Vs(
           oe,
-          { arrayMode: K, fullResults: le, parameterizedQuery: A, resultCallback: c, types: U.types }
+          { arrayMode: K, fullResults: le, parameterizedQuery: A2, resultCallback: c2, types: U2.types }
         );
       }
     } else {
       let { status: oe } = se;
       if (oe === 400) {
-        let U = await se.json(), K = new Ae(U.message);
+        let U2 = await se.json(), K = new Ae(U2.message);
         for (let le of qc)
-          K[le] = U[le] ?? void 0;
+          K[le] = U2[le] ?? void 0;
         throw K;
       } else {
-        let U = await se.text();
-        throw new Ae(`Server error (HTTP status ${oe}): ${U}`);
+        let U2 = await se.text();
+        throw new Ae(`Server error (HTTP status ${oe}): ${U2}`);
       }
     }
   }
@@ -21026,10 +20821,10 @@ function Vs(r, {
 }) {
   let o = new zs.default(
     s
-  ), u = r.fields.map((l) => l.name), c = r.fields.map((l) => o.getTypeParser(l.dataTypeID)), h = e === true ? r.rows.map((l) => l.map((d, b) => d === null ? null : c[b](d))) : r.rows.map((l) => Object.fromEntries(
-    l.map((d, b) => [u[b], d === null ? null : c[b](d)])
+  ), u2 = r.fields.map((l) => l.name), c2 = r.fields.map((l) => o.getTypeParser(l.dataTypeID)), h = e === true ? r.rows.map((l) => l.map((d2, b2) => d2 === null ? null : c2[b2](d2))) : r.rows.map((l) => Object.fromEntries(
+    l.map((d2, b2) => [u2[b2], d2 === null ? null : c2[b2](d2)])
   ));
-  return i && i(n, r, h, { arrayMode: e, fullResults: t }), t ? (r.viaNeonFetch = true, r.rowAsArray = e, r.rows = h, r._parsers = c, r._types = o, r) : h;
+  return i && i(n, r, h, { arrayMode: e, fullResults: t }), t ? (r.viaNeonFetch = true, r.rowAsArray = e, r.rows = h, r._parsers = c2, r._types = o, r) : h;
 }
 __name(Vs, "Vs");
 a(Vs, "processQueryResult");
@@ -21051,10 +20846,10 @@ var En = class En2 extends Tt.Client {
     n.forceDisablePgSSL && (this.ssl = this.connection.ssl = false), this.ssl && n.useSecureWebSocket && console.warn("SSL is enabled for both Postgres (e.g. ?sslmode=require in the connection string + forceDisablePgSSL = false) and the WebSocket tunnel (useSecureWebSocket = true). Double encryption will increase latency and CPU usage. It may be appropriate to disable SSL in the Postgres connection parameters or set forceDisablePgSSL = true.");
     let i = this.config?.host !== void 0 || this.config?.connectionString !== void 0 || m.env.PGHOST !== void 0, s = m.env.USER ?? m.env.USERNAME;
     if (!i && this.host === "localhost" && this.user === s && this.database === s && this.password === null) throw new Error(`No database host or connection string was set, and key parameters have default values (host: localhost, user: ${s}, db: ${s}, password: null). Is an environment variable missing? Alternatively, if you intended to connect with these parameters, please set the host to 'localhost' explicitly.`);
-    let o = super.connect(t), u = n.pipelineTLS && this.ssl, c = n.pipelineConnect === "password";
-    if (!u && !n.pipelineConnect) return o;
+    let o = super.connect(t), u2 = n.pipelineTLS && this.ssl, c2 = n.pipelineConnect === "password";
+    if (!u2 && !n.pipelineConnect) return o;
     let h = this.connection;
-    if (u && h.on("connect", () => h.stream.emit("data", "S")), c) {
+    if (u2 && h.on("connect", () => h.stream.emit("data", "S")), c2) {
       h.removeAllListeners(
         "authenticationCleartextPassword"
       ), h.removeAllListeners("readyForQuery"), h.once(
@@ -21071,58 +20866,58 @@ var En = class En2 extends Tt.Client {
   async _handleAuthSASLContinue(t) {
     let n = this.saslSession, i = this.password, s = t.data;
     if (n.message !== "SASLInitialResponse" || typeof i != "string" || typeof s != "string") throw new Error("SASL: protocol error");
-    let o = Object.fromEntries(s.split(",").map((U) => {
-      if (!/^.=/.test(U)) throw new Error("SASL: Invalid attribute pair entry");
-      let K = U[0], le = U.substring(2);
+    let o = Object.fromEntries(s.split(",").map((U2) => {
+      if (!/^.=/.test(U2)) throw new Error("SASL: Invalid attribute pair entry");
+      let K = U2[0], le = U2.substring(2);
       return [K, le];
-    })), u = o.r, c = o.s, h = o.i;
-    if (!u || !/^[!-+--~]+$/.test(u)) throw new Error("SASL: SCRAM-SERVER-FIRST-MESSAGE: nonce missing/unprintable");
-    if (!c || !/^(?:[a-zA-Z0-9+/]{4})*(?:[a-zA-Z0-9+/]{2}==|[a-zA-Z0-9+/]{3}=)?$/.test(c)) throw new Error("SASL: SCRAM-SERVER-FIRST-MESSAGE: salt missing/not base64");
+    })), u2 = o.r, c2 = o.s, h = o.i;
+    if (!u2 || !/^[!-+--~]+$/.test(u2)) throw new Error("SASL: SCRAM-SERVER-FIRST-MESSAGE: nonce missing/unprintable");
+    if (!c2 || !/^(?:[a-zA-Z0-9+/]{4})*(?:[a-zA-Z0-9+/]{2}==|[a-zA-Z0-9+/]{3}=)?$/.test(c2)) throw new Error("SASL: SCRAM-SERVER-FIRST-MESSAGE: salt missing/not base64");
     if (!h || !/^[1-9][0-9]*$/.test(h)) throw new Error("SASL: SCRAM-SERVER-FIRST-MESSAGE: missing/invalid iteration count");
-    if (!u.startsWith(n.clientNonce)) throw new Error(
+    if (!u2.startsWith(n.clientNonce)) throw new Error(
       "SASL: SCRAM-SERVER-FIRST-MESSAGE: server nonce does not start with client nonce"
     );
-    if (u.length === n.clientNonce.length) throw new Error("SASL: SCRAM-SERVER-FIRST-MESSAGE: server nonce is too short");
-    let l = parseInt(h, 10), d = y.from(c, "base64"), b = new TextEncoder(), C = b.encode(i), B = await g.subtle.importKey("raw", C, { name: "HMAC", hash: { name: "SHA-256" } }, false, ["sign"]), W = new Uint8Array(await g.subtle.sign("HMAC", B, y.concat([d, y.from(
+    if (u2.length === n.clientNonce.length) throw new Error("SASL: SCRAM-SERVER-FIRST-MESSAGE: server nonce is too short");
+    let l = parseInt(h, 10), d2 = y.from(c2, "base64"), b2 = new TextEncoder(), C = b2.encode(i), B = await g.subtle.importKey("raw", C, { name: "HMAC", hash: { name: "SHA-256" } }, false, ["sign"]), W = new Uint8Array(await g.subtle.sign("HMAC", B, y.concat([d2, y.from(
       [0, 0, 0, 1]
     )]))), X = W;
     for (var de = 0; de < l - 1; de++) W = new Uint8Array(await g.subtle.sign(
       "HMAC",
       B,
       W
-    )), X = y.from(X.map((U, K) => X[K] ^ W[K]));
-    let A = X, w = await g.subtle.importKey(
+    )), X = y.from(X.map((U2, K) => X[K] ^ W[K]));
+    let A2 = X, w2 = await g.subtle.importKey(
       "raw",
-      A,
+      A2,
       { name: "HMAC", hash: { name: "SHA-256" } },
       false,
       ["sign"]
-    ), P = new Uint8Array(await g.subtle.sign("HMAC", w, b.encode("Client Key"))), V = await g.subtle.digest(
+    ), P = new Uint8Array(await g.subtle.sign("HMAC", w2, b2.encode("Client Key"))), V = await g.subtle.digest(
       "SHA-256",
       P
-    ), k = "n=*,r=" + n.clientNonce, j = "r=" + u + ",s=" + c + ",i=" + l, ce = "c=biws,r=" + u, ee = k + "," + j + "," + ce, R = await g.subtle.importKey(
+    ), k = "n=*,r=" + n.clientNonce, j = "r=" + u2 + ",s=" + c2 + ",i=" + l, ce = "c=biws,r=" + u2, ee = k + "," + j + "," + ce, R = await g.subtle.importKey(
       "raw",
       V,
       { name: "HMAC", hash: { name: "SHA-256" } },
       false,
       ["sign"]
     );
-    var G = new Uint8Array(await g.subtle.sign("HMAC", R, b.encode(ee))), he = y.from(P.map((U, K) => P[K] ^ G[K])), ye = he.toString("base64");
+    var G = new Uint8Array(await g.subtle.sign("HMAC", R, b2.encode(ee))), he = y.from(P.map((U2, K) => P[K] ^ G[K])), ye = he.toString("base64");
     let xe = await g.subtle.importKey(
       "raw",
-      A,
+      A2,
       { name: "HMAC", hash: { name: "SHA-256" } },
       false,
       ["sign"]
     ), me = await g.subtle.sign(
       "HMAC",
       xe,
-      b.encode("Server Key")
+      b2.encode("Server Key")
     ), se = await g.subtle.importKey("raw", me, { name: "HMAC", hash: { name: "SHA-256" } }, false, ["sign"]);
     var oe = y.from(await g.subtle.sign(
       "HMAC",
       se,
-      b.encode(ee)
+      b2.encode(ee)
     ));
     n.message = "SASLResponse", n.serverSignature = oe.toString("base64"), n.response = ce + ",p=" + ye, this.connection.sendSCRAMClientFinalMessage(this.saslSession.response);
   }
@@ -21134,10 +20929,10 @@ function Wc(r, e) {
     callback: e,
     result: void 0
   };
-  let t, n, i = a(function(o, u) {
-    o ? t(o) : n(u);
-  }, "cb"), s = new r(function(o, u) {
-    n = o, t = u;
+  let t, n, i = a(function(o, u2) {
+    o ? t(o) : n(u2);
+  }, "cb"), s = new r(function(o, u2) {
+    n = o, t = u2;
   });
   return { callback: i, result: s };
 }
@@ -21165,8 +20960,8 @@ var _n = class _n2 extends Tt.Pool {
     );
     i = s.callback;
     try {
-      let o = new Js.default(this.options), u = encodeURIComponent, c = encodeURI, h = `postgresql://${u(o.user)}:${u(o.password)}@${u(o.host)}/${c(o.database)}`, l = typeof t == "string" ? t : t.text, d = n ?? t.values ?? [];
-      Ys(h, { fullResults: true, arrayMode: t.rowMode === "array" })(l, d, { types: t.types ?? this.options?.types }).then((C) => i(void 0, C)).catch((C) => i(
+      let o = new Js.default(this.options), u2 = encodeURIComponent, c2 = encodeURI, h = `postgresql://${u2(o.user)}:${u2(o.password)}@${u2(o.host)}/${c2(o.database)}`, l = typeof t == "string" ? t : t.text, d2 = n ?? t.values ?? [];
+      Ys(h, { fullResults: true, arrayMode: t.rowMode === "array" })(l, d2, { types: t.types ?? this.options?.types }).then((C) => i(void 0, C)).catch((C) => i(
         C
       ));
     } catch (o) {
@@ -21184,19 +20979,16 @@ var export_defaults = Qe.defaults;
 var export_types = Qe.types;
 
 // node_modules/drizzle-orm/neon-http/driver.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/pg-core/db.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/pg-core/query-builders/delete.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21277,7 +21069,6 @@ var PgDeleteBase = class extends QueryPromise {
 };
 
 // node_modules/drizzle-orm/pg-core/query-builders/insert.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21430,19 +21221,16 @@ var PgInsertBase = class extends QueryPromise {
 };
 
 // node_modules/drizzle-orm/pg-core/query-builders/query-builder.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/pg-core/dialect.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/pg-core/columns/boolean.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21474,13 +21262,11 @@ function boolean(name) {
 __name(boolean, "boolean");
 
 // node_modules/drizzle-orm/pg-core/columns/date.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/pg-core/columns/date.common.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21550,7 +21336,6 @@ var PgDateString = class extends PgColumn {
 };
 
 // node_modules/drizzle-orm/pg-core/columns/double-precision.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21591,7 +21376,6 @@ function doublePrecision(name) {
 __name(doublePrecision, "doublePrecision");
 
 // node_modules/drizzle-orm/pg-core/columns/integer.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21629,7 +21413,6 @@ function integer(name) {
 __name(integer, "integer");
 
 // node_modules/drizzle-orm/pg-core/columns/json.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21673,7 +21456,6 @@ var PgJson = class extends PgColumn {
 };
 
 // node_modules/drizzle-orm/pg-core/columns/jsonb.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21717,7 +21499,6 @@ var PgJsonb = class extends PgColumn {
 };
 
 // node_modules/drizzle-orm/pg-core/columns/numeric.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21760,7 +21541,6 @@ var PgNumeric = class extends PgColumn {
 };
 
 // node_modules/drizzle-orm/pg-core/columns/text.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21794,7 +21574,6 @@ function text(name, config2 = {}) {
 __name(text, "text");
 
 // node_modules/drizzle-orm/pg-core/columns/time.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21834,7 +21613,6 @@ var PgTime = class extends PgColumn {
 };
 
 // node_modules/drizzle-orm/pg-core/columns/timestamp.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21920,7 +21698,6 @@ function timestamp(name, config2 = {}) {
 __name(timestamp, "timestamp");
 
 // node_modules/drizzle-orm/pg-core/columns/uuid.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21958,7 +21735,6 @@ function uuid(name) {
 __name(uuid, "uuid");
 
 // node_modules/drizzle-orm/pg-core/columns/varchar.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -21994,7 +21770,6 @@ function varchar(name, config2 = {}) {
 __name(varchar, "varchar");
 
 // node_modules/drizzle-orm/pg-core/view-base.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -22053,8 +21828,8 @@ var PgDialect = class {
     if (!queries?.length)
       return void 0;
     const withSqlChunks = [sql`with `];
-    for (const [i, w] of queries.entries()) {
-      withSqlChunks.push(sql`${sql.identifier(w._.alias)} as (${w._.sql})`);
+    for (const [i, w2] of queries.entries()) {
+      withSqlChunks.push(sql`${sql.identifier(w2._.alias)} as (${w2._.sql})`);
       if (i < queries.length - 1) {
         withSqlChunks.push(sql`, `);
       }
@@ -22113,11 +21888,11 @@ var PgDialect = class {
         if (isSingleTable) {
           chunk.push(
             new SQL(
-              query.queryChunks.map((c) => {
-                if (is(c, PgColumn)) {
-                  return sql.identifier(c.name);
+              query.queryChunks.map((c2) => {
+                if (is(c2, PgColumn)) {
+                  return sql.identifier(c2.name);
                 }
-                return c;
+                return c2;
               })
             )
           );
@@ -22158,13 +21933,13 @@ var PgDialect = class {
     setOperators
   }) {
     const fieldsList = fieldsFlat ?? orderSelectedFields(fields);
-    for (const f of fieldsList) {
-      if (is(f.field, Column) && getTableName(f.field.table) !== (is(table3, Subquery) ? table3._.alias : is(table3, PgViewBase) ? table3[ViewBaseConfig].name : is(table3, SQL) ? void 0 : getTableName(table3)) && !((table22) => joins?.some(
+    for (const f2 of fieldsList) {
+      if (is(f2.field, Column) && getTableName(f2.field.table) !== (is(table3, Subquery) ? table3._.alias : is(table3, PgViewBase) ? table3[ViewBaseConfig].name : is(table3, SQL) ? void 0 : getTableName(table3)) && !((table22) => joins?.some(
         ({ alias }) => alias === (table22[Table.Symbol.IsAlias] ? getTableName(table22) : table22[Table.Symbol.BaseName])
-      ))(f.field.table)) {
-        const tableName = getTableName(f.field.table);
+      ))(f2.field.table)) {
+        const tableName = getTableName(f2.field.table);
         throw new Error(
-          `Your "${f.path.join("->")}" field references a column "${tableName}"."${f.field.name}", but the table "${tableName}" is not part of the query! Did you forget to join it?`
+          `Your "${f2.path.join("->")}" field references a column "${tableName}"."${f2.field.name}", but the table "${tableName}" is not part of the query! Did you forget to join it?`
         );
       }
     }
@@ -22896,7 +22671,7 @@ var PgDialect = class {
           }
         }
         if (selectedColumns.length > 0) {
-          selectedColumns = isIncludeMode ? selectedColumns.filter((c) => config2.columns?.[c] === true) : Object.keys(tableConfig.columns).filter((key) => !selectedColumns.includes(key));
+          selectedColumns = isIncludeMode ? selectedColumns.filter((c2) => config2.columns?.[c2] === true) : Object.keys(tableConfig.columns).filter((key) => !selectedColumns.includes(key));
         }
       } else {
         selectedColumns = Object.keys(tableConfig.columns);
@@ -23071,7 +22846,6 @@ var PgDialect = class {
 };
 
 // node_modules/drizzle-orm/selection-proxy.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -23146,13 +22920,11 @@ var SelectionProxyHandler = class _SelectionProxyHandler {
 };
 
 // node_modules/drizzle-orm/pg-core/query-builders/select.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/query-builders/query-builder.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -23977,7 +23749,6 @@ var QueryBuilder = class {
 };
 
 // node_modules/drizzle-orm/pg-core/query-builders/refresh-materialized-view.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -24032,7 +23803,6 @@ var PgRefreshMaterializedView = class extends QueryPromise {
 };
 
 // node_modules/drizzle-orm/pg-core/query-builders/update.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -24134,7 +23904,6 @@ var PgUpdateBase = class extends QueryPromise {
 };
 
 // node_modules/drizzle-orm/pg-core/query-builders/query.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -24251,7 +24020,6 @@ var PgRelationalQuery = class extends QueryPromise {
 };
 
 // node_modules/drizzle-orm/pg-core/query-builders/raw.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -24563,13 +24331,11 @@ var PgDatabase = class {
 };
 
 // node_modules/drizzle-orm/neon-http/session.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
 
 // node_modules/drizzle-orm/pg-core/session.js
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -24842,7 +24608,6 @@ __export(schema_exports, {
   rides: () => rides,
   users: () => users
 });
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -24852,6 +24617,7 @@ var users = pgTable("users", {
   name: varchar("name", { length: 255 }).notNull(),
   gender: varchar("gender", { length: 10 }).notNull(),
   role: varchar("role", { length: 10 }).default(""),
+  telegramChatId: varchar("telegram_chat_id", { length: 50 }),
   createdAt: timestamp("created_at").defaultNow().notNull()
 });
 var otpSessions = pgTable("otp_sessions", {
@@ -24909,7 +24675,6 @@ function createDb(databaseUrl) {
 __name(createDb, "createDb");
 
 // src/utils/helpers.ts
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -24917,9 +24682,9 @@ function haversine(lat1, lng1, lat2, lng2) {
   const R = 6371;
   const dLat = (lat2 - lat1) * Math.PI / 180;
   const dLng = (lng2 - lng1) * Math.PI / 180;
-  const a2 = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLng / 2) * Math.sin(dLng / 2);
-  const c = 2 * Math.atan2(Math.sqrt(a2), Math.sqrt(1 - a2));
-  return R * c;
+  const a4 = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLng / 2) * Math.sin(dLng / 2);
+  const c2 = 2 * Math.atan2(Math.sqrt(a4), Math.sqrt(1 - a4));
+  return R * c2;
 }
 __name(haversine, "haversine");
 function fareFor(distanceKm) {
@@ -24935,35 +24700,495 @@ function generateOtp() {
 }
 __name(generateOtp, "generateOtp");
 function isValidName(name) {
-  const arabicRegex = /^[\u0600-\u06FF\s]+$/;
+  const nameRegex = /^[\u0600-\u06FFa-zA-Z\s]+$/;
   const words = name.trim().split(/\s+/);
-  return arabicRegex.test(name) && words.length >= 2;
+  return nameRegex.test(name) && words.length >= 2;
 }
 __name(isValidName, "isValidName");
 
 // src/services/otp.ts
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
+
+// node_modules/worker-mailer/dist/index.mjs
+init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
+init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
+init_performance2();
+import { connect as U } from "cloudflare:sockets";
+var u = class {
+  static {
+    __name(this, "u");
+  }
+  values = [];
+  resolvers = [];
+  enqueue(e) {
+    this.resolvers.length || this.addWrapper(), this.resolvers.shift()(e);
+  }
+  async dequeue() {
+    return this.values.length || this.addWrapper(), this.values.shift();
+  }
+  get length() {
+    return this.values.length;
+  }
+  clear() {
+    this.values = [], this.resolvers = [];
+  }
+  addWrapper() {
+    this.values.push(new Promise((e) => {
+      this.resolvers.push(e);
+    }));
+  }
+};
+async function T(a4, e, t) {
+  return Promise.race([a4, new Promise((r, n) => setTimeout(() => n(t), e))]);
+}
+__name(T, "T");
+var E2 = new TextEncoder();
+function d(a4) {
+  return E2.encode(a4);
+}
+__name(d, "d");
+var A = new TextDecoder("utf-8");
+function v2(a4) {
+  return A.decode(a4);
+}
+__name(v2, "v");
+function w(a4, e = 76) {
+  let t = d(a4), r = "", n = 0, i = 0;
+  for (; i < t.length; ) {
+    let o = t[i], s;
+    if (o === 10) {
+      r += `\r
+`, n = 0, i++;
+      continue;
+    } else if (o === 13) if (i + 1 < t.length && t[i + 1] === 10) {
+      r += `\r
+`, n = 0, i += 2;
+      continue;
+    } else s = "=0D";
+    if (s === void 0) {
+      let l = o === 32 || o === 9, h = i + 1 >= t.length || t[i + 1] === 10 || t[i + 1] === 13;
+      o < 32 && !l || o > 126 || o === 61 || l && h ? s = `=${o.toString(16).toUpperCase().padStart(2, "0")}` : s = String.fromCharCode(o);
+    }
+    n + s.length > e - 3 && (r += `=\r
+`, n = 0), r += s, n += s.length, i++;
+  }
+  return r;
+}
+__name(w, "w");
+function c(a4) {
+  if (!/[^\x00-\x7F]/.test(a4)) return a4;
+  let e = d(a4), t = "";
+  for (let r of e) r >= 33 && r <= 126 && r !== 63 && r !== 61 && r !== 95 ? t += String.fromCharCode(r) : r === 32 ? t += "_" : t += `=${r.toString(16).toUpperCase().padStart(2, "0")}`;
+  return `=?UTF-8?Q?${t}?=`;
+}
+__name(c, "c");
+var f = class a2 {
+  static {
+    __name(this, "a");
+  }
+  from;
+  to;
+  reply;
+  cc;
+  bcc;
+  subject;
+  text;
+  html;
+  dsnOverride;
+  attachments;
+  headers;
+  setSent;
+  setSentError;
+  sent = new Promise((e, t) => {
+    this.setSent = e, this.setSentError = t;
+  });
+  constructor(e) {
+    if (!e.text && !e.html) throw new Error("At least one of text or html must be provided");
+    typeof e.from == "string" ? this.from = { email: e.from } : this.from = e.from, typeof e.reply == "string" ? this.reply = { email: e.reply } : this.reply = e.reply, this.to = a2.toUsers(e.to), this.cc = a2.toUsers(e.cc), this.bcc = a2.toUsers(e.bcc), this.subject = e.subject, this.text = e.text, this.html = e.html, this.attachments = e.attachments, this.dsnOverride = e.dsnOverride, this.headers = e.headers || {};
+  }
+  static toUsers(e) {
+    if (e) return typeof e == "string" ? [{ email: e }] : Array.isArray(e) ? e.map((t) => typeof t == "string" ? { email: t } : t) : [e];
+  }
+  getEmailData() {
+    this.resolveHeader();
+    let e = ["MIME-Version: 1.0"];
+    for (let [s, l] of Object.entries(this.headers)) e.push(`${s}: ${l}`);
+    let t = this.generateSafeBoundary("mixed_"), r = this.generateSafeBoundary("alternative_");
+    e.push(`Content-Type: multipart/mixed; boundary="${t}"`);
+    let i = `${e.join(`\r
+`)}\r
+\r
+`;
+    if (i += `--${t}\r
+`, i += `Content-Type: multipart/alternative; boundary="${r}"\r
+\r
+`, this.text) {
+      i += `--${r}\r
+`, i += `Content-Type: text/plain; charset="UTF-8"\r
+`, i += `Content-Transfer-Encoding: quoted-printable\r
+\r
+`;
+      let s = w(this.text);
+      i += `${s}\r
+\r
+`;
+    }
+    if (this.html) {
+      i += `--${r}\r
+`, i += `Content-Type: text/html; charset="UTF-8"\r
+`, i += `Content-Transfer-Encoding: quoted-printable\r
+\r
+`;
+      let s = w(this.html);
+      i += `${s}\r
+\r
+`;
+    }
+    if (i += `--${r}--\r
+`, this.attachments) for (let s of this.attachments) {
+      let l = s.mimeType || this.getMimeType(s.filename);
+      i += `--${t}\r
+`, i += `Content-Type: ${l}; name="${s.filename}"\r
+`, i += `Content-Description: ${s.filename}\r
+`, i += `Content-Disposition: attachment; filename="${s.filename}";\r
+`, i += `    creation-date="${(/* @__PURE__ */ new Date()).toUTCString()}";\r
+`, i += `Content-Transfer-Encoding: base64\r
+\r
+`;
+      let h = s.content.match(/.{1,72}/g);
+      h ? i += `${h.join(`\r
+`)}` : i += `${s.content}`, i += `\r
+\r
+`;
+    }
+    return i += `--${t}--\r
+`, `${this.applyDotStuffing(i)}\r
+.\r
+`;
+  }
+  applyDotStuffing(e) {
+    let t = e.replace(/\r\n\./g, `\r
+..`);
+    return t.startsWith(".") && (t = `.${t}`), t;
+  }
+  generateSafeBoundary(e) {
+    let t = new Uint8Array(28);
+    crypto.getRandomValues(t);
+    let r = Array.from(t).map((i) => i.toString(16).padStart(2, "0")).join(""), n = e + r;
+    return n = n.replace(/[<>@,;:\\/[\]?=" ]/g, "_"), n;
+  }
+  getMimeType(e) {
+    let t = e.split(".").pop()?.toLowerCase();
+    return { txt: "text/plain", html: "text/html", csv: "text/csv", pdf: "application/pdf", png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", gif: "image/gif", zip: "application/zip" }[t || "txt"] || "application/octet-stream";
+  }
+  resolveHeader() {
+    this.resolveFrom(), this.resolveTo(), this.resolveReply(), this.resolveCC(), this.resolveBCC(), this.resolveSubject(), this.headers.Date = this.headers.Date ?? (/* @__PURE__ */ new Date()).toUTCString(), this.headers["Message-ID"] = this.headers["Message-ID"] ?? `<${crypto.randomUUID()}@${this.from.email.split("@").pop()}>`;
+  }
+  resolveFrom() {
+    if (this.headers.From) return;
+    let e = this.from.email;
+    this.from.name && (e = `"${c(this.from.name)}" <${e}>`), this.headers.From = e;
+  }
+  resolveTo() {
+    if (this.headers.To) return;
+    let e = this.to.map((t) => t.name ? `"${c(t.name)}" <${t.email}>` : t.email);
+    this.headers.To = e.join(", ");
+  }
+  resolveSubject() {
+    this.headers.Subject || this.subject && (this.headers.Subject = c(this.subject));
+  }
+  resolveReply() {
+    if (!this.headers["Reply-To"] && this.reply) {
+      let e = this.reply.email;
+      this.reply.name && (e = `"${c(this.reply.name)}" <${e}>`), this.headers["Reply-To"] = e;
+    }
+  }
+  resolveCC() {
+    if (!this.headers.CC && this.cc) {
+      let e = this.cc.map((t) => t.name ? `"${c(t.name)}" <${t.email}>` : t.email);
+      this.headers.CC = e.join(", ");
+    }
+  }
+  resolveBCC() {
+    if (!this.headers.BCC && this.bcc) {
+      let e = this.bcc.map((t) => t.name ? `"${c(t.name)}" <${t.email}>` : t.email);
+      this.headers.BCC = e.join(", ");
+    }
+  }
+};
+var S2 = ((i) => (i[i.DEBUG = 0] = "DEBUG", i[i.INFO = 1] = "INFO", i[i.WARN = 2] = "WARN", i[i.ERROR = 3] = "ERROR", i[i.NONE = 4] = "NONE", i))(S2 || {});
+var p2 = class {
+  static {
+    __name(this, "p");
+  }
+  constructor(e = 1, t) {
+    this.level = e;
+    this.prefix = t;
+  }
+  prefix;
+  debug(e, ...t) {
+    this.level <= 0 && console.debug(this.prefix + e, ...t);
+  }
+  info(e, ...t) {
+    this.level <= 1 && console.info(this.prefix + e, ...t);
+  }
+  warn(e, ...t) {
+    this.level <= 2 && console.warn(this.prefix + e, ...t);
+  }
+  error(e, ...t) {
+    this.level <= 3 && console.error(this.prefix + e, ...t);
+  }
+};
+var b = class a3 {
+  static {
+    __name(this, "a");
+  }
+  socket;
+  host;
+  port;
+  secure;
+  startTls;
+  authType;
+  credentials;
+  socketTimeoutMs;
+  responseTimeoutMs;
+  reader;
+  writer;
+  logger;
+  dsn;
+  sendNotificationsTo;
+  active = false;
+  emailSending = null;
+  emailToBeSent = new u();
+  supportsDSN = false;
+  allowAuth = false;
+  authTypeSupported = [];
+  supportsStartTls = false;
+  constructor(e) {
+    this.port = e.port, this.host = e.host, this.secure = !!e.secure, Array.isArray(e.authType) ? this.authType = e.authType : typeof e.authType == "string" ? this.authType = [e.authType] : this.authType = [], this.startTls = e.startTls === void 0 ? true : e.startTls, this.credentials = e.credentials, this.dsn = e.dsn || {}, this.socketTimeoutMs = e.socketTimeoutMs || 6e4, this.responseTimeoutMs = e.socketTimeoutMs || 3e4, this.socket = U({ hostname: this.host, port: this.port }, { secureTransport: this.secure ? "on" : this.startTls ? "starttls" : "off", allowHalfOpen: false }), this.reader = this.socket.readable.getReader(), this.writer = this.socket.writable.getWriter(), this.logger = new p2(e.logLevel, `[WorkerMailer:${this.host}:${this.port}]`);
+  }
+  static async connect(e) {
+    let t = new a3(e);
+    return await t.initializeSmtpSession(), t.start().catch(console.error), t;
+  }
+  send(e) {
+    let t = new f(e);
+    return this.emailToBeSent.enqueue(t), t.sent;
+  }
+  static async send(e, t) {
+    let r = await a3.connect(e);
+    await r.send(t), await r.close();
+  }
+  async readTimeout() {
+    return T(this.read(), this.responseTimeoutMs, new Error("Timeout while waiting for smtp server response"));
+  }
+  async read() {
+    let e = "";
+    for (; ; ) {
+      let { value: t } = await this.reader.read();
+      if (!t) continue;
+      let r = v2(t).toString();
+      if (this.logger.debug(`SMTP server response:
+` + r), e = e + r, !e.endsWith(`
+`)) continue;
+      let n = e.split(/\r?\n/), i = n[n.length - 2];
+      if (!/^\d+-/.test(i)) return e;
+    }
+  }
+  async writeLine(e) {
+    await this.write(`${e}\r
+`);
+  }
+  async write(e) {
+    this.logger.debug(`Write to socket:
+` + e), await this.writer.write(d(e));
+  }
+  async initializeSmtpSession() {
+    await this.waitForSocketConnected(), await this.greet(), await this.ehlo(), this.startTls && !this.secure && this.supportsStartTls && (await this.tls(), await this.ehlo()), await this.auth(), this.active = true;
+  }
+  async start() {
+    for (; this.active; ) {
+      this.emailSending = await this.emailToBeSent.dequeue();
+      try {
+        await this.mail(), await this.rcpt(), await this.data(), await this.body(), this.emailSending.setSent();
+      } catch (e) {
+        if (this.logger.error("Failed to send email: " + e.message), !this.active) return;
+        this.emailSending.setSentError(e);
+        try {
+          await this.rset();
+        } catch (t) {
+          await this.close(t);
+        }
+      }
+      this.emailSending = null;
+    }
+  }
+  async close(e) {
+    for (this.active = false, this.logger.info("WorkerMailer is closed", e?.message || ""), this.emailSending?.setSentError?.(e || new Error("WorkerMailer is shutting down")); this.emailToBeSent.length; ) (await this.emailToBeSent.dequeue()).setSentError(e || new Error("WorkerMailer is shutting down"));
+    try {
+      await this.writeLine("QUIT"), await this.readTimeout(), this.socket.close().catch(() => this.logger.error("Failed to close socket"));
+    } catch {
+    }
+  }
+  async waitForSocketConnected() {
+    this.logger.info("Connecting to SMTP server"), await T(this.socket.opened, this.socketTimeoutMs, new Error("Socket timeout!")), this.logger.info("SMTP server connected");
+  }
+  async greet() {
+    let e = await this.readTimeout();
+    if (!e.startsWith("220")) throw new Error("Failed to connect to SMTP server: " + e);
+  }
+  async ehlo() {
+    await this.writeLine("EHLO 127.0.0.1");
+    let e = await this.readTimeout();
+    if (e.startsWith("421")) throw new Error(`Failed to EHLO. ${e}`);
+    if (!e.startsWith("2")) {
+      await this.helo();
+      return;
+    }
+    this.parseCapabilities(e);
+  }
+  async helo() {
+    await this.writeLine("HELO 127.0.0.1");
+    let e = await this.readTimeout();
+    if (!e.startsWith("2")) throw new Error(`Failed to HELO. ${e}`);
+  }
+  async tls() {
+    await this.writeLine("STARTTLS");
+    let e = await this.readTimeout();
+    if (!e.startsWith("220")) throw new Error("Failed to start TLS: " + e);
+    this.reader.releaseLock(), this.writer.releaseLock(), this.socket = this.socket.startTls(), this.reader = this.socket.readable.getReader(), this.writer = this.socket.writable.getWriter();
+  }
+  parseCapabilities(e) {
+    /[ -]AUTH\b/i.test(e) && (this.allowAuth = true), /[ -]AUTH(?:(\s+|=)[^\n]*\s+|\s+|=)PLAIN/i.test(e) && this.authTypeSupported.push("plain"), /[ -]AUTH(?:(\s+|=)[^\n]*\s+|\s+|=)LOGIN/i.test(e) && this.authTypeSupported.push("login"), /[ -]AUTH(?:(\s+|=)[^\n]*\s+|\s+|=)CRAM-MD5/i.test(e) && this.authTypeSupported.push("cram-md5"), /[ -]STARTTLS\b/i.test(e) && (this.supportsStartTls = true), /[ -]DSN\b/i.test(e) && (this.supportsDSN = true);
+  }
+  async auth() {
+    if (this.allowAuth) {
+      if (!this.credentials) throw new Error("smtp server requires authentication, but no credentials found");
+      if (this.authTypeSupported.includes("plain") && this.authType.includes("plain")) await this.authWithPlain();
+      else if (this.authTypeSupported.includes("login") && this.authType.includes("login")) await this.authWithLogin();
+      else if (this.authTypeSupported.includes("cram-md5") && this.authType.includes("cram-md5")) await this.authWithCramMD5();
+      else throw new Error("No supported auth method found.");
+    }
+  }
+  async authWithPlain() {
+    let e = btoa(`\0${this.credentials.username}\0${this.credentials.password}`);
+    await this.writeLine(`AUTH PLAIN ${e}`);
+    let t = await this.readTimeout();
+    if (!t.startsWith("2")) throw new Error(`Failed to plain authentication: ${t}`);
+  }
+  async authWithLogin() {
+    await this.writeLine("AUTH LOGIN");
+    let e = await this.readTimeout();
+    if (!e.startsWith("3")) throw new Error("Invalid login: " + e);
+    let t = btoa(this.credentials.username);
+    await this.writeLine(t);
+    let r = await this.readTimeout();
+    if (!r.startsWith("3")) throw new Error("Failed to login authentication: " + r);
+    let n = btoa(this.credentials.password);
+    await this.writeLine(n);
+    let i = await this.readTimeout();
+    if (!i.startsWith("2")) throw new Error("Failed to login authentication: " + i);
+  }
+  async authWithCramMD5() {
+    await this.writeLine("AUTH CRAM-MD5");
+    let e = await this.readTimeout(), t = e.match(/^334\s+(.+)$/)?.pop();
+    if (!t) throw new Error("Invalid CRAM-MD5 challenge: " + e);
+    let r = atob(t), n = d(this.credentials.password), i = await crypto.subtle.importKey("raw", n, { name: "HMAC", hash: "MD5" }, false, ["sign"]), o = d(r), s = await crypto.subtle.sign("HMAC", i, o), l = Array.from(new Uint8Array(s)).map((y2) => y2.toString(16).padStart(2, "0")).join("");
+    await this.writeLine(btoa(`${this.credentials.username} ${l}`));
+    let h = await this.readTimeout();
+    if (!h.startsWith("2")) throw new Error("Failed to cram-md5 authentication: " + h);
+  }
+  async mail() {
+    let e = `MAIL FROM: <${this.emailSending.from.email}>`;
+    this.supportsDSN && (e += ` ${this.retBuilder()}`, this.emailSending?.dsnOverride?.envelopeId && (e += ` ENVID=${this.emailSending?.dsnOverride?.envelopeId}`)), await this.writeLine(e);
+    let t = await this.readTimeout();
+    if (!t.startsWith("2")) throw new Error(`Invalid ${e} ${t}`);
+  }
+  async rcpt() {
+    let e = [...this.emailSending.to, ...this.emailSending.cc || [], ...this.emailSending.bcc || []];
+    for (let t of e) {
+      let r = `RCPT TO: <${t.email}>`;
+      this.supportsDSN && (r += this.notificationBuilder()), await this.writeLine(r);
+      let n = await this.readTimeout();
+      if (!n.startsWith("2")) throw new Error(`Invalid ${r} ${n}`);
+    }
+  }
+  async data() {
+    await this.writeLine("DATA");
+    let e = await this.readTimeout();
+    if (!e.startsWith("3")) throw new Error(`Failed to send DATA: ${e}`);
+  }
+  async body() {
+    await this.write(this.emailSending.getEmailData());
+    let e = await this.readTimeout();
+    if (!e.startsWith("2")) throw new Error("Failed send email body: " + e);
+  }
+  async rset() {
+    await this.writeLine("RSET");
+    let e = await this.readTimeout();
+    if (!e.startsWith("2")) throw new Error(`Failed to reset: ${e}`);
+  }
+  notificationBuilder() {
+    let e = [];
+    return (this.emailSending?.dsnOverride?.NOTIFY && this.emailSending?.dsnOverride?.NOTIFY?.SUCCESS || !this.emailSending?.dsnOverride?.NOTIFY && this.dsn?.NOTIFY?.SUCCESS) && e.push("SUCCESS"), (this.emailSending?.dsnOverride?.NOTIFY && this.emailSending?.dsnOverride?.NOTIFY?.FAILURE || !this.emailSending?.dsnOverride?.NOTIFY && this.dsn?.NOTIFY?.FAILURE) && e.push("FAILURE"), (this.emailSending?.dsnOverride?.NOTIFY && this.emailSending?.dsnOverride?.NOTIFY?.DELAY || !this.emailSending?.dsnOverride?.NOTIFY && this.dsn?.NOTIFY?.DELAY) && e.push("DELAY"), e.length > 0 ? ` NOTIFY=${e.join(",")}` : " NOTIFY=NEVER";
+  }
+  retBuilder() {
+    let e = [];
+    return (this.emailSending?.dsnOverride?.RET && this.emailSending?.dsnOverride?.RET?.HEADERS || !this.emailSending?.dsnOverride?.RET && this.dsn?.RET?.HEADERS) && e.push("HDRS"), (this.emailSending?.dsnOverride?.RET && this.emailSending?.dsnOverride?.RET?.FULL || !this.emailSending?.dsnOverride?.RET && this.dsn?.RET?.FULL) && e.push("FULL"), e.length > 0 ? `RET=${e.join(",")}` : "";
+  }
+};
+
+// src/services/otp.ts
 async function sendEmailOtp(env2, email, otp) {
-  if (!env2.SMTP_USER || !env2.SMTP_PASS) {
+  if (!env2.SMTP_HOST || !env2.SMTP_USER || !env2.SMTP_PASS) {
     console.log(`[DEV MODE] Email OTP for ${email}: ${otp}`);
     return true;
   }
   try {
-    console.log(`Email OTP sent to ${email}: ${otp}`);
+    const port = parseInt(env2.SMTP_PORT || "587");
+    const mailer = await b.connect({
+      hostname: env2.SMTP_HOST,
+      port,
+      secure: port === 465,
+      credentials: {
+        username: env2.SMTP_USER,
+        password: env2.SMTP_PASS
+      }
+    });
+    await mailer.send({
+      from: env2.EMAIL_FROM || `Tuk Tuk <${env2.SMTP_USER}>`,
+      to: email,
+      subject: "Tuk Tuk - \u0643\u0648\u062F \u0627\u0644\u062A\u062D\u0642\u0642",
+      html: `
+        <div dir="rtl" style="font-family: Arial, sans-serif; text-align: center; padding: 40px; background: #1a1a2e; color: white;">
+          <h1 style="color: #F5A623; font-size: 32px;">\u{1F6F4} \u062A\u0648\u0643 \u062A\u0648\u0643</h1>
+          <p style="font-size: 18px; color: #ccc;">\u0643\u0648\u062F \u0627\u0644\u062A\u062D\u0642\u0642 \u0627\u0644\u062E\u0627\u0635 \u0628\u0643 \u0647\u0648:</p>
+          <div style="background: #0F4A4D; padding: 20px; border-radius: 12px; margin: 20px auto; display: inline-block;">
+            <span style="font-size: 48px; font-weight: bold; letter-spacing: 8px; color: #F5A623;">${otp}</span>
+          </div>
+          <p style="color: #999; font-size: 14px;">\u0647\u0630\u0627 \u0627\u0644\u0643\u0648\u062F \u064A\u0646\u062A\u0647\u064A \u062E\u0644\u0627\u0644 5 \u062F\u0642\u0627\u0626\u0642</p>
+          <p style="color: #666; font-size: 12px;">\u0625\u0630\u0627 \u0644\u0645 \u062A\u0637\u0644\u0628 \u0647\u0630\u0627 \u0627\u0644\u0643\u0648\u062F\u060C \u062A\u062C\u0627\u0647\u0644 \u0647\u0630\u0647 \u0627\u0644\u0631\u0633\u0627\u0644\u0629</p>
+        </div>
+      `
+    });
+    console.log(`Email OTP sent to ${email}`);
     return true;
   } catch (error3) {
-    console.error("Email OTP send failed:", error3);
+    console.error("Email send failed:", error3);
     return false;
   }
 }
 __name(sendEmailOtp, "sendEmailOtp");
-async function sendTelegramOtp(env2, chatId, otp) {
-  if (!env2.TELEGRAM_BOT_TOKEN) {
-    console.log(`[DEV MODE] Telegram OTP for ${chatId}: ${otp}`);
+async function sendTelegramOtp(env2, phoneNumber, otp, chatId) {
+  if (!env2.TELEGRAM_BOT_TOKEN || env2.TELEGRAM_BOT_TOKEN.trim() === "") {
+    console.log(`[DEV MODE] Telegram OTP for ${phoneNumber}: ${otp}`);
     return true;
+  }
+  if (!chatId) {
+    console.log(`Telegram chat ID not found for ${phoneNumber}.`);
+    return false;
   }
   try {
     const url = `https://api.telegram.org/bot${env2.TELEGRAM_BOT_TOKEN}/sendMessage`;
@@ -24974,14 +25199,19 @@ async function sendTelegramOtp(env2, chatId, otp) {
         chat_id: chatId,
         text: `\u{1F510} *Tuk Tuk*
 
-Your verification code is:
+\u0643\u0648\u062F \u0627\u0644\u062A\u062D\u0642\u0642 \u0627\u0644\u062E\u0627\u0635 \u0628\u0643 \u0647\u0648:
 \`${otp}\`
 
-This code expires in 5 minutes.`,
+\u0647\u0630\u0627 \u0627\u0644\u0643\u0648\u062F \u064A\u0646\u062A\u0647\u064A \u062E\u0644\u0627\u0644 5 \u062F\u0642\u0627\u0626\u0642.`,
         parse_mode: "Markdown"
       })
     });
-    return response.ok;
+    if (!response.ok) {
+      const errorData = await response.text();
+      console.error("Telegram API error:", errorData);
+      return false;
+    }
+    return true;
   } catch (error3) {
     console.error("Telegram OTP send failed:", error3);
     return false;
@@ -25006,80 +25236,94 @@ var verifyOtpSchema = external_exports.object({
   phone: external_exports.string().regex(/^01[0-9]{9}$/),
   otp: external_exports.string().length(6)
 });
-auth.post("/register", async (c) => {
+auth.post("/register", async (c2) => {
   try {
-    const db = createDb(c.env.DATABASE_URL);
-    const body = await c.req.json();
+    const db = createDb(c2.env.DATABASE_URL);
+    const body = await c2.req.json();
     const parsed = registerSchema.safeParse(body);
     if (!parsed.success) {
-      return c.json({ error: "Invalid input", details: parsed.error.flatten() }, 400);
+      return c2.json({ error: "Invalid input", details: parsed.error.flatten() }, 400);
     }
     const { name, phone, gender } = parsed.data;
     if (!isValidName(name)) {
-      return c.json({ error: "Name must be Arabic and at least 2 words" }, 400);
+      return c2.json({ error: "Name must be Arabic or English and at least 2 words" }, 400);
     }
     const existing = await db.select().from(users).where(eq(users.phone, phone)).limit(1);
     if (existing.length > 0) {
-      return c.json({ error: "Phone number already registered" }, 409);
+      return c2.json({ error: "Phone number already registered" }, 409);
     }
     const [user] = await db.insert(users).values({ name, phone, gender }).returning();
-    return c.json({ userId: user.id, phone: user.phone, name: user.name });
+    return c2.json({ userId: user.id, phone: user.phone, name: user.name });
   } catch (error3) {
     console.error("Register error:", error3);
-    return c.json({ error: "Internal server error" }, 500);
+    return c2.json({ error: "Internal server error" }, 500);
   }
 });
-auth.post("/send-otp", async (c) => {
+auth.post("/send-otp", async (c2) => {
   try {
-    const db = createDb(c.env.DATABASE_URL);
-    const body = await c.req.json();
+    const db = createDb(c2.env.DATABASE_URL);
+    const body = await c2.req.json();
     const parsed = sendOtpSchema.safeParse(body);
     if (!parsed.success) {
-      return c.json({ error: "Invalid input", details: parsed.error.flatten() }, 400);
+      return c2.json({ error: "Invalid input", details: parsed.error.flatten() }, 400);
     }
-    const { phone, method, email, telegramChatId } = parsed.data;
+    const { phone, method, email } = parsed.data;
     if (method === "email" && !email) {
-      return c.json({ error: "Email is required for email verification" }, 400);
-    }
-    if (method === "telegram" && !telegramChatId) {
-      return c.json({ error: "Telegram chat ID is required" }, 400);
+      return c2.json({ error: "Email is required for email verification" }, 400);
     }
     const otp = generateOtp();
-    const expiryMinutes = parseInt(c.env.OTP_EXPIRY_MINUTES || "5");
+    const expiryMinutes = parseInt(c2.env.OTP_EXPIRY_MINUTES || "5");
     const expiresAt = new Date(Date.now() + expiryMinutes * 60 * 1e3);
+    let telegramChatId = null;
+    if (method === "telegram") {
+      try {
+        const user = await db.select().from(users).where(eq(users.phone, phone)).limit(1);
+        if (user.length > 0 && user[0].telegramChatId) {
+          telegramChatId = user[0].telegramChatId;
+        }
+      } catch (e) {
+        console.log("telegram_chat_id column not found, user needs to register with bot first");
+      }
+    }
     await db.insert(otpSessions).values({
       phone,
       otpCode: otp,
       method,
       email: email || null,
-      telegramChatId: telegramChatId || null,
+      telegramChatId,
       expiresAt
     });
     let sent = false;
     if (method === "email" && email) {
-      sent = await sendEmailOtp(c.env, email, otp);
-    } else if (method === "telegram" && telegramChatId) {
-      sent = await sendTelegramOtp(c.env, telegramChatId, otp);
+      sent = await sendEmailOtp(c2.env, email, otp);
+    } else if (method === "telegram") {
+      sent = await sendTelegramOtp(c2.env, phone, otp, telegramChatId || void 0);
     }
     if (!sent) {
-      return c.json({ error: "Failed to send OTP. Please try again." }, 500);
+      if (method === "telegram" && !telegramChatId) {
+        return c2.json({
+          error: "\u0644\u0645 \u064A\u062A\u0645 \u0627\u0644\u0639\u062B\u0648\u0631 \u0639\u0644\u0649 \u062D\u0633\u0627\u0628 Telegram \u0645\u0631\u062A\u0628\u0637 \u0628\u0631\u0642\u0645 \u0647\u0630\u0627 \u0627\u0644\u0647\u0627\u062A\u0641. \u064A\u0631\u062C\u0649 \u0628\u062F\u0621 \u0645\u062D\u0627\u062F\u062B\u0629 \u0645\u0639 \u0627\u0644\u0628\u0648\u062A \u0623\u0648\u0644\u0627\u064B: @YourBotName",
+          code: "TELEGRAM_NOT_FOUND"
+        }, 400);
+      }
+      return c2.json({ error: "Failed to send OTP. Please try again." }, 500);
     }
-    return c.json({
+    return c2.json({
       message: `OTP sent via ${method}`,
       expiresIn: expiryMinutes * 60
     });
   } catch (error3) {
     console.error("Send OTP error:", error3);
-    return c.json({ error: "Internal server error" }, 500);
+    return c2.json({ error: "Internal server error" }, 500);
   }
 });
-auth.post("/verify-otp", async (c) => {
+auth.post("/verify-otp", async (c2) => {
   try {
-    const db = createDb(c.env.DATABASE_URL);
-    const body = await c.req.json();
+    const db = createDb(c2.env.DATABASE_URL);
+    const body = await c2.req.json();
     const parsed = verifyOtpSchema.safeParse(body);
     if (!parsed.success) {
-      return c.json({ error: "Invalid input" }, 400);
+      return c2.json({ error: "Invalid input" }, 400);
     }
     const { phone, otp } = parsed.data;
     const now = /* @__PURE__ */ new Date();
@@ -25092,7 +25336,7 @@ auth.post("/verify-otp", async (c) => {
       )
     ).orderBy(otpSessions.createdAt).limit(1);
     if (sessions.length === 0) {
-      return c.json({ error: "Invalid or expired OTP" }, 401);
+      return c2.json({ error: "Invalid or expired OTP" }, 401);
     }
     await db.update(otpSessions).set({ verified: true }).where(eq(otpSessions.id, sessions[0].id));
     let user = await db.select().from(users).where(eq(users.phone, phone)).limit(1);
@@ -25104,8 +25348,8 @@ auth.post("/verify-otp", async (c) => {
       }).returning();
       user = [newUser];
     }
-    const token = signToken(c.env.JWT_SECRET, { userId: user[0].id, phone: user[0].phone });
-    return c.json({
+    const token = signToken(c2.env.JWT_SECRET, { userId: user[0].id, phone: user[0].phone });
+    return c2.json({
       token,
       user: {
         id: user[0].id,
@@ -25117,17 +25361,17 @@ auth.post("/verify-otp", async (c) => {
     });
   } catch (error3) {
     console.error("Verify OTP error:", error3);
-    return c.json({ error: "Internal server error" }, 500);
+    return c2.json({ error: "Internal server error" }, 500);
   }
 });
-auth.get("/session", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const phone = c.get("phone");
+auth.get("/session", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const phone = c2.get("phone");
   const user = await db.select().from(users).where(eq(users.phone, phone)).limit(1);
   if (user.length === 0) {
-    return c.json({ error: "User not found" }, 404);
+    return c2.json({ error: "User not found" }, 404);
   }
-  return c.json({
+  return c2.json({
     user: {
       id: user[0].id,
       phone: user[0].phone,
@@ -25137,21 +25381,42 @@ auth.get("/session", async (c) => {
     }
   });
 });
-auth.put("/role", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const phone = c.get("phone");
-  const body = await c.req.json();
+auth.put("/role", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const phone = c2.get("phone");
+  const body = await c2.req.json();
   const { role } = body;
   if (!["rider", "captain"].includes(role)) {
-    return c.json({ error: "Invalid role" }, 400);
+    return c2.json({ error: "Invalid role" }, 400);
   }
   await db.update(users).set({ role }).where(eq(users.phone, phone));
-  return c.json({ message: "Role updated", role });
+  return c2.json({ message: "Role updated", role });
+});
+auth.post("/register-telegram", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const body = await c2.req.json();
+  const { phone, chatId } = body;
+  if (!phone || !chatId) {
+    return c2.json({ error: "Phone and chatId are required" }, 400);
+  }
+  const user = await db.select().from(users).where(eq(users.phone, phone)).limit(1);
+  if (user.length === 0) {
+    await db.insert(users).values({
+      phone,
+      name: "Telegram User",
+      gender: "male",
+      telegramChatId: chatId.toString()
+    });
+  } else {
+    await db.update(users).set({
+      telegramChatId: chatId.toString()
+    }).where(eq(users.phone, phone));
+  }
+  return c2.json({ message: "Telegram account linked successfully" });
 });
 var auth_default = auth;
 
 // src/routes/captains.ts
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -25162,13 +25427,13 @@ var setupSchema = external_exports.object({
   color: external_exports.string().min(1),
   photoUrl: external_exports.string().url().optional()
 });
-captainsRouter.post("/setup", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const phone = c.get("phone");
-  const body = await c.req.json();
+captainsRouter.post("/setup", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const phone = c2.get("phone");
+  const body = await c2.req.json();
   const parsed = setupSchema.safeParse(body);
   if (!parsed.success) {
-    return c.json({ error: "Invalid input", details: parsed.error.flatten() }, 400);
+    return c2.json({ error: "Invalid input", details: parsed.error.flatten() }, 400);
   }
   const { name, plate, color, photoUrl } = parsed.data;
   const existing = await db.select().from(captains).where(eq(captains.phone, phone)).limit(1);
@@ -25183,43 +25448,42 @@ captainsRouter.post("/setup", async (c) => {
       photoUrl: photoUrl || null
     });
   }
-  return c.json({ message: "Captain setup saved" });
+  return c2.json({ message: "Captain setup saved" });
 });
-captainsRouter.put("/availability", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const phone = c.get("phone");
-  const body = await c.req.json();
+captainsRouter.put("/availability", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const phone = c2.get("phone");
+  const body = await c2.req.json();
   const { isAvailable } = body;
   if (typeof isAvailable !== "boolean") {
-    return c.json({ error: "isAvailable must be boolean" }, 400);
+    return c2.json({ error: "isAvailable must be boolean" }, 400);
   }
   await db.update(captains).set({ isAvailable, updatedAt: /* @__PURE__ */ new Date() }).where(eq(captains.phone, phone));
-  return c.json({ message: "Availability updated", isAvailable });
+  return c2.json({ message: "Availability updated", isAvailable });
 });
-captainsRouter.put("/location", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const phone = c.get("phone");
-  const body = await c.req.json();
+captainsRouter.put("/location", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const phone = c2.get("phone");
+  const body = await c2.req.json();
   const { lat, lng } = body;
   if (typeof lat !== "number" || typeof lng !== "number") {
-    return c.json({ error: "Invalid coordinates" }, 400);
+    return c2.json({ error: "Invalid coordinates" }, 400);
   }
   await db.update(captains).set({ currentLat: lat, currentLng: lng, updatedAt: /* @__PURE__ */ new Date() }).where(eq(captains.phone, phone));
-  return c.json({ message: "Location updated" });
+  return c2.json({ message: "Location updated" });
 });
-captainsRouter.get("/profile", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const phone = c.get("phone");
+captainsRouter.get("/profile", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const phone = c2.get("phone");
   const captain = await db.select().from(captains).where(eq(captains.phone, phone)).limit(1);
   if (captain.length === 0) {
-    return c.json({ error: "Captain profile not found" }, 404);
+    return c2.json({ error: "Captain profile not found" }, 404);
   }
-  return c.json({ captain: captain[0] });
+  return c2.json({ captain: captain[0] });
 });
 var captains_default = captainsRouter;
 
 // src/routes/rides.ts
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -25234,17 +25498,17 @@ var createRideSchema = external_exports.object({
   riderProposedFare: external_exports.number().positive(),
   category: external_exports.enum(["ride", "delivery"]).default("ride")
 });
-ridesRouter.post("/", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const phone = c.get("phone");
-  const body = await c.req.json();
+ridesRouter.post("/", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const phone = c2.get("phone");
+  const body = await c2.req.json();
   const parsed = createRideSchema.safeParse(body);
   if (!parsed.success) {
-    return c.json({ error: "Invalid input", details: parsed.error.flatten() }, 400);
+    return c2.json({ error: "Invalid input", details: parsed.error.flatten() }, 400);
   }
   const user = await db.select().from(users).where(eq(users.phone, phone)).limit(1);
   if (user.length === 0) {
-    return c.json({ error: "User not found" }, 404);
+    return c2.json({ error: "User not found" }, 404);
   }
   const { pickupName, pickupLat, pickupLng, dropName, dropLat, dropLng, riderProposedFare, category } = parsed.data;
   const distanceKm = haversine(pickupLat, pickupLng, dropLat, dropLng);
@@ -25266,7 +25530,7 @@ ridesRouter.post("/", async (c) => {
     status: "searching",
     category
   }).returning();
-  return c.json({
+  return c2.json({
     ride: {
       id: ride.id,
       status: ride.status,
@@ -25276,34 +25540,34 @@ ridesRouter.post("/", async (c) => {
     }
   });
 });
-ridesRouter.get("/available", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
+ridesRouter.get("/available", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
   const availableRides = await db.select().from(rides).where(eq(rides.status, "searching")).orderBy(desc(rides.createdAt)).limit(20);
-  return c.json({ rides: availableRides });
+  return c2.json({ rides: availableRides });
 });
-ridesRouter.get("/:id", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const rideId = c.req.param("id");
+ridesRouter.get("/:id", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const rideId = c2.req.param("id");
   const ride = await db.select().from(rides).where(eq(rides.id, rideId)).limit(1);
   if (ride.length === 0) {
-    return c.json({ error: "Ride not found" }, 404);
+    return c2.json({ error: "Ride not found" }, 404);
   }
-  return c.json({ ride: ride[0] });
+  return c2.json({ ride: ride[0] });
 });
-ridesRouter.put("/:id/accept", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const rideId = c.req.param("id");
-  const phone = c.get("phone");
+ridesRouter.put("/:id/accept", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const rideId = c2.req.param("id");
+  const phone = c2.get("phone");
   const ride = await db.select().from(rides).where(eq(rides.id, rideId)).limit(1);
   if (ride.length === 0) {
-    return c.json({ error: "Ride not found" }, 404);
+    return c2.json({ error: "Ride not found" }, 404);
   }
   if (ride[0].status !== "searching") {
-    return c.json({ error: "Ride is not available" }, 400);
+    return c2.json({ error: "Ride is not available" }, 400);
   }
   const captainData = await db.select().from(captains).where(eq(captains.phone, phone)).limit(1);
   if (captainData.length === 0) {
-    return c.json({ error: "Captain profile not found" }, 404);
+    return c2.json({ error: "Captain profile not found" }, 404);
   }
   const [updated] = await db.update(rides).set({
     captainPhone: phone,
@@ -25313,23 +25577,23 @@ ridesRouter.put("/:id/accept", async (c) => {
     updatedAt: /* @__PURE__ */ new Date()
   }).where(eq(rides.id, rideId)).returning();
   await db.update(captains).set({ isAvailable: false, updatedAt: /* @__PURE__ */ new Date() }).where(eq(captains.phone, phone));
-  return c.json({ ride: updated });
+  return c2.json({ ride: updated });
 });
-ridesRouter.put("/:id/counter", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const rideId = c.req.param("id");
-  const phone = c.get("phone");
-  const body = await c.req.json();
+ridesRouter.put("/:id/counter", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const rideId = c2.req.param("id");
+  const phone = c2.get("phone");
+  const body = await c2.req.json();
   const { proposedFare } = body;
   if (typeof proposedFare !== "number" || proposedFare <= 0) {
-    return c.json({ error: "Invalid proposed fare" }, 400);
+    return c2.json({ error: "Invalid proposed fare" }, 400);
   }
   const ride = await db.select().from(rides).where(eq(rides.id, rideId)).limit(1);
   if (ride.length === 0) {
-    return c.json({ error: "Ride not found" }, 404);
+    return c2.json({ error: "Ride not found" }, 404);
   }
   if (ride[0].status !== "searching") {
-    return c.json({ error: "Ride is not available" }, 400);
+    return c2.json({ error: "Ride is not available" }, 400);
   }
   const captainData = await db.select().from(captains).where(eq(captains.phone, phone)).limit(1);
   const [updated] = await db.update(rides).set({
@@ -25339,84 +25603,83 @@ ridesRouter.put("/:id/counter", async (c) => {
     captainProposedFare: proposedFare,
     updatedAt: /* @__PURE__ */ new Date()
   }).where(eq(rides.id, rideId)).returning();
-  return c.json({ ride: updated });
+  return c2.json({ ride: updated });
 });
-ridesRouter.put("/:id/reject", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const rideId = c.req.param("id");
-  const phone = c.get("phone");
+ridesRouter.put("/:id/reject", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const rideId = c2.req.param("id");
+  const phone = c2.get("phone");
   const ride = await db.select().from(rides).where(eq(rides.id, rideId)).limit(1);
   if (ride.length === 0) {
-    return c.json({ error: "Ride not found" }, 404);
+    return c2.json({ error: "Ride not found" }, 404);
   }
-  return c.json({ message: "Ride rejected" });
+  return c2.json({ message: "Ride rejected" });
 });
-ridesRouter.put("/:id/confirm", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const rideId = c.req.param("id");
-  const phone = c.get("phone");
+ridesRouter.put("/:id/confirm", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const rideId = c2.req.param("id");
+  const phone = c2.get("phone");
   const ride = await db.select().from(rides).where(eq(rides.id, rideId)).limit(1);
   if (ride.length === 0) {
-    return c.json({ error: "Ride not found" }, 404);
+    return c2.json({ error: "Ride not found" }, 404);
   }
   if (ride[0].status !== "price_offer") {
-    return c.json({ error: "Ride is not in counter-offer state" }, 400);
+    return c2.json({ error: "Ride is not in counter-offer state" }, 400);
   }
   const [updated] = await db.update(rides).set({ status: "confirmed", updatedAt: /* @__PURE__ */ new Date() }).where(eq(rides.id, rideId)).returning();
   if (ride[0].captainPhone) {
     await db.update(captains).set({ isAvailable: false, updatedAt: /* @__PURE__ */ new Date() }).where(eq(captains.phone, ride[0].captainPhone));
   }
-  return c.json({ ride: updated });
+  return c2.json({ ride: updated });
 });
-ridesRouter.put("/:id/complete", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const rideId = c.req.param("id");
+ridesRouter.put("/:id/complete", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const rideId = c2.req.param("id");
   const ride = await db.select().from(rides).where(eq(rides.id, rideId)).limit(1);
   if (ride.length === 0) {
-    return c.json({ error: "Ride not found" }, 404);
+    return c2.json({ error: "Ride not found" }, 404);
   }
   const [updated] = await db.update(rides).set({ status: "completed", updatedAt: /* @__PURE__ */ new Date() }).where(eq(rides.id, rideId)).returning();
   if (ride[0].captainPhone) {
     await db.update(captains).set({ isAvailable: true, updatedAt: /* @__PURE__ */ new Date() }).where(eq(captains.phone, ride[0].captainPhone));
   }
-  return c.json({ ride: updated });
+  return c2.json({ ride: updated });
 });
-ridesRouter.put("/:id/cancel", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const rideId = c.req.param("id");
-  const phone = c.get("phone");
+ridesRouter.put("/:id/cancel", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const rideId = c2.req.param("id");
+  const phone = c2.get("phone");
   const ride = await db.select().from(rides).where(eq(rides.id, rideId)).limit(1);
   if (ride.length === 0) {
-    return c.json({ error: "Ride not found" }, 404);
+    return c2.json({ error: "Ride not found" }, 404);
   }
   const [updated] = await db.update(rides).set({ status: "cancelled", updatedAt: /* @__PURE__ */ new Date() }).where(eq(rides.id, rideId)).returning();
   if (ride[0].captainPhone) {
     await db.update(captains).set({ isAvailable: true, updatedAt: /* @__PURE__ */ new Date() }).where(eq(captains.phone, ride[0].captainPhone));
   }
-  return c.json({ ride: updated });
+  return c2.json({ ride: updated });
 });
-ridesRouter.post("/:id/rate", async (c) => {
-  const db = createDb(c.env.DATABASE_URL);
-  const rideId = c.req.param("id");
-  const phone = c.get("phone");
-  const body = await c.req.json();
+ridesRouter.post("/:id/rate", async (c2) => {
+  const db = createDb(c2.env.DATABASE_URL);
+  const rideId = c2.req.param("id");
+  const phone = c2.get("phone");
+  const body = await c2.req.json();
   const { rating } = body;
   if (typeof rating !== "number" || rating < 1 || rating > 5) {
-    return c.json({ error: "Rating must be between 1 and 5" }, 400);
+    return c2.json({ error: "Rating must be between 1 and 5" }, 400);
   }
   const ride = await db.select().from(rides).where(eq(rides.id, rideId)).limit(1);
   if (ride.length === 0) {
-    return c.json({ error: "Ride not found" }, 404);
+    return c2.json({ error: "Ride not found" }, 404);
   }
   const isRider = phone === ride[0].riderPhone;
   const updateData = isRider ? { riderRating: rating } : { captainRating: rating };
   const [updated] = await db.update(rides).set({ ...updateData, updatedAt: /* @__PURE__ */ new Date() }).where(eq(rides.id, rideId)).returning();
-  return c.json({ ride: updated });
+  return c2.json({ ride: updated });
 });
 var rides_default = ridesRouter;
 
 // src/durable-objects/websocket-hub.ts
-init_modules_watch_stub();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
 init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
 init_performance2();
@@ -25597,227 +25860,42 @@ app.use("*", cors({
   allowMethods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
   allowHeaders: ["Content-Type", "Authorization"]
 }));
-app.get("/", (c) => {
-  return c.json({
+app.get("/", (c2) => {
+  return c2.json({
     name: "Tuk Tuk API",
     version: "1.0.0",
     status: "running",
     platform: "cloudflare-workers"
   });
 });
-app.get("/health", (c) => {
-  return c.json({ status: "ok", timestamp: (/* @__PURE__ */ new Date()).toISOString() });
+app.get("/health", (c2) => {
+  return c2.json({ status: "ok", timestamp: (/* @__PURE__ */ new Date()).toISOString() });
 });
-app.get("/ws", (c) => {
-  const upgradeHeader = c.req.header("Upgrade");
+app.get("/ws", (c2) => {
+  const upgradeHeader = c2.req.header("Upgrade");
   if (upgradeHeader !== "websocket") {
-    return c.json({ error: "Expected WebSocket upgrade" }, 426);
+    return c2.json({ error: "Expected WebSocket upgrade" }, 426);
   }
-  const token = c.req.query("token");
-  const role = c.req.query("role") || "rider";
+  const token = c2.req.query("token");
+  const role = c2.req.query("role") || "rider";
   if (!token) {
-    return c.json({ error: "Token required" }, 401);
+    return c2.json({ error: "Token required" }, 401);
   }
-  const id = c.env.WEBSOCKET_HUB.idFromName("global-hub");
-  const stub = c.env.WEBSOCKET_HUB.get(id);
-  return stub.fetch(c.req.raw);
+  const id = c2.env.WEBSOCKET_HUB.idFromName("global-hub");
+  const stub = c2.env.WEBSOCKET_HUB.get(id);
+  return stub.fetch(c2.req.raw);
 });
 app.route("/api/auth", auth_default);
 app.use("/api/captains/*", authMiddleware);
 app.use("/api/rides/*", authMiddleware);
 app.route("/api/captains", captains_default);
 app.route("/api/rides", rides_default);
-var src_default = {
+var index_default = {
   fetch: app.fetch
 };
-
-// node_modules/wrangler/templates/middleware/middleware-ensure-req-body-drained.ts
-init_modules_watch_stub();
-init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
-init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
-init_performance2();
-var drainBody = /* @__PURE__ */ __name(async (request, env2, _ctx, middlewareCtx) => {
-  try {
-    return await middlewareCtx.next(request, env2);
-  } finally {
-    try {
-      if (request.body !== null && !request.bodyUsed) {
-        const reader = request.body.getReader();
-        while (!(await reader.read()).done) {
-        }
-      }
-    } catch (e) {
-      console.error("Failed to drain the unused request body.", e);
-    }
-  }
-}, "drainBody");
-var middleware_ensure_req_body_drained_default = drainBody;
-
-// node_modules/wrangler/templates/middleware/middleware-miniflare3-json-error.ts
-init_modules_watch_stub();
-init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
-init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
-init_performance2();
-function reduceError(e) {
-  return {
-    name: e?.name,
-    message: e?.message ?? String(e),
-    stack: e?.stack,
-    cause: e?.cause === void 0 ? void 0 : reduceError(e.cause)
-  };
-}
-__name(reduceError, "reduceError");
-var jsonError = /* @__PURE__ */ __name(async (request, env2, _ctx, middlewareCtx) => {
-  try {
-    return await middlewareCtx.next(request, env2);
-  } catch (e) {
-    const error3 = reduceError(e);
-    return Response.json(error3, {
-      status: 500,
-      headers: { "MF-Experimental-Error-Stack": "true" }
-    });
-  }
-}, "jsonError");
-var middleware_miniflare3_json_error_default = jsonError;
-
-// .wrangler/tmp/bundle-MxwPWh/middleware-insertion-facade.js
-var __INTERNAL_WRANGLER_MIDDLEWARE__ = [
-  middleware_ensure_req_body_drained_default,
-  middleware_miniflare3_json_error_default
-];
-var middleware_insertion_facade_default = src_default;
-
-// node_modules/wrangler/templates/middleware/common.ts
-init_modules_watch_stub();
-init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_process();
-init_virtual_unenv_global_polyfill_cloudflare_unenv_preset_node_console();
-init_performance2();
-var __facade_middleware__ = [];
-function __facade_register__(...args) {
-  __facade_middleware__.push(...args.flat());
-}
-__name(__facade_register__, "__facade_register__");
-function __facade_invokeChain__(request, env2, ctx, dispatch, middlewareChain) {
-  const [head, ...tail] = middlewareChain;
-  const middlewareCtx = {
-    dispatch,
-    next(newRequest, newEnv) {
-      return __facade_invokeChain__(newRequest, newEnv, ctx, dispatch, tail);
-    }
-  };
-  return head(request, env2, ctx, middlewareCtx);
-}
-__name(__facade_invokeChain__, "__facade_invokeChain__");
-function __facade_invoke__(request, env2, ctx, dispatch, finalMiddleware) {
-  return __facade_invokeChain__(request, env2, ctx, dispatch, [
-    ...__facade_middleware__,
-    finalMiddleware
-  ]);
-}
-__name(__facade_invoke__, "__facade_invoke__");
-
-// .wrangler/tmp/bundle-MxwPWh/middleware-loader.entry.ts
-var __Facade_ScheduledController__ = class ___Facade_ScheduledController__ {
-  constructor(scheduledTime, cron, noRetry) {
-    this.scheduledTime = scheduledTime;
-    this.cron = cron;
-    this.#noRetry = noRetry;
-  }
-  scheduledTime;
-  cron;
-  static {
-    __name(this, "__Facade_ScheduledController__");
-  }
-  #noRetry;
-  noRetry() {
-    if (!(this instanceof ___Facade_ScheduledController__)) {
-      throw new TypeError("Illegal invocation");
-    }
-    this.#noRetry();
-  }
-};
-function wrapExportedHandler(worker) {
-  if (__INTERNAL_WRANGLER_MIDDLEWARE__ === void 0 || __INTERNAL_WRANGLER_MIDDLEWARE__.length === 0) {
-    return worker;
-  }
-  for (const middleware of __INTERNAL_WRANGLER_MIDDLEWARE__) {
-    __facade_register__(middleware);
-  }
-  const fetchDispatcher = /* @__PURE__ */ __name(function(request, env2, ctx) {
-    if (worker.fetch === void 0) {
-      throw new Error("Handler does not export a fetch() function.");
-    }
-    return worker.fetch(request, env2, ctx);
-  }, "fetchDispatcher");
-  return {
-    ...worker,
-    fetch(request, env2, ctx) {
-      const dispatcher = /* @__PURE__ */ __name(function(type2, init) {
-        if (type2 === "scheduled" && worker.scheduled !== void 0) {
-          const controller = new __Facade_ScheduledController__(
-            Date.now(),
-            init.cron ?? "",
-            () => {
-            }
-          );
-          return worker.scheduled(controller, env2, ctx);
-        }
-      }, "dispatcher");
-      return __facade_invoke__(request, env2, ctx, dispatcher, fetchDispatcher);
-    }
-  };
-}
-__name(wrapExportedHandler, "wrapExportedHandler");
-function wrapWorkerEntrypoint(klass) {
-  if (__INTERNAL_WRANGLER_MIDDLEWARE__ === void 0 || __INTERNAL_WRANGLER_MIDDLEWARE__.length === 0) {
-    return klass;
-  }
-  for (const middleware of __INTERNAL_WRANGLER_MIDDLEWARE__) {
-    __facade_register__(middleware);
-  }
-  return class extends klass {
-    #fetchDispatcher = /* @__PURE__ */ __name((request, env2, ctx) => {
-      this.env = env2;
-      this.ctx = ctx;
-      if (super.fetch === void 0) {
-        throw new Error("Entrypoint class does not define a fetch() function.");
-      }
-      return super.fetch(request);
-    }, "#fetchDispatcher");
-    #dispatcher = /* @__PURE__ */ __name((type2, init) => {
-      if (type2 === "scheduled" && super.scheduled !== void 0) {
-        const controller = new __Facade_ScheduledController__(
-          Date.now(),
-          init.cron ?? "",
-          () => {
-          }
-        );
-        return super.scheduled(controller);
-      }
-    }, "#dispatcher");
-    fetch(request) {
-      return __facade_invoke__(
-        request,
-        this.env,
-        this.ctx,
-        this.#dispatcher,
-        this.#fetchDispatcher
-      );
-    }
-  };
-}
-__name(wrapWorkerEntrypoint, "wrapWorkerEntrypoint");
-var WRAPPED_ENTRY;
-if (typeof middleware_insertion_facade_default === "object") {
-  WRAPPED_ENTRY = wrapExportedHandler(middleware_insertion_facade_default);
-} else if (typeof middleware_insertion_facade_default === "function") {
-  WRAPPED_ENTRY = wrapWorkerEntrypoint(middleware_insertion_facade_default);
-}
-var middleware_loader_entry_default = WRAPPED_ENTRY;
 export {
   WebSocketHub,
-  __INTERNAL_WRANGLER_MIDDLEWARE__,
-  middleware_loader_entry_default as default
+  index_default as default
 };
 /*! Bundled license information:
 

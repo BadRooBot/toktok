@@ -15,6 +15,7 @@ export const users = pgTable("users", {
   name: varchar("name", { length: 255 }).notNull(),
   gender: varchar("gender", { length: 10 }).notNull(),
   role: varchar("role", { length: 10 }).default(""),
+  telegramChatId: varchar("telegram_chat_id", { length: 50 }),
   createdAt: timestamp("created_at").defaultNow().notNull(),
 });
 

@@ -40,7 +40,7 @@ auth.post("/register", async (c) => {
     const { name, phone, gender } = parsed.data;
 
     if (!isValidName(name)) {
-      return c.json({ error: "Name must be Arabic and at least 2 words" }, 400);
+      return c.json({ error: "Name must be Arabic or English and at least 2 words" }, 400);
     }
 
     const existing = await db.select().from(users).where(eq(users.phone, phone)).limit(1);
@@ -71,18 +71,29 @@ auth.post("/send-otp", async (c) => {
       return c.json({ error: "Invalid input", details: parsed.error.flatten() }, 400);
     }
 
-    const { phone, method, email, telegramChatId } = parsed.data;
+    const { phone, method, email } = parsed.data;
 
     if (method === "email" && !email) {
       return c.json({ error: "Email is required for email verification" }, 400);
-    }
-    if (method === "telegram" && !telegramChatId) {
-      return c.json({ error: "Telegram chat ID is required" }, 400);
     }
 
     const otp = generateOtp();
     const expiryMinutes = parseInt(c.env.OTP_EXPIRY_MINUTES || "5");
     const expiresAt = new Date(Date.now() + expiryMinutes * 60 * 1000);
+
+    // Look up telegram chat_id from users table if method is telegram
+    let telegramChatId: string | null = null;
+    if (method === "telegram") {
+      try {
+        const user = await db.select().from(users).where(eq(users.phone, phone)).limit(1);
+        if (user.length > 0 && user[0].telegramChatId) {
+          telegramChatId = user[0].telegramChatId;
+        }
+      } catch (e) {
+        // Column might not exist yet, continue without chatId
+        console.log("telegram_chat_id column not found, user needs to register with bot first");
+      }
+    }
 
     await db
       .insert(otpSessions)
@@ -91,18 +102,24 @@ auth.post("/send-otp", async (c) => {
         otpCode: otp,
         method,
         email: email || null,
-        telegramChatId: telegramChatId || null,
+        telegramChatId: telegramChatId,
         expiresAt,
       });
 
     let sent = false;
     if (method === "email" && email) {
       sent = await sendEmailOtp(c.env, email, otp);
-    } else if (method === "telegram" && telegramChatId) {
-      sent = await sendTelegramOtp(c.env, telegramChatId, otp);
+    } else if (method === "telegram") {
+      sent = await sendTelegramOtp(c.env, phone, otp, telegramChatId || undefined);
     }
 
     if (!sent) {
+      if (method === "telegram" && !telegramChatId) {
+        return c.json({ 
+          error: "لم يتم العثور على حساب Telegram مرتبط برقم هذا الهاتف. يرجى بدء محادثة مع البوت أولاً: @YourBotName",
+          code: "TELEGRAM_NOT_FOUND"
+        }, 400);
+      }
       return c.json({ error: "Failed to send OTP. Please try again." }, 500);
     }
 
@@ -218,6 +235,36 @@ auth.put("/role", async (c) => {
   await db.update(users).set({ role }).where(eq(users.phone, phone));
 
   return c.json({ message: "Role updated", role });
+});
+
+// Endpoint for Telegram bot to register chat ID
+auth.post("/register-telegram", async (c) => {
+  const db = createDb(c.env.DATABASE_URL);
+  const body = await c.req.json();
+  const { phone, chatId } = body;
+
+  if (!phone || !chatId) {
+    return c.json({ error: "Phone and chatId are required" }, 400);
+  }
+
+  // Update user with telegram chat ID
+  const user = await db.select().from(users).where(eq(users.phone, phone)).limit(1);
+  
+  if (user.length === 0) {
+    // Create user if not exists
+    await db.insert(users).values({
+      phone,
+      name: "Telegram User",
+      gender: "male",
+      telegramChatId: chatId.toString(),
+    });
+  } else {
+    await db.update(users).set({ 
+      telegramChatId: chatId.toString() 
+    }).where(eq(users.phone, phone));
+  }
+
+  return c.json({ message: "Telegram account linked successfully" });
 });
 
 export default auth;
